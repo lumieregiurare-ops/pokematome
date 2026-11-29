@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-29T05:00:18.862Z",
+  "updatedAt": "2026-11-29T05:30:21.104Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 129,
-  "todayCount": 51,
+  "total": 134,
+  "todayCount": 52,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 23
+      "count": 25
     },
     {
       "id": "update",
@@ -32,17 +32,17 @@
     {
       "id": "goodscat",
       "label": "グッズ・コラボ",
-      "count": 22
+      "count": 23
     },
     {
       "id": "media",
       "label": "アニメ・映画・音楽",
-      "count": 13
+      "count": 14
     },
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 6
+      "count": 7
     },
     {
       "id": "community",
@@ -57,14 +57,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 36
+      "count": 38
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 26
+      "count": 29
     },
     {
       "id": "go",
@@ -79,12 +79,12 @@
     {
       "id": "anime",
       "label": "アニメ・映画",
-      "count": 12
+      "count": 13
     },
     {
       "id": "unite",
       "label": "ユナイト",
-      "count": 1
+      "count": 0
     },
     {
       "id": "sleep",
@@ -94,29 +94,33 @@
     {
       "id": "goods",
       "label": "グッズ・コラボ",
-      "count": 42
+      "count": 44
     }
   ],
   "weapons": [],
   "sources": [
     {
       "name": "GameWith",
-      "count": 23
+      "count": 24
     },
     {
       "name": "SNKRDUNK",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Yahoo!ニュース",
-      "count": 12
+      "count": 14
     },
     {
       "name": "インサイド",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Pokemon-France.com",
+      "count": 5
+    },
+    {
+      "name": "ポケットモンスターオフィシャルサイト",
       "count": 5
     },
     {
@@ -136,7 +140,7 @@
       "count": 3
     },
     {
-      "name": "山陽新聞",
+      "name": "玩具人 TOY PEOPLE",
       "count": 3
     },
     {
@@ -148,8 +152,12 @@
       "count": 3
     },
     {
-      "name": "ポケットモンスターオフィシャルサイト",
-      "count": 3
+      "name": "電撃オンライン",
+      "count": 2
+    },
+    {
+      "name": "山陽新聞",
+      "count": 2
     },
     {
       "name": "ニコニコニュース",
@@ -157,6 +165,10 @@
     },
     {
       "name": "ウォーカープラス",
+      "count": 2
+    },
+    {
+      "name": "Gamer",
       "count": 2
     },
     {
@@ -172,10 +184,6 @@
       "count": 2
     },
     {
-      "name": "玩具人 TOY PEOPLE",
-      "count": 2
-    },
-    {
       "name": "MMOexp",
       "count": 1
     },
@@ -188,11 +196,7 @@
       "count": 1
     },
     {
-      "name": "オリコンニュース",
-      "count": 1
-    },
-    {
-      "name": "www.tv-tokyo.co.jp",
+      "name": "佐賀新聞",
       "count": 1
     },
     {
@@ -200,19 +204,15 @@
       "count": 1
     },
     {
-      "name": "タイニュース・クロスボンバー",
-      "count": 1
-    },
-    {
       "name": "PASH! PLUS",
       "count": 1
     },
     {
-      "name": "攻略大百科",
+      "name": "マイナビニュース",
       "count": 1
     },
     {
-      "name": "マイナビニュース",
+      "name": "日刊スポーツ",
       "count": 1
     },
     {
@@ -224,19 +224,11 @@
       "count": 1
     },
     {
-      "name": "電撃オンライン",
-      "count": 1
-    },
-    {
-      "name": "Gamer",
-      "count": 1
-    },
-    {
-      "name": "日刊スポーツ",
-      "count": 1
-    },
-    {
       "name": "Goal.com",
+      "count": 1
+    },
+    {
+      "name": "テレビ東京",
       "count": 1
     },
     {
@@ -244,7 +236,7 @@
       "count": 1
     },
     {
-      "name": "にじめん",
+      "name": "横浜DeNAベイスターズ",
       "count": 1
     },
     {
@@ -313,6 +305,13 @@
           "isPR": false
         },
         {
+          "title": "なにわ男子、アニメ「ポケモン」30周年記念番組のMCに就任 レインボーも",
+          "url": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202611270001833-1.html",
+          "source": "日刊スポーツ",
+          "publishedAt": "2026-11-27T10:54:32.000Z",
+          "isPR": false
+        },
+        {
           "title": "なにわ男子×レインボーが「ポケモン」をリサーチ！ アニポケ30周年記念の新番組がスタート",
           "url": "https://www.tvguide.or.jp/news/news-5486773/",
           "source": "TVガイドWeb",
@@ -325,48 +324,34 @@
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-11-27T10:30:00.000Z",
           "isPR": false
-        },
-        {
-          "title": "アニメ『ポケモン』ワンダーボヤージュの続編となる新シーズンが2027年10月より放送。アニポケ30周年記念番組の放送も決定",
-          "url": "https://www.famitsu.com/article/202611/95342",
-          "source": "ファミ通",
-          "publishedAt": "2026-11-27T10:30:00.000Z",
-          "isPR": false
         }
       ]
     },
     {
-      "id": "c554804ae38d",
-      "title": "『ポケモン ウインド・ウェーブ』の御三家も！歴代旅立ちのパートナーが大集合した、記念アート使用のグッズが発売決定",
-      "summary": "『ポケットモンスター』30周年のピックアップテーマ「つづく」をイメージした記念グッズが2026年12月3日10時より順次発売！",
-      "url": "http://www.gamespark.jp/article/2026/11/27/175387.html",
-      "image": "http://www.gamespark.jp/imgs/rss/1224446.jpg",
-      "leadSource": "Game*Spark",
-      "publishedAt": "2026-11-27T11:45:03.000Z",
-      "sourceCount": 6,
-      "articleCount": 7,
+      "id": "56d4fadf5869",
+      "title": "「ポケモン風波」で冒険の最初のパートナーとなる、御三家たちのぬいぐるみが登場！ゲームの発売に先駆けて新たなパートナーを選ぼう",
+      "summary": "ポケモンは、ポケモン関連商品を扱うオフィシャルショップ「ポケモンセンター」にて「ポケットモンスター ウインド・ウェーブ」で冒険の最初のパートナーとなる、ポケモンたちのぬいぐるみ3種を12月5日に発売する。価格は各2,200円。ポケモンセンターオンラインでは12月3日10時より取り扱いが開始する。",
+      "url": "https://game.watch.impress.co.jp/docs/news/2159976.html",
+      "image": "https://cimg.kgl-systems.io/camion/files/95429/ogp_ZaTC.jpg?x=1280",
+      "leadSource": "GAME Watch",
+      "publishedAt": "2026-11-28T09:25:00.000Z",
+      "sourceCount": 5,
+      "articleCount": 5,
       "categories": [
         "goodscat",
         "new"
       ],
       "keywords": [
-        "パートナー",
-        "御三家",
-        "ポケモンセンター"
+        "ウインド",
+        "ウェーブ",
+        "パートナー"
       ],
       "articles": [
         {
-          "title": "ゲームフリーク描き下ろしアートを使用！ポケモン30周年テーマ「つづく」を描いたグッズが12月5日よりポケモンセンターに登場",
-          "url": "https://www.ndw.jp/pokemon-goods-261127-03/",
-          "source": "Nintendo DREAM WEB",
-          "publishedAt": "2026-11-27T09:54:22.000Z",
-          "isPR": false
-        },
-        {
-          "title": "「ポケモン風波」で冒険の最初のパートナーとなる、御三家たちのぬいぐるみが登場！ゲームの発売に先駆けて新たなパートナーを選ぼう",
-          "url": "https://game.watch.impress.co.jp/docs/news/2159976.html",
-          "source": "GAME Watch",
-          "publishedAt": "2026-11-27T05:58:22.000Z",
+          "title": "ポケモンセンターでホリデーキャンペーン第2弾開催！ 新作『ウインド・ウェーブ』のぬいぐるみも登場",
+          "url": "https://dengekionline.com/article/202611/95429",
+          "source": "電撃オンライン",
+          "publishedAt": "2026-11-28T09:25:00.000Z",
           "isPR": false
         },
         {
@@ -388,13 +373,6 @@
           "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to01.html",
           "source": "ポケットモンスターオフィシャルサイト",
           "publishedAt": "2026-11-27T05:07:16.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ピックアップテーマ「つづく」のイラストを使用したグッズが、ポケモンセンターに登場！｜ポケットモンスターオフィシャルサイト",
-          "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
-          "source": "ポケットモンスターオフィシャルサイト",
-          "publishedAt": "2026-11-27T05:01:15.000Z",
           "isPR": false
         }
       ]
@@ -478,15 +456,50 @@
       ]
     },
     {
-      "id": "d4b7db13d1dc",
-      "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【11/29更新】",
+      "id": "c554804ae38d",
+      "title": "『ポケモン ウインド・ウェーブ』の御三家も！歴代旅立ちのパートナーが大集合した、記念アート使用のグッズが発売決定",
+      "summary": "『ポケットモンスター』30周年のピックアップテーマ「つづく」をイメージした記念グッズが2026年12月3日10時より順次発売！",
+      "url": "http://www.gamespark.jp/article/2026/11/27/175387.html",
+      "image": "http://www.gamespark.jp/imgs/rss/1224446.jpg",
+      "leadSource": "Game*Spark",
+      "publishedAt": "2026-11-27T11:45:03.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "goodscat"
+      ],
+      "keywords": [
+        "グッズ",
+        "使用",
+        "ポケモンセンター"
+      ],
+      "articles": [
+        {
+          "title": "ゲームフリーク描き下ろしアートを使用！ポケモン30周年テーマ「つづく」を描いたグッズが12月5日よりポケモンセンターに登場",
+          "url": "https://www.ndw.jp/pokemon-goods-261127-03/",
+          "source": "Nintendo DREAM WEB",
+          "publishedAt": "2026-11-27T09:54:22.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ピックアップテーマ「つづく」のイラストを使用したグッズが、ポケモンセンターに登場！｜ポケットモンスターオフィシャルサイト",
+          "url": "https://www.pokemon.co.jp/goods/2026/11/261127_to02.html",
+          "source": "ポケットモンスターオフィシャルサイト",
+          "publishedAt": "2026-11-27T05:01:15.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "6564e0f708a6",
+      "title": "【ポケカ】メガルカリオZex MURの買取・相場価格と値段推移｜ハドウシーカー | スニーカーダンク",
       "summary": "",
-      "url": "https://snkrdunk.com/articles/33824/",
-      "image": "https://cdn.snkrdunk.com/uploads/media/1e392bf9-34ef-49c3-b582-b4048d2b7568.jpeg",
+      "url": "https://snkrdunk.com/articles/33840/",
+      "image": "https://cdn.snkrdunk.com/uploads/media/0cf99979-4747-4ebb-a33e-a43429ec78c0.jpeg",
       "leadSource": "SNKRDUNK",
-      "publishedAt": "2026-11-29T04:49:22.000Z",
+      "publishedAt": "2026-11-29T05:13:43.000Z",
       "sourceCount": 2,
-      "articleCount": 8,
+      "articleCount": 7,
       "categories": [
         "tcgcat",
         "new"
@@ -498,17 +511,17 @@
       ],
       "articles": [
         {
-          "title": "【ポケカ】メガルカリオZex MURの買取・相場価格と値段推移｜ハドウシーカー | スニーカーダンク",
-          "url": "https://snkrdunk.com/articles/33840/",
+          "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【11/29更新】",
+          "url": "https://snkrdunk.com/articles/33824/",
           "source": "SNKRDUNK",
-          "publishedAt": "2026-11-29T02:16:57.000Z",
+          "publishedAt": "2026-11-29T04:49:22.000Z",
           "isPR": false
         },
         {
-          "title": "【ポケカ】エーフィex SAR仕様の買取・相場価格と値段推移｜30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
-          "url": "https://snkrdunk.com/articles/32484/",
+          "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
+          "url": "https://snkrdunk.com/articles/33599/",
           "source": "SNKRDUNK",
-          "publishedAt": "2026-11-29T02:11:01.000Z",
+          "publishedAt": "2026-11-29T03:12:13.000Z",
           "isPR": false
         },
         {
@@ -523,13 +536,6 @@
           "url": "https://snkrdunk.com/articles/32581/",
           "source": "SNKRDUNK",
           "publishedAt": "2026-11-29T01:14:03.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
-          "url": "https://snkrdunk.com/articles/33599/",
-          "source": "SNKRDUNK",
-          "publishedAt": "2026-11-28T19:25:55.000Z",
           "isPR": false
         },
         {
@@ -557,10 +563,10 @@
       "leadSource": "Pokemon-France.com",
       "publishedAt": "2026-11-28T09:15:00.000Z",
       "sourceCount": 2,
-      "articleCount": 4,
+      "articleCount": 5,
       "categories": [
         "event",
-        "other"
+        "new"
       ],
       "keywords": [
         "pok",
@@ -568,6 +574,13 @@
         "pokemon-france"
       ],
       "articles": [
+        {
+          "title": "Official髭男dismとコラボしたPokémon Special Music Videを公開決定！｜ポケットモンスターオフィシャルサイト",
+          "url": "https://www.pokemon.co.jp/info/2026/11/261127_e01.html",
+          "source": "ポケットモンスターオフィシャルサイト",
+          "publishedAt": "2026-11-28T02:50:42.000Z",
+          "isPR": false
+        },
         {
           "title": "『Pokémon Champions』でウィロー博士の衣装を手に入れる方法 - Pokemon-France.com",
           "url": "https://www.pokemon-france.com/ja/news/pokemon-champions-pokemon-go-professor-willow-outfit-latias-latios-heatran-raids/",
@@ -634,42 +647,6 @@
       ]
     },
     {
-      "id": "2e799b5d3b0a",
-      "title": "【ポケモンGO新シーズン最新情報】12月1日開幕！新メガシンカ・キュレム報酬・GOツアー2027の注目情報まとめ",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOHVMYmlweHo4cWJpV25Da1VqMm5RSzROaUdlNXFqYm94RnpKcmc4UzBwb1k3LU9lMzRaYWprZVBTaktqT1BQVzZGR0VlVkExLWJqcExmTmd0ZWt0SllXSDBFd0VRYVlLejZYNk9SSVhIVGVKVXM4d0NqaXlHNEJ0d3ZtTmxPT3dWbVpDUnRKTjdRd295NGQwOHJaUVIxVXZBbGZWTUU2UFJOVWd4aUxoRWpNRmtCVjBvWGQtX0R5SVhKT0pfeFlPQUY5ZkxRZ0lYVmY5WHY3azlqVi1tOXZLRkFEbmNWNDNHZnNHbGRWNE1XbkN5aUxYZUdCeUJmY0ZXbEE?oc=5",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590086.png?date=1795537863",
-      "leadSource": "MMOexp",
-      "publishedAt": "2026-11-29T02:35:44.000Z",
-      "sourceCount": 2,
-      "articleCount": 3,
-      "categories": [
-        "other",
-        "event"
-      ],
-      "keywords": [
-        "ポケモンGO",
-        "シーズン",
-        "ボーナス"
-      ],
-      "articles": [
-        {
-          "title": "【ポケモンGO】うたた寝の途シーズンの期間とボーナス",
-          "url": "https://pokemongo.gamewith.jp/article/show/590086",
-          "source": "GameWith",
-          "publishedAt": "2026-11-28T23:52:13.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケモンGO】黄昏時の願いイベントの開催期間とボーナス",
-          "url": "https://pokemongo.gamewith.jp/article/show/586413",
-          "source": "GameWith",
-          "publishedAt": "2026-11-28T21:43:14.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "0d8d4cbdc452",
       "title": "メガスピアーは余裕でソロ周回が簡単！ / むしタイプ最強のアタッカーをゲットしておくべし【ポケモンGO】",
       "summary": "",
@@ -706,28 +683,28 @@
       ]
     },
     {
-      "id": "d0590959b184",
-      "title": "『アニポケ』ゴーストポケモンと暮らす少女・ユメコ登場 第160話あらすじ&場面カット公開",
+      "id": "f0d6aec67f34",
+      "title": "新たな出会いゲットだぜ みえ応援ポケモン「ミジュマルトレイン」運行開始 JR関西線の亀山－加茂間 ／三重",
       "summary": "",
-      "url": "https://www.oricon.co.jp/news/2495279/photo/2/",
-      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495279/20261125_215404_p_o_66708464.jpg",
-      "leadSource": "オリコンニュース",
-      "publishedAt": "2026-11-28T23:30:00.000Z",
+      "url": "https://mainichi.jp/articles/20261129/ddl/k24/020/099000c",
+      "image": "https://www.baystars.co.jp/images/common/ydb_ogp.png",
+      "leadSource": "毎日新聞",
+      "publishedAt": "2026-11-28T20:07:49.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
-        "new"
+        "other"
       ],
       "keywords": [
-        "カット",
-        "場面"
+        "出会",
+        "応援"
       ],
       "articles": [
         {
-          "title": "『ポケモン』マチエールからもらった大切なドリームボール 第143話あらすじ＆場面カット公開",
-          "url": "https://www.sanyonews.jp/article/1953265?rct",
-          "source": "山陽新聞",
-          "publishedAt": "2026-11-28T15:29:45.000Z",
+          "title": "【めざせ！どまんなかストライク】ポケモンと連携し、子どもたちと野球の出会いを応援！",
+          "url": "https://www.baystars.co.jp/news/2026/11/1127_01.php",
+          "source": "横浜DeNAベイスターズ",
+          "publishedAt": "2026-11-27T03:57:27.000Z",
           "isPR": false
         }
       ]
@@ -789,42 +766,84 @@
       ]
     },
     {
-      "id": "de99454b130a",
-      "title": "エディオン「エンタメ福袋」にポケモンカードのスペシャルセット2種！「30th CELEBRATION」を含む6BOXを抽選販売",
+      "id": "979283bd9ca1",
+      "title": "『Pokémon Champions』新ルール「レギュレーションM-D」が12月開幕！ 初の伝説ポケモン・ヒードラン参戦、ヘイラッシャ＆シャリタツも登場",
       "summary": "",
-      "url": "https://nijimen.kusuguru.co.jp/topics/668915",
-      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/e9acca1a7a314dc494cd611500732dfc.png",
-      "leadSource": "にじめん",
-      "publishedAt": "2026-11-26T11:12:00.000Z",
+      "url": "https://www.toy-people.com/jp/?p",
+      "image": "",
+      "leadSource": "玩具人 TOY PEOPLE",
+      "publishedAt": "2026-11-26T08:44:18.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
-        "tcgcat"
+        "other"
       ],
       "keywords": [
-        "box",
-        "エディオン",
-        "福袋"
+        "pok",
+        "mon",
+        "champions"
       ],
       "articles": [
         {
-          "title": "『ポケカ』30周年記念パックや「ストームエメラルダ」などを1BOXずつ収録！エディオンで「福袋セット」2種が抽選販売",
-          "url": "https://www.inside-games.jp/article/2026/11/26/191605.html",
-          "source": "インサイド",
-          "publishedAt": "2026-11-26T10:00:03.000Z",
+          "title": "「Pokémon Champions」レギュレーションM-Dが12月2日から開始！ヒードラン・ヘイラッシャ・シャリタツが参戦",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQemRZNzhpNGljeXMxZ0s3MEFMUUprRnlWZWEyQkxVVGpaWXFiZG5KV0hDcEE3VE8tazVRXzA3akFKMFIyV3B5QldQZFhNQm1QVlJoTmUwOF81eHJLaWxmb1ktOTljd2VVZzhpNkVNRk1fa0NGT2RXcGd0OGt3d3BYQ09NTdIBgwFBVV95cUxQemRZNzhpNGljeXMxZ0s3MEFMUUprRnlWZWEyQkxVVGpaWXFiZG5KV0hDcEE3VE8tazVRXzA3akFKMFIyV3B5QldQZFhNQm1QVlJoTmUwOF81eHJLaWxmb1ktOTljd2VVZzhpNkVNRk1fa0NGT2RXcGd0OGt3d3BYQ09NTQ?oc=5",
+          "source": "Saiga NAK",
+          "publishedAt": "2026-11-26T08:40:10.000Z",
           "isPR": false
         }
       ]
     }
   ],
   "churn": {
-    "previousAt": "2026-11-29T04:30:18.775Z",
-    "previousCount": 147,
-    "newCount": 14
+    "previousAt": "2026-11-29T05:00:18.862Z",
+    "previousCount": 129,
+    "newCount": 12
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-11-29T05:30:18.862Z",
+  "nextUpdateAt": "2026-11-29T06:00:21.104Z",
   "items": [
+    {
+      "id": "6564e0f708a6",
+      "title": "【ポケカ】メガルカリオZex MURの買取・相場価格と値段推移｜ハドウシーカー | スニーカーダンク",
+      "url": "https://snkrdunk.com/articles/33840/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-11-29T05:13:43.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/0cf99979-4747-4ebb-a33e-a43429ec78c0.jpeg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "595f50005623",
+      "title": "アニメ「ポケモン」長期の充電期間なぜ #エキスパートトピ（河村鳴紘） - エキスパート",
+      "url": "https://news.yahoo.co.jp/expert/articles/8c1948fece6bb1f4de91ffa2194db2e22f8f3687",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-11-29T05:01:24.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/kawamurameikou/02776805/title-1795878654935.jpeg?exp=10800",
+      "categories": [
+        "media"
+      ],
+      "series": [
+        "anime"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "d4b7db13d1dc",
       "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【11/29更新】",
@@ -839,6 +858,27 @@
       ],
       "series": [
         "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "68d26ac36563",
+      "title": "【ポケモンGO】キョダイマックスインテレオンのマックスバトルデイの期間とボーナス",
+      "url": "https://pokemongo.gamewith.jp/article/show/590252",
+      "host": "pokemongo.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-29T04:37:30.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590252.png?date=1795659515",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "go"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -860,6 +900,50 @@
       ],
       "series": [
         "main"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "01eef2d84448",
+      "title": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ",
+      "url": "https://snkrdunk.com/articles/32464/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-11-29T03:31:39.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/74dca055-76b7-4943-9d3f-553ef93c2140.jpeg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e9a0e8e52834",
+      "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
+      "url": "https://snkrdunk.com/articles/33599/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-11-29T03:12:13.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/b82bd0a8-5400-450a-9b78-af65dc6f5e0c.png",
+      "categories": [
+        "tcgcat",
+        "new"
+      ],
+      "series": [
+        "tcg",
+        "goods"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -929,27 +1013,6 @@
       "isNew": false
     },
     {
-      "id": "6564e0f708a6",
-      "title": "【ポケカ】メガルカリオZex MURの買取・相場価格と値段推移｜ハドウシーカー | スニーカーダンク",
-      "url": "https://snkrdunk.com/articles/33840/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-11-29T02:16:57.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/0cf99979-4747-4ebb-a33e-a43429ec78c0.jpeg",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "b66f414d563a",
       "title": "【ポケカ】エーフィex SAR仕様の買取・相場価格と値段推移｜30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
       "url": "https://snkrdunk.com/articles/32484/",
@@ -968,7 +1031,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b08baf3493ed",
@@ -1292,13 +1355,13 @@
     },
     {
       "id": "d0590959b184",
-      "title": "『アニポケ』ゴーストポケモンと暮らす少女・ユメコ登場 第160話あらすじ&場面カット公開",
-      "url": "https://www.oricon.co.jp/news/2495279/photo/2/",
-      "host": "oricon.co.jp",
-      "source": "オリコンニュース",
+      "title": "『アニポケ』ゴーストポケモンと暮らす少女・ユメコ登場 第160話あらすじ＆場面カット公開",
+      "url": "https://www.saga-s.co.jp/articles/-/1839841",
+      "host": "saga-s.co.jp",
+      "source": "佐賀新聞",
       "summary": "",
       "publishedAt": "2026-11-28T23:30:00.000Z",
-      "image": "https://contents.oricon.co.jp/upimg/news/2496000/2495279/20261125_215404_p_o_66708464.jpg",
+      "image": "https://saga.ismcdn.jp/mwimgs/f/0/1200m/img_f0d13399b1c7136d70fbf3d02e47e4b875961.jpg",
       "categories": [
         "new"
       ],
@@ -1621,29 +1684,6 @@
       "isNew": false
     },
     {
-      "id": "e9a0e8e52834",
-      "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
-      "url": "https://snkrdunk.com/articles/33599/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-11-28T19:25:55.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/b82bd0a8-5400-450a-9b78-af65dc6f5e0c.png",
-      "categories": [
-        "tcgcat",
-        "new"
-      ],
-      "series": [
-        "tcg",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "2d4828067ab8",
       "title": "【ポケカ】「スカーレットex＆バイオレットex スペシャルセット」の収録アイテムリスト/予約/抽選/定価/販売店舗まとめ【1/20発売】",
       "url": "https://snkrdunk.com/articles/15475/",
@@ -1682,26 +1722,6 @@
       "series": [
         "tcg"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8a0df3af32aa",
-      "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-7構築記事)",
-      "url": "https://gamewith.jp/pokemon-champions/560474",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-28T18:39:32.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560474.png?date=1778642442",
-      "categories": [
-        "community",
-        "guide"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1796,6 +1816,29 @@
       "isNew": false
     },
     {
+      "id": "b10fa8809aa3",
+      "title": "『ポケットモンスター』×スターバックスに新作コラボグッズ！国内限定シリーズとは異なる発光ピカチュウマグやマグネット式万年カレンダーが登場へ",
+      "url": "https://www.toy-people.com/jp/?p",
+      "host": "toy-people.com",
+      "source": "玩具人 TOY PEOPLE",
+      "summary": "",
+      "publishedAt": "2026-11-28T16:01:35.000Z",
+      "image": "",
+      "categories": [
+        "goodscat",
+        "new"
+      ],
+      "series": [
+        "main",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "b76506a0856d",
       "title": "【ポケポケ】フーパexデッキのレシピと評価【ポケモンカードアプリ】",
       "url": "https://gamewith.jp/pokemon-tcg-pocket/570627",
@@ -1838,25 +1881,6 @@
       "isNew": false
     },
     {
-      "id": "166cef43b97a",
-      "title": "『ポケモン』マチエールからもらった大切なドリームボール 第143話あらすじ＆場面カット公開",
-      "url": "https://www.sanyonews.jp/article/1953265?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-11-28T15:29:45.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/c/b/5/6cb56bbad9fb179caf1cf712be68d9a7_1.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "0528f7b9bb26",
       "title": "【ポケカ】メガシンフォニアの収録カードリスト一覧/最新情報【2025年8月1日発売】",
       "url": "https://snkrdunk.com/articles/28959/",
@@ -1872,25 +1896,6 @@
         "tcg",
         "goods"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3a5a0473225f",
-      "title": "ポケモンとどこいく！？【東京ホテイソン、３時のヒロイン、土佐兄弟と進化合宿】 - www.tv-tokyo.co.jp",
-      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202611/26884_202611290730.html",
-      "host": "tv-tokyo.co.jp",
-      "source": "www.tv-tokyo.co.jp",
-      "summary": "",
-      "publishedAt": "2026-11-28T15:14:09.000Z",
-      "image": "https://www.tv-tokyo.co.jp/txcms/media/pg/L/da/c1/bf595f65a2200b900b3085f66f08.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1980,25 +1985,27 @@
       "isNew": false
     },
     {
-      "id": "950283cc4d56",
-      "title": "ポケモンの「ハッピーセット」「ポケモンカード」問題 なぜここまで批判されるのか #エキスパートトピ(河村鳴紘)へのコメント",
-      "url": "https://news.yahoo.co.jp/profile/expert/comments/ed2d9060-f732-43a3-ba64-8ec82ae5c0ea",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "ecead17f70a3",
+      "title": "ポケモンセンターでホリデーキャンペーン第2弾開催！ 新作『ウインド・ウェーブ』のぬいぐるみも登場",
+      "url": "https://dengekionline.com/article/202611/95429",
+      "host": "dengekionline.com",
+      "source": "電撃オンライン",
       "summary": "",
-      "publishedAt": "2026-11-28T11:28:14.000Z",
-      "image": "https://s.yimg.jp/images/news-web/versions/20261127-93b9b54/all/images/ogp_user_commentPerma.jpg",
+      "publishedAt": "2026-11-28T09:25:00.000Z",
+      "image": "https://cimg.kgl-systems.io/camion/files/95429/ogp_ZaTC.jpg?x=1280",
       "categories": [
-        "tcgcat"
+        "goodscat",
+        "new"
       ],
       "series": [
-        "tcg"
+        "main",
+        "goods"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "a1c1b0a13c24",
@@ -2019,7 +2026,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a44a925d4240",
@@ -2086,27 +2093,6 @@
       "isNew": false
     },
     {
-      "id": "2239fd1e459b",
-      "title": "タイ初、世界で2番目の規模！「ポケモンセンターバンコク」12月1日グランドオープン。",
-      "url": "https://x-bomberth.com/20261128pokemoncenter/",
-      "host": "x-bomberth.com",
-      "source": "タイニュース・クロスボンバー",
-      "summary": "",
-      "publishedAt": "2026-11-28T06:59:21.000Z",
-      "image": "",
-      "categories": [
-        "goodscat"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "f9fd7a02ff92",
       "title": "ベストアーティスト2026＞第2部（午後7時台）のタイムテーブル ゆずがポケモンたちとSP共演 ＝LOVE、King ＆ Prince、SixTONES、T.M.Revolutionも（MANTANWEB）",
       "url": "https://news.yahoo.co.jp/articles/932e2cee38e963bc1fc02950d294056ed39a319a",
@@ -2141,6 +2127,27 @@
       "series": [
         "tcg",
         "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "950283cc4d56",
+      "title": "ポケモンの「ハッピーセット」「ポケモンカード」問題 なぜここまで批判されるのか #エキスパートトピ(河村鳴紘)へのコメント",
+      "url": "https://news.yahoo.co.jp/profile/expert/comments/ce51064f-e941-4033-ae96-05fcb6d7c492",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-11-28T05:38:51.000Z",
+      "image": "https://s.yimg.jp/images/news-web/versions/20261127-93b9b54/all/images/ogp_user_commentPerma.jpg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -2188,6 +2195,29 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "7b44a9711bea",
+      "title": "Official髭男dismとコラボしたPokémon Special Music Videを公開決定！｜ポケットモンスターオフィシャルサイト",
+      "url": "https://www.pokemon.co.jp/info/2026/11/261127_e01.html",
+      "host": "pokemon.co.jp",
+      "source": "ポケットモンスターオフィシャルサイト",
+      "summary": "",
+      "publishedAt": "2026-11-28T02:50:42.000Z",
+      "image": "https://www.pokemon.co.jp/PostImages/8fcede9d95a46bfa761db51242ccbb6ac14f2b89.png",
+      "categories": [
+        "new",
+        "goodscat"
+      ],
+      "series": [
+        "main",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "741ed54c5a88",
@@ -2276,27 +2306,6 @@
       "isNew": false
     },
     {
-      "id": "59cf37247870",
-      "title": "ポケモンユナイトはおもしろい？レビュー評価まとめ",
-      "url": "https://gamepedia.jp/apps/62432/reviews",
-      "host": "gamepedia.jp",
-      "source": "攻略大百科",
-      "summary": "",
-      "publishedAt": "2026-11-28T00:04:14.000Z",
-      "image": "https://images.gamepedia.jp/common/default_ogp.png",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "unite"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "42d44e6f3cdf",
       "title": "まだ間に合う！「ピカピカボックス2027」がポケモンセンターオンラインで追加抽選販売、ピチュー・ピカチュウ・ライチュウのぬいぐるみのうち1点をセット",
       "url": "https://www.inside-games.jp/article/2026/11/28/191709.html",
@@ -2336,7 +2345,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8228a92ca7c7",
@@ -2382,6 +2391,26 @@
       "isNew": false
     },
     {
+      "id": "2946ab70a244",
+      "title": "【ポケモンチャンピオンズ】色違いは厳選できる？",
+      "url": "https://gamewith.jp/pokemon-champions/546465",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-27T16:25:36.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/546465.png?date=1774573710",
+      "categories": [
+        "guide",
+        "community"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "8184d20d16ce",
       "title": "『Pokémon Champions』でウィロー博士の衣装を手に入れる方法 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/news/pokemon-champions-pokemon-go-professor-willow-outfit-latias-latios-heatran-raids/",
@@ -2419,7 +2448,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d177539396e2",
@@ -2461,17 +2490,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "029feb1ab7ab",
       "title": "『ポケカ』のカードイラストを基に立体化！カードと一緒に飾れる台座付きフィギュア新作「30th CELEBRATION」が抽選販売",
-      "url": "https://www.inside-games.jp/article/2026/11/27/191693.html",
-      "host": "inside-games.jp",
-      "source": "インサイド",
+      "url": "https://news.yahoo.co.jp/articles/fb2b6937f4bec071ddb0b798443aba3d329fd65d",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-11-27T13:00:02.000Z",
-      "image": "https://www.inside-games.jp/imgs/ogp_f/1810205.jpg",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00000068-isd-000-1-view.jpg?exp=10800",
       "categories": [
         "tcgcat",
         "new"
@@ -2619,6 +2648,27 @@
       "isNew": false
     },
     {
+      "id": "1070537cbbf1",
+      "title": "なにわ男子、アニメ「ポケモン」30周年記念番組のMCに就任 レインボーも",
+      "url": "https://www.nikkansports.com/entertainment/photonews/photonews_nsInc_202611270001833-1.html",
+      "host": "nikkansports.com",
+      "source": "日刊スポーツ",
+      "summary": "",
+      "publishedAt": "2026-11-27T10:54:32.000Z",
+      "image": "https://www.nikkansports.com/entertainment/news/img/202611270001833-w1300_1.jpg",
+      "categories": [
+        "media"
+      ],
+      "series": [
+        "anime"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "7d3bc5c16735",
       "title": "「ポケットモンスター ウインド・ウェーブ」，パートナーポケモン3匹のぬいぐるみが12月3日に発売決定",
       "url": "https://www.4gamer.net/games/986/G098683/20261127042/",
@@ -2746,27 +2796,6 @@
       "isNew": false
     },
     {
-      "id": "1070537cbbf1",
-      "title": "なにわ男子、アニメ「ポケモン」30周年記念番組のMCに就任 レインボーも",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SLVpyWThsSnRsOG5NcGN6alNmbmcyMDdpZmJqOWdrOXpIRndpR0dDTUo5LXlWZms0clZGMmRoWENrLVhLTUgwNGZBbVBUZmJRdE9jQXduSE9KbXQ3dmwxMGd4NzNEbDhDWFY1Q3ZGMTFzWnFnSkpnS1RHM0tQYkHSAX9BVV95cUxPUi1aclk4bEp0bDhuTXBjempTZm5nMjA3aWZiajlnazl6SEZ3aUdHQ01KOS15VmZrNHJWRjJkaFhDay1YS01IMDRmQW1QVGZiUXRPY0F3bkhPSm10N3ZsMTBneDczRGw4Q1hWNUN2RjExc1pxZ0pKZ0tURzNLUGJB?oc=5",
-      "host": "nikkansports.com",
-      "source": "日刊スポーツ",
-      "summary": "",
-      "publishedAt": "2026-11-27T10:30:00.000Z",
-      "image": "",
-      "categories": [
-        "media"
-      ],
-      "series": [
-        "anime"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "ec62c07e553e",
       "title": "【11月26日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
       "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/pokemon-card-lottery-information-2026/blt9aa2212834fd35bf",
@@ -2790,6 +2819,25 @@
       "isNew": false
     },
     {
+      "id": "1ae8258b2180",
+      "title": "スマホで遊べる無料のポケモンゲームアプリまとめ｜2026年最新",
+      "url": "https://gamewith.jp/gamedb/article/show/297300?from",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-11-27T10:13:45.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/297300.png?t=1633432345",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "5fe5ad261726",
       "title": "ゲームフリーク描き下ろしアートを使用！ポケモン30周年テーマ「つづく」を描いたグッズが12月5日よりポケモンセンターに登場",
       "url": "https://www.ndw.jp/pokemon-goods-261127-03/",
@@ -2809,6 +2857,65 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "818b3808f051",
+      "title": "【ポケモンフレンダ】エクストレジャー3だん でんせつのつばさ トリプルキャンペーン！",
+      "url": "https://shop.pokemon.co.jp/ja/shop/common/events/202611/000734.html",
+      "host": "shop.pokemon.co.jp",
+      "source": "ポケットモンスターオフィシャルサイト",
+      "summary": "",
+      "publishedAt": "2026-11-27T09:54:00.000Z",
+      "image": "https://shop.pokemon.co.jp/ja/shop/common/images/216766c3180f220ca3811ea1cead18416804a814.jpg",
+      "categories": [
+        "event"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "76ac86a5edfc",
+      "title": "「ぽこ あ ポケモン」オフィシャル攻略ガイドが発売！全ポケモンずかん、全生息地ずかん、全コレクション（アイテム）の入手方法などを掲載",
+      "url": "https://www.gamer.ne.jp/news/202611270035/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-11-27T09:47:36.000Z",
+      "image": "",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "88ce3de51ba3",
+      "title": "おはスタ【ポケモン情報をチェック！＆ハナコのアニポケルームでクイズに挑戦！】",
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202611/14189_202611270705.html",
+      "host": "tv-tokyo.co.jp",
+      "source": "テレビ東京",
+      "summary": "",
+      "publishedAt": "2026-11-27T09:42:57.000Z",
+      "image": "https://www.tv-tokyo.co.jp/txcms/media/pg/L/609700629b339a9b26df0252f5eddcef.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "6483488636b9",
@@ -2927,7 +3034,7 @@
       "source": "GAME Watch",
       "summary": "ポケモンは、ポケモン関連商品を扱うオフィシャルショップ「ポケモンセンター」にて「ポケットモンスター ウインド・ウェーブ」で冒険の最初のパートナーとなる、ポケモンたちのぬいぐるみ3種を12月5日に発売する。価格は各2,200円。ポケモンセンターオンラインでは12月3日10時より取り扱いが開始する。",
       "publishedAt": "2026-11-27T05:58:22.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2159/976/000.jpg",
+      "image": "",
       "categories": [
         "goodscat"
       ],
@@ -3088,6 +3195,25 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "7493c755a132",
+      "title": "【めざせ！どまんなかストライク】ポケモンと連携し、子どもたちと野球の出会いを応援！",
+      "url": "https://www.baystars.co.jp/news/2026/11/1127_01.php",
+      "host": "baystars.co.jp",
+      "source": "横浜DeNAベイスターズ",
+      "summary": "",
+      "publishedAt": "2026-11-27T03:57:27.000Z",
+      "image": "https://www.baystars.co.jp/images/common/ydb_ogp.png",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -3151,7 +3277,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6257a847e1ee",
@@ -3216,7 +3342,7 @@
       "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "756e8e52521b",
@@ -3237,7 +3363,7 @@
       "isPR": true,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b264e5805d63",
@@ -3327,27 +3453,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "de99454b130a",
-      "title": "エディオン「エンタメ福袋」にポケモンカードのスペシャルセット2種！「30th CELEBRATION」を含む6BOXを抽選販売",
-      "url": "https://nijimen.kusuguru.co.jp/topics/668915",
-      "host": "nijimen.kusuguru.co.jp",
-      "source": "にじめん",
-      "summary": "",
-      "publishedAt": "2026-11-26T11:12:00.000Z",
-      "image": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/e9acca1a7a314dc494cd611500732dfc.png",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "1306574e5bfd",
@@ -3512,7 +3617,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5092e28f3fd5",
@@ -3526,29 +3631,6 @@
       "categories": [
         "community",
         "event"
-      ],
-      "series": [
-        "go",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "38b61491a8bb",
-      "title": "『ポケモンGO(Pokémon GO)』×『Pokémon Champions』コラボイベント開催！ラティアスやラティオスらがレイドに登場",
-      "url": "https://gamewith.jp/gamedb/982/articles/66289",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-11-26T05:09:26.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/982/rectangle/66289.png?t=1795669786",
-      "categories": [
-        "event",
-        "goodscat"
       ],
       "series": [
         "go",
