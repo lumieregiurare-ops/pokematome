@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-05T19:30:21.353Z",
+  "updatedAt": "2026-12-05T20:00:17.771Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 141,
+  "total": 139,
   "todayCount": 20,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 28
+      "count": 29
     },
     {
       "id": "update",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 17
+      "count": 16
     },
     {
       "id": "community",
@@ -57,14 +57,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 24
+      "count": 23
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 15
+      "count": 16
     },
     {
       "id": "go",
@@ -89,7 +89,7 @@
     {
       "id": "sleep",
       "label": "スリープ",
-      "count": 2
+      "count": 0
     },
     {
       "id": "goods",
@@ -109,15 +109,15 @@
     },
     {
       "name": "山陽新聞",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Pokemon-France.com",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Yahoo!ニュース",
-      "count": 8
+      "count": 9
     },
     {
       "name": "オリコンニュース",
@@ -176,10 +176,6 @@
       "count": 1
     },
     {
-      "name": "ウレぴあ総研",
-      "count": 1
-    },
-    {
       "name": "ファミ通",
       "count": 1
     },
@@ -197,10 +193,6 @@
     },
     {
       "name": "https://mediadogs.jp/",
-      "count": 1
-    },
-    {
-      "name": "wowKorea",
       "count": 1
     },
     {
@@ -257,10 +249,6 @@
     },
     {
       "name": "Nintendo",
-      "count": 1
-    },
-    {
-      "name": "リアルサウンド",
       "count": 1
     },
     {
@@ -651,12 +639,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-05T19:00:21.448Z",
-    "previousCount": 140,
-    "newCount": 4
+    "previousAt": "2026-12-05T19:30:21.353Z",
+    "previousCount": 141,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-05T20:00:21.353Z",
+  "nextUpdateAt": "2026-12-05T20:30:17.771Z",
   "items": [
     {
       "id": "07068a774ad8",
@@ -680,6 +668,29 @@
       "isNew": false
     },
     {
+      "id": "1c77f0d64ed5",
+      "title": "【ポケカ】ブラックボルトの当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
+      "url": "https://snkrdunk.com/articles/28051/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-05T17:02:31.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/f2ed19ef-5384-4573-a590-fed41cc15e89.jpeg",
+      "categories": [
+        "tcgcat",
+        "new"
+      ],
+      "series": [
+        "tcg",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "41d3ba27e5de",
       "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/5更新】",
       "url": "https://snkrdunk.com/articles/33304/",
@@ -694,26 +705,6 @@
       "series": [
         "tcg"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8a0df3af32aa",
-      "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-8構築記事)",
-      "url": "https://gamewith.jp/pokemon-champions/560474",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T16:44:23.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560474.png?date=1778642442",
-      "categories": [
-        "community",
-        "guide"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -943,7 +934,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f027eb3b3fbb",
@@ -966,7 +957,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8f79a7ff5f42",
@@ -1099,6 +1090,25 @@
       "isNew": false
     },
     {
+      "id": "9b7d03f2a818",
+      "title": "【ポケモンチャンピオンズ】ふしぎなおくりもの一覧と受け取り方｜シリアルコード",
+      "url": "https://gamewith.jp/pokemon-champions/546434",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T14:28:09.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/546434.png?date=1775445656",
+      "categories": [
+        "community"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "114719810f4b",
       "title": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク",
       "url": "https://snkrdunk.com/articles/32425/",
@@ -1115,6 +1125,26 @@
         "tcg",
         "goods"
       ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "8a0df3af32aa",
+      "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-8構築記事)",
+      "url": "https://gamewith.jp/pokemon-champions/560474",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-05T13:51:25.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560474.png?date=1778642442",
+      "categories": [
+        "community",
+        "guide"
+      ],
+      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1252,25 +1282,6 @@
       "isNew": false
     },
     {
-      "id": "494fb77fe74b",
-      "title": "即買いおすすめ！バレンタイン限定「ポケモン」チョコレートは人気キャラの“豪華パッケージ”がすごい",
-      "url": "https://ure.pia.co.jp/articles/-/3597869",
-      "host": "ure.pia.co.jp",
-      "source": "ウレぴあ総研",
-      "summary": "",
-      "publishedAt": "2026-12-05T13:05:00.000Z",
-      "image": "https://urepia.ismcdn.jp/mwimgs/2/4/-/img_24bb11d32a22e2eef39e140f82645e79125727.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "c774ac346a44",
       "title": "【ポケカ】ハドウシーカーの当たりランキング/買取相場/カードリスト/封入率/予約抽選/値段まとめ【12/5更新】",
       "url": "https://snkrdunk.com/articles/31684/",
@@ -1328,29 +1339,6 @@
         "community"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1c77f0d64ed5",
-      "title": "【ポケカ】ブラックボルトの当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
-      "url": "https://snkrdunk.com/articles/28051/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-05T11:47:52.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/f2ed19ef-5384-4573-a590-fed41cc15e89.jpeg",
-      "categories": [
-        "tcgcat",
-        "new"
-      ],
-      "series": [
-        "tcg",
-        "goods"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1528,7 +1516,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eb05c6fbba49",
@@ -1572,6 +1560,29 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "113be0effefc",
+      "title": "【きょうから】スタバ×ポケモンがコラボ ピカチュウの新作ラテ＆全41アイテムが登場【アイテム詳細あり】",
+      "url": "https://www.sanyonews.jp/article/1996829?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:19:28.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/3/5/1/2/3512d0a53b2d9c14ca5b664c08a9b6a3_1.jpg",
+      "categories": [
+        "new",
+        "goodscat"
+      ],
+      "series": [
+        "main",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "4e9f3981194c",
@@ -2027,7 +2038,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "227b0cfd93d6",
@@ -2088,25 +2099,6 @@
       "series": [
         "goods"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9b7d03f2a818",
-      "title": "【ポケモンチャンピオンズ】ふしぎなおくりもの一覧と受け取り方｜シリアルコード",
-      "url": "https://gamewith.jp/pokemon-champions/546434",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-04T19:08:26.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/546434.png?date=1775445656",
-      "categories": [
-        "community"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -2252,28 +2244,6 @@
       ],
       "series": [
         "unite"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "792ad83d8e53",
-      "title": "すっぴんパウダーがPokémon Sleepとコラボ！限定デザイン全4種が登場",
-      "url": "https://www.wowkorea.jp/woman/read/160109.html",
-      "host": "wowkorea.jp",
-      "source": "wowKorea",
-      "summary": "",
-      "publishedAt": "2026-12-04T13:12:51.000Z",
-      "image": "https://www.wowkorea.jp/img/topic/32/160109/318145_1280W.jpg",
-      "categories": [
-        "goodscat"
-      ],
-      "series": [
-        "sleep",
-        "goods"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -3454,12 +3424,12 @@
     {
       "id": "d88e39ae74c7",
       "title": "ポケモン30周年グッズ『Pokémon Timeless Adventure』オンライン販売開始 「つづく」テーマにした描き下ろしイラスト",
-      "url": "https://realsound.jp/tech/2026/12/post-2602068.html",
-      "host": "realsound.jp",
-      "source": "リアルサウンド",
+      "url": "https://news.yahoo.co.jp/articles/a79a24423fa959a5b924c6295e952999e8460c80/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
-      "publishedAt": "2026-12-03T01:00:05.000Z",
-      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261203-30th_pokemon-99.jpeg",
+      "publishedAt": "2026-12-03T01:01:31.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4zy6sYLab_uTzF5AbOKVdInlWTQWXw4iW2DmMdJy2PyGYypi0DHJao8J3XGUrIXDd27Q6Nq1049HlzDVtS6BZzSxF92p6QDaGNf5EwVkKw2EjnwXEmeRJ0zZGXKHV-ShZw==",
       "categories": [
         "goodscat"
       ],
@@ -3567,27 +3537,6 @@
         "guide"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "5498f2965878",
-      "title": "『Pokémon Sleep』12月3日に「なかよしマイル」登場、さかのぼりプレゼントとヒスイガーディも - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/news/pokemon-sleep-friendship-miles-december-3-retroactive-gift-hisuian-growlithe/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/12/pokemon-sleep-caninos-hisui-lot-renforcement.png",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "sleep"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
