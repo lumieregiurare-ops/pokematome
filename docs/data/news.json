@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T22:30:17.329Z",
+  "updatedAt": "2026-12-06T23:00:21.039Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 128,
-  "todayCount": 10,
+  "total": 124,
+  "todayCount": 13,
   "categories": [
     {
       "id": "new",
@@ -27,7 +27,7 @@
     {
       "id": "tcgcat",
       "label": "カード",
-      "count": 44
+      "count": 41
     },
     {
       "id": "goodscat",
@@ -37,12 +37,12 @@
     {
       "id": "media",
       "label": "アニメ・映画・音楽",
-      "count": 9
+      "count": 10
     },
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 9
+      "count": 7
     },
     {
       "id": "community",
@@ -57,29 +57,29 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 23
+      "count": 24
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 18
+      "count": 16
     },
     {
       "id": "go",
       "label": "ポケモンGO",
-      "count": 14
+      "count": 15
     },
     {
       "id": "tcg",
       "label": "ポケカ",
-      "count": 45
+      "count": 41
     },
     {
       "id": "anime",
       "label": "アニメ・映画",
-      "count": 7
+      "count": 8
     },
     {
       "id": "unite",
@@ -101,23 +101,23 @@
   "sources": [
     {
       "name": "GameWith",
-      "count": 23
+      "count": 21
     },
     {
       "name": "SNKRDUNK",
-      "count": 19
+      "count": 18
     },
     {
       "name": "山陽新聞",
-      "count": 13
-    },
-    {
-      "name": "Pokemon-France.com",
-      "count": 12
+      "count": 14
     },
     {
       "name": "Yahoo!ニュース",
-      "count": 10
+      "count": 9
+    },
+    {
+      "name": "Pokemon-France.com",
+      "count": 8
     },
     {
       "name": "インサイド",
@@ -125,18 +125,22 @@
     },
     {
       "name": "オリコンニュース",
-      "count": 4
+      "count": 5
     },
     {
       "name": "ウォーカープラス",
       "count": 3
     },
     {
-      "name": "AppMedia",
+      "name": "TBS NEWS DIG",
+      "count": 3
+    },
+    {
+      "name": "リアルサウンド",
       "count": 2
     },
     {
-      "name": "TBS NEWS DIG",
+      "name": "AppMedia",
       "count": 2
     },
     {
@@ -144,12 +148,12 @@
       "count": 2
     },
     {
-      "name": "アニメ！アニメ！",
+      "name": "ニコニコニュース",
       "count": 2
     },
     {
-      "name": "ニコニコニュース",
-      "count": 2
+      "name": "共同通信PRワイヤー",
+      "count": 1
     },
     {
       "name": "夜景FAN",
@@ -164,7 +168,7 @@
       "count": 1
     },
     {
-      "name": "電撃ホビーウェブ",
+      "name": "映画の時間",
       "count": 1
     },
     {
@@ -208,15 +212,15 @@
       "count": 1
     },
     {
-      "name": "リアルサウンド",
-      "count": 1
-    },
-    {
       "name": "wowKorea",
       "count": 1
     },
     {
       "name": "攻略大百科",
+      "count": 1
+    },
+    {
+      "name": "アニメ！アニメ！",
       "count": 1
     },
     {
@@ -349,17 +353,24 @@
       "leadSource": "TBS NEWS DIG",
       "publishedAt": "2026-12-05T18:55:05.000Z",
       "sourceCount": 3,
-      "articleCount": 4,
+      "articleCount": 5,
       "categories": [
         "event",
-        "goodscat"
+        "other"
       ],
       "keywords": [
         "ポケモンGO",
-        "イベント",
-        "開催"
+        "tbs",
+        "news"
       ],
       "articles": [
+        {
+          "title": "ポケモンGO参加者にも影響 東北新幹線一時運転見合わせ 運転再開も最大約2時間の遅れ | TBS NEWS DIG",
+          "url": "https://newsdig.tbs.co.jp/articles/embed/3070097",
+          "source": "TBS NEWS DIG",
+          "publishedAt": "2026-12-05T17:01:26.000Z",
+          "isPR": false
+        },
         {
           "title": "「ポケモンGO」仙台イベントに国内外から約85万人 前回は経済効果約74億円 ホテル高騰も | TBS NEWS DIG",
           "url": "https://newsdig.tbs.co.jp/articles/embed/3073194",
@@ -428,7 +439,7 @@
       "leadSource": "GameWith",
       "publishedAt": "2026-12-06T19:35:27.000Z",
       "sourceCount": 2,
-      "articleCount": 19,
+      "articleCount": 15,
       "categories": [
         "tcgcat",
         "event"
@@ -461,13 +472,6 @@
           "isPR": false
         },
         {
-          "title": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ",
-          "url": "https://snkrdunk.com/articles/32464/",
-          "source": "SNKRDUNK",
-          "publishedAt": "2026-12-06T14:46:45.000Z",
-          "isPR": false
-        },
-        {
           "title": "【ポケポケ】デュアルフュージョンの収録カードと当たりカード一覧【ポケモンカードアプリ】",
           "url": "https://gamewith.jp/pokemon-tcg-pocket/583349",
           "source": "GameWith",
@@ -493,6 +497,13 @@
           "url": "https://gamewith.jp/pokemon-tcg-pocket/565898",
           "source": "GameWith",
           "publishedAt": "2026-12-06T10:13:14.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【ポケカ】ニンジャスピナーの再販はいつ？再販入荷情報まとめ【12/6更新】",
+          "url": "https://snkrdunk.com/articles/31695/",
+          "source": "SNKRDUNK",
+          "publishedAt": "2026-12-06T09:02:21.000Z",
           "isPR": false
         }
       ]
@@ -634,13 +645,41 @@
       ]
     },
     {
+      "id": "57a352f9a195",
+      "title": "ポケカ30周年「エーフィ・ブラッキー」デッキセット、ポケセンオンラインの抽選は12月7日16時59分まで 当選の大半は本人認証済み枠",
+      "summary": "",
+      "url": "https://kyodonewsprwire.jp/corp/shioj/12990/",
+      "image": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/pokeca30th20261207-cover.jpg",
+      "leadSource": "共同通信PRワイヤー",
+      "publishedAt": "2026-12-06T22:49:04.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "tcgcat"
+      ],
+      "keywords": [
+        "ポケカ",
+        "エーフィ",
+        "ブラッキー"
+      ],
+      "articles": [
+        {
+          "title": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ",
+          "url": "https://snkrdunk.com/articles/32464/",
+          "source": "SNKRDUNK",
+          "publishedAt": "2026-12-06T14:46:45.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "a134d671500b",
       "title": "懐かしさあふれる！1996年発売のポケモンキッズが復刻、「ピカチュウ」「リザードン」など全11種",
       "summary": "「ポケモンキッズ ポケモン30周年記念編」は2026年12月28日に発売。価格は275円（税込）。",
       "url": "https://www.inside-games.jp/article/2026/12/06/192170.html",
       "image": "https://www.inside-games.jp/imgs/rss/1810543.jpg",
       "leadSource": "インサイド",
-      "publishedAt": "2026-12-06T21:14:17.000Z",
+      "publishedAt": "2026-12-06T21:00:16.000Z",
       "sourceCount": 2,
       "articleCount": 2,
       "categories": [
@@ -653,10 +692,10 @@
       ],
       "articles": [
         {
-          "title": "“なみのりピカチュウ”が立体化 『ポケモンキッズ 30周年スペシャルvol.4』発売（リアルサウンド）",
-          "url": "https://news.yahoo.co.jp/articles/eb62b44873f7cbd36fbbe4e16a4ed12d9d3a49d0",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-06T21:14:17.000Z",
+          "title": "“なみのりピカチュウ”が立体化 『ポケモンキッズ 30周年スペシャルvol.4』発売",
+          "url": "https://realsound.jp/tech/2026/12/post-2601714.html",
+          "source": "リアルサウンド",
+          "publishedAt": "2026-12-06T21:00:16.000Z",
           "isPR": false
         }
       ]
@@ -718,16 +757,65 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "c27fd4f1186c",
+      "title": "ポケモン新番組でサトシ久々に登場へ リコやロイ含め過去の活躍シーン＆エピソード深掘り紹介 (オリコン)",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/b849f26bfae5cf786e64020a5ee986f55493617e/images/000",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ44_CK-Rli-zWrVRsI8zrSqKU2syk4-VH6TV5cLt6OO6LIVLzZwInGsSUGlwsHiWF6iAlgoIZXd-VuEd7oR8pjFDEuxilKqW_iYHAB8QyLeTl",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-12-04T10:25:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "サトシ",
+        "シーン",
+        "エピソード"
+      ],
+      "articles": [
+        {
+          "title": "画像・写真 | ポケモン新番組でサトシ久々に登場へ リコやロイ含め過去の活躍シーン＆エピソード深掘り紹介 5枚目",
+          "url": "https://www.oricon.co.jp/news/2497496/photo/5/",
+          "source": "オリコンニュース",
+          "publishedAt": "2026-12-04T10:25:00.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-06T22:00:26.007Z",
-    "previousCount": 10,
-    "newCount": 118
+    "previousAt": "2026-12-06T22:30:17.329Z",
+    "previousCount": 128,
+    "newCount": 5
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-06T23:00:17.329Z",
+  "nextUpdateAt": "2026-12-06T23:30:21.039Z",
   "items": [
+    {
+      "id": "57a352f9a195",
+      "title": "ポケカ30周年「エーフィ・ブラッキー」デッキセット、ポケセンオンラインの抽選は12月7日16時59分まで 当選の大半は本人認証済み枠",
+      "url": "https://kyodonewsprwire.jp/corp/shioj/12990/",
+      "host": "kyodonewsprwire.jp",
+      "source": "共同通信PRワイヤー",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:49:04.000Z",
+      "image": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/pokeca30th20261207-cover.jpg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "48e586eb3ee8",
       "title": "グラニフの『ポケモン』グッズに注目！カントー御三家の長袖Tシャツ、背中のモンスターボールがお洒落なパーカーなど豊富なデザイン",
@@ -748,17 +836,17 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9b9ede543f14",
-      "title": "“なみのりピカチュウ”が立体化 『ポケモンキッズ 30周年スペシャルvol.4』発売（リアルサウンド）",
-      "url": "https://news.yahoo.co.jp/articles/eb62b44873f7cbd36fbbe4e16a4ed12d9d3a49d0",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "title": "“なみのりピカチュウ”が立体化 『ポケモンキッズ 30周年スペシャルvol.4』発売",
+      "url": "https://realsound.jp/tech/2026/12/post-2601714.html",
+      "host": "realsound.jp",
+      "source": "リアルサウンド",
       "summary": "",
-      "publishedAt": "2026-12-06T21:14:17.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00010008-realsound-000-1-view.jpg?exp=10800",
+      "publishedAt": "2026-12-06T21:00:16.000Z",
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261207-pokemonkids-99.jpeg",
       "categories": [
         "other"
       ],
@@ -769,7 +857,46 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "8a0df3af32aa",
+      "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-8構築記事)",
+      "url": "https://gamewith.jp/pokemon-champions/560474",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-06T20:08:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560474.png?date=1778642442",
+      "categories": [
+        "community",
+        "guide"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "2a5d6d7ae3ad",
+      "title": "“ポケモン好き”藤田ニコル、「泊まれるモンスターボール」を体験 パジャマはピカチュウデザイン",
+      "url": "https://www.sanyonews.jp/article/1996443?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-06T20:03:45.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/6/e/a/2/6ea2d95c2728c9cbdc62d8a7a854aee5_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
     },
     {
       "id": "e41eb70d22fe",
@@ -790,7 +917,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0051ca37f286",
@@ -811,7 +938,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "21beed7ca646",
@@ -832,7 +959,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9b7d03f2a818",
@@ -851,7 +978,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c6461791bd58",
@@ -870,21 +997,24 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "2a5d6d7ae3ad",
-      "title": "“ポケモン好き”藤田ニコル、「泊まれるモンスターボール」を体験 パジャマはピカチュウデザイン",
-      "url": "https://www.sanyonews.jp/article/1996443?kw",
+      "id": "468c019ca3a0",
+      "title": "アディダス『ポケモン』コラボ靴を発表 ピカチュウから着想「メガライドF50」",
+      "url": "https://www.sanyonews.jp/article/1993748?kw",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-06T16:13:20.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/e/a/2/6ea2d95c2728c9cbdc62d8a7a854aee5_1.jpg",
+      "publishedAt": "2026-12-06T16:21:18.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/2/9/c/a/29ca8a37186b62fa8e6cf70d9727f699_1.jpg",
       "categories": [
-        "other"
+        "new",
+        "goodscat"
       ],
-      "series": [],
+      "series": [
+        "goods"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -909,7 +1039,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c902cbc90842",
@@ -929,7 +1059,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ce54ab3dcd6f",
@@ -950,7 +1080,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "01eef2d84448",
@@ -971,7 +1101,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8353103bff63",
@@ -992,7 +1122,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d45a80a54d85",
@@ -1013,26 +1143,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ef78fb7e5e59",
-      "title": "ポケモン X・Y攻略：シャラジムのコルニ、ファイトバッジと初めてのメガシンカ - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-x-and-y/walkthrough-15/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-06T14:11:48.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c774ac346a44",
@@ -1055,28 +1166,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "36ab5d08e07b",
-      "title": "ポケポケのトレーナーズカード：効果と使い方 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/tcg-pocket/trainer-cards/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-06T12:48:25.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "08e34cb6f071",
@@ -1099,7 +1189,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c47740b0d0a2",
@@ -1120,7 +1210,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "61c3094b2cbe",
@@ -1142,7 +1232,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "56fe73dfb913",
@@ -1165,7 +1255,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b84633ca8ab5",
@@ -1186,7 +1276,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bb16bf4a045f",
@@ -1209,7 +1299,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e9a0e8e52834",
@@ -1232,7 +1322,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0d98dcfdd47d",
@@ -1251,7 +1341,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "05b09cc76a18",
@@ -1273,7 +1363,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2fd4a457e09d",
@@ -1313,27 +1403,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "8a0df3af32aa",
-      "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-8構築記事)",
-      "url": "https://gamewith.jp/pokemon-champions/560474",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-06T09:37:17.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560474.png?date=1778642442",
-      "categories": [
-        "community",
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f42f0aec37ba",
@@ -1356,7 +1426,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bd5fd072f007",
@@ -1377,7 +1447,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3883f172a330",
@@ -1398,7 +1468,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cd35024adaa9",
@@ -1417,7 +1487,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2d4828067ab8",
@@ -1441,7 +1511,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f9a856825c6c",
@@ -1462,7 +1532,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3796b0028033",
@@ -1480,6 +1550,27 @@
       "series": [
         "tcg",
         "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "8293cb75debc",
+      "title": "ポケモン：ワイルドカードの上映スケジュール・映画情報",
+      "url": "https://movie.jorudan.co.jp/film/103354/",
+      "host": "movie.jorudan.co.jp",
+      "source": "映画の時間",
+      "summary": "",
+      "publishedAt": "2026-12-06T08:17:00.000Z",
+      "image": "https://movie.jorudan.co.jp/film/images/010/640/103354.jpg",
+      "categories": [
+        "media"
+      ],
+      "series": [
+        "anime"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1506,7 +1597,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7de97ecc0d62",
@@ -1528,25 +1619,6 @@
       "isNew": false
     },
     {
-      "id": "cb0d3652f506",
-      "title": "シオンタウンのポケモンタワー：シルフスコープ、ガラガラのゆうれい、フジ老人――『赤・緑』から『Let's Go!』までの攻略ガイド - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/jeux-video/pokemon-tower-lavender-town-silph-scope-marowak-guide/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-06T07:58:09.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/12/tour-pokemon-lavanville-fantome-ossatueur.jpg",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "55e5467c096b",
       "title": "【ファイアレッドリーフグリーン】第三世代の仕様と最新世代との違い【ポケモンFRLG】",
       "url": "https://appmedia.jp/pokemon_frlg/79776995",
@@ -1563,7 +1635,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "116193a7541f",
@@ -1585,7 +1657,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eb05c6fbba49",
@@ -1606,7 +1678,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5ebbbec1eed8",
@@ -1627,7 +1699,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "833ac77d5fe0",
@@ -1648,7 +1720,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a9a680d7381d",
@@ -1666,28 +1738,6 @@
       "series": [
         "main",
         "anime"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "cd622bc81c58",
-      "title": "バンプレストのソフビフィギュア、「ポケットモンスター SOFVIMATES～カメックス～」が登場！",
-      "url": "https://hobby.dengeki.com/news/3245177/",
-      "host": "hobby.dengeki.com",
-      "source": "電撃ホビーウェブ",
-      "summary": "ソフビフィギュアシリーズ「SOFVIMATES」にカメックスが登場！バンプレストのクレーンゲーム用景品として12月15日（火）より登場予定！ #ポケモン #プライズ",
-      "publishedAt": "2026-12-06T04:00:00.000Z",
-      "image": "https://hobby.dengeki.com/ss/hobby/2026/11/668w_668h-2_yv5NwmjDeh7SF8SsiewQmbV_mAeSOj1r_Oibtc64_reMzBhhoQBL_tGXzO-pH4yOp.jpg",
-      "categories": [
-        "goodscat"
-      ],
-      "series": [
-        "main",
-        "goods"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1715,7 +1765,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d3ff1e267aad",
@@ -1736,7 +1786,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4db777157443",
@@ -1757,7 +1807,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a134d671500b",
@@ -1801,7 +1851,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "01e6f654bf7f",
@@ -1822,7 +1872,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b76506a0856d",
@@ -1843,49 +1893,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "d5c5bcf99cc6",
-      "title": "基本炎エネルギー No.084/246 — BWプロモカード (ポケカ) - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/cards/jp-bwp-27440-bwp/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-06T00:36:58.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/tcg/ja/pcj/BWP/27440.webp",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "dc6d1605bf3a",
-      "title": "【ポケポケ】ビークインexデッキのレシピと評価【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/570623",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-06T00:32:04.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/570623.png?date=1785392810",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "371e611cb617",
@@ -1895,7 +1903,7 @@
       "source": "電撃オンライン",
       "summary": "",
       "publishedAt": "2026-12-06T00:00:00.000Z",
-      "image": "https://cimg.kgl-systems.io/camion/files/95093/ogp_kYam.jpg?x=1280",
+      "image": "",
       "categories": [
         "goodscat"
       ],
@@ -1906,7 +1914,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b61b620b5c18",
@@ -1927,7 +1935,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b691e2832f7f",
@@ -1948,7 +1956,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "98d73373d052",
@@ -1967,7 +1975,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1034c95617ae",
@@ -1986,7 +1994,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2139945ba934",
@@ -2007,7 +2015,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0fac7704e73e",
@@ -2030,7 +2038,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "041ed251f2cf",
@@ -2051,22 +2059,22 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
-      "id": "780ca96f34b4",
-      "title": "【ポケカ】ポケモンカード151の再販はいつ？再販入荷情報まとめ【10/10更新】",
-      "url": "https://snkrdunk.com/articles/18862/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
+      "id": "070152256123",
+      "title": "ポケモンGO参加者にも影響 東北新幹線一時運転見合わせ 運転再開も最大約2時間の遅れ | TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/embed/3070097",
+      "host": "newsdig.tbs.co.jp",
+      "source": "TBS NEWS DIG",
       "summary": "",
-      "publishedAt": "2026-12-05T17:28:29.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20231130021213-0.jpeg",
+      "publishedAt": "2026-12-05T17:01:26.000Z",
+      "image": "https://newsdig.ismcdn.jp/mwimgs/c/1/1200w/img_c18f586adcd56559c01c6e3f0899383b93389.jpg",
       "categories": [
-        "tcgcat"
+        "other"
       ],
       "series": [
-        "tcg"
+        "go"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -2091,7 +2099,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "08ae5b5790d9",
@@ -2112,7 +2120,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0110addce189",
@@ -2133,7 +2141,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bfe899d91a81",
@@ -2178,28 +2186,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "5c0105dfceb5",
-      "title": "【ポケポケ】トレーナーズのカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/466475",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-05T11:39:31.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/466475.png?date=1730620805",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "97b50a8bfbca",
@@ -2220,7 +2207,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "113be0effefc",
@@ -2243,7 +2230,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "09e28c8cfbdb",
@@ -2264,7 +2251,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d0590959b184",
@@ -2283,7 +2270,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f44b0eadb0a7",
@@ -2305,7 +2292,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "baa826caa05d",
@@ -2327,7 +2314,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fd9abf1a278e",
@@ -2346,7 +2333,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "370fb3b1652c",
@@ -2367,7 +2354,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9f671a8362f5",
@@ -2387,7 +2374,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8a9fb5a141bd",
@@ -2431,7 +2418,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5d6af1f077c1",
@@ -2452,7 +2439,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b1b68016de50",
@@ -2471,7 +2458,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "74c37e1832ec",
@@ -2491,7 +2478,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7b1c909ca17f",
@@ -2512,7 +2499,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ab0ffa13185f",
@@ -2533,7 +2520,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6dd4b62a455e",
@@ -2556,7 +2543,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c784961cf76b",
@@ -2579,7 +2566,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "195982366629",
@@ -2600,7 +2587,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "227b0cfd93d6",
@@ -2623,7 +2610,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b13e429ca15b",
@@ -2644,7 +2631,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "de2661fda8e4",
@@ -2665,7 +2652,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "75f4d1368f26",
@@ -2686,7 +2673,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6ab063f1509f",
@@ -2709,7 +2696,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6fbe04a56aee",
@@ -2730,7 +2717,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "792ad83d8e53",
@@ -2752,7 +2739,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "be3dd1272ef7",
@@ -2773,7 +2760,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bc5bc8c84311",
@@ -2794,7 +2781,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4d70473a65cd",
@@ -2816,7 +2803,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f5484f96662e",
@@ -2837,7 +2824,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ab07225e32c3",
@@ -2856,7 +2843,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "236dab567997",
@@ -2877,7 +2864,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59fc265a960e",
@@ -2899,7 +2886,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59cf37247870",
@@ -2920,7 +2907,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a200a3b326f0",
@@ -2962,6 +2949,25 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "66a5d4026c69",
+      "title": "画像・写真 | ポケモン新番組でサトシ久々に登場へ リコやロイ含め過去の活躍シーン＆エピソード深掘り紹介 5枚目",
+      "url": "https://www.oricon.co.jp/news/2497496/photo/5/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
+      "summary": "",
+      "publishedAt": "2026-12-04T10:25:00.000Z",
+      "image": "https://contents.oricon.co.jp/upimg/news/2498000/2497496/20261127_183039_p_o_36745793.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -2981,7 +2987,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "303b7bbfd8ad",
@@ -3002,7 +3008,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16f3eb7dfb43",
@@ -3023,7 +3029,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "16fe58258aed",
@@ -3044,7 +3050,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9cfc87159fdf",
@@ -3065,7 +3071,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9201647da4b0",
@@ -3086,7 +3092,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7b257ab5eb62",
@@ -3105,7 +3111,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1c77f0d64ed5",
@@ -3128,7 +3134,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b17513c95b03",
@@ -3149,7 +3155,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6d0d467cc26f",
@@ -3170,7 +3176,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cd6f9fb3b777",
@@ -3191,7 +3197,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4143028ce203",
@@ -3213,7 +3219,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "10039d4ec11e",
@@ -3255,7 +3261,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6a0d1bd24ff8",
@@ -3276,7 +3282,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8c059221dd87",
@@ -3297,7 +3303,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8bd0a398ca19",
@@ -3316,7 +3322,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a130f838d052",
@@ -3337,7 +3343,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b9e02291ffd8",
@@ -3358,7 +3364,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4661c2e70463",
@@ -3380,28 +3386,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "b4a72c39af6a",
-      "title": "「ポケモン」メガスターミーの美脚をモフれる!? キャプテンピカチュウにメタモンも！ 新作プライズたくさんなナムコ企画開催",
-      "url": "https://animeanime.jp/article/2026/12/04/105331.html",
-      "host": "animeanime.jp",
-      "source": "アニメ！アニメ！",
-      "summary": "",
-      "publishedAt": "2026-12-03T23:00:03.000Z",
-      "image": "https://animeanime.jp/imgs/ogp_f/963250.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "main"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "53f80813c94d",
