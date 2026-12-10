@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-10T13:00:17.629Z",
+  "updatedAt": "2026-12-10T13:30:18.814Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 172,
-  "todayCount": 59,
+  "total": 173,
+  "todayCount": 60,
   "categories": [
     {
       "id": "new",
@@ -22,17 +22,17 @@
     {
       "id": "event",
       "label": "イベント",
-      "count": 12
+      "count": 13
     },
     {
       "id": "tcgcat",
       "label": "カード",
-      "count": 40
+      "count": 39
     },
     {
       "id": "goodscat",
       "label": "グッズ・コラボ",
-      "count": 22
+      "count": 21
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 7
+      "count": 6
     },
     {
       "id": "community",
@@ -57,14 +57,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 63
+      "count": 65
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 60
+      "count": 59
     },
     {
       "id": "go",
@@ -79,7 +79,7 @@
     {
       "id": "anime",
       "label": "アニメ・映画",
-      "count": 25
+      "count": 23
     },
     {
       "id": "unite",
@@ -94,18 +94,22 @@
     {
       "id": "goods",
       "label": "グッズ・コラボ",
-      "count": 43
+      "count": 42
     }
   ],
   "weapons": [],
   "sources": [
     {
       "name": "GameWith",
-      "count": 58
+      "count": 60
     },
     {
       "name": "Yahoo!ニュース",
-      "count": 13
+      "count": 15
+    },
+    {
+      "name": "山陽新聞",
+      "count": 12
     },
     {
       "name": "SNKRDUNK",
@@ -116,12 +120,12 @@
       "count": 11
     },
     {
-      "name": "山陽新聞",
-      "count": 11
-    },
-    {
       "name": "オリコンニュース",
       "count": 8
+    },
+    {
+      "name": "ウォーカープラス",
+      "count": 5
     },
     {
       "name": "Nintendo DREAM WEB",
@@ -129,10 +133,6 @@
     },
     {
       "name": "ガジェット通信",
-      "count": 4
-    },
-    {
-      "name": "ウォーカープラス",
       "count": 4
     },
     {
@@ -176,14 +176,6 @@
       "count": 2
     },
     {
-      "name": "UP TO DATE",
-      "count": 1
-    },
-    {
-      "name": "jocr.jp",
-      "count": 1
-    },
-    {
       "name": "note株式会社",
       "count": 1
     },
@@ -197,10 +189,6 @@
     },
     {
       "name": "映画.com",
-      "count": 1
-    },
-    {
-      "name": "中央日報",
       "count": 1
     },
     {
@@ -236,19 +224,11 @@
       "count": 1
     },
     {
-      "name": "ENCOUNT",
-      "count": 1
-    },
-    {
       "name": "MITテクノロジーレビュー",
       "count": 1
     },
     {
       "name": "トラベル Watch",
-      "count": 1
-    },
-    {
-      "name": "オタク総研",
       "count": 1
     },
     {
@@ -285,15 +265,15 @@
       "image": "https://media.eiga.com/images/buzz/131162/8e36b29e904bbe72.jpg",
       "leadSource": "映画.com",
       "publishedAt": "2026-12-10T01:30:00.000Z",
-      "sourceCount": 8,
-      "articleCount": 8,
+      "sourceCount": 7,
+      "articleCount": 7,
       "categories": [
         "new",
         "media"
       ],
       "keywords": [
-        "舞台",
         "ワイルドカード",
+        "舞台",
         "年夏公開"
       ],
       "articles": [
@@ -316,13 +296,6 @@
           "url": "https://www.pokemon-france.com/ja/news/pokemon-wild-card-movie-second-teaser-mikiya-mimikyu/",
           "source": "Pokemon-France.com",
           "publishedAt": "2026-12-08T15:05:10.000Z",
-          "isPR": false
-        },
-        {
-          "title": "7年ぶり『ポケモン』劇場版、初めて「ポケカ」「現実世界」題材 舞台は福岡・博多と判明、27年夏公開",
-          "url": "https://0115765.com/archives/217062",
-          "source": "オタク総研",
-          "publishedAt": "2026-12-08T12:20:05.000Z",
           "isPR": false
         },
         {
@@ -356,16 +329,16 @@
       "image": "https://animeanime.jp/imgs/rss/965361.jpg",
       "leadSource": "アニメ！アニメ！",
       "publishedAt": "2026-12-09T11:00:00.000Z",
-      "sourceCount": 7,
-      "articleCount": 7,
+      "sourceCount": 6,
+      "articleCount": 6,
       "categories": [
         "new",
         "media"
       ],
       "keywords": [
         "映画",
-        "年夏",
-        "ワイルドカード"
+        "ワイルドカード",
+        "年夏"
       ],
       "articles": [
         {
@@ -373,13 +346,6 @@
           "url": "https://news.yahoo.co.jp/articles/02fdd97fb6071f7a76c407d829411bda6091c698",
           "source": "Yahoo!ニュース",
           "publishedAt": "2026-12-09T11:00:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ポケモン映画7年ぶりの最新作は「ポケモンカードゲーム」が題材 2027年夏に公開決定",
-          "url": "https://encount.press/archives/1112508/",
-          "source": "ENCOUNT",
-          "publishedAt": "2026-12-08T22:32:56.000Z",
           "isPR": false
         },
         {
@@ -408,63 +374,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBldno4bDdVcWFYN0ZHWk9ScE10eVVGZ01sTU5aZ3d2cFJITGV5aTZhU3VjS3JPQ2ZwZjRodHZfMklacHllZGRUSjZPOWp0NjFhV0pQV1JNMHhaNzh3?oc=5",
           "source": "山陽新聞",
           "publishedAt": "2026-12-07T15:46:28.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "9636d0923cae",
-      "title": "吉田カバンの「POTR」と「ポケモン」30周年記念のコラボアイテム「Pokémon × POTR」が12月23日発売。全10種のアイテムが登場",
-      "summary": "",
-      "url": "https://www.ndw.jp/pokemon-goods-261210-02/",
-      "image": "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/261210-pokemongoods-2-00.jpg",
-      "leadSource": "Nintendo DREAM WEB",
-      "publishedAt": "2026-12-10T11:29:38.000Z",
-      "sourceCount": 6,
-      "articleCount": 6,
-      "categories": [
-        "goodscat",
-        "tcgcat"
-      ],
-      "keywords": [
-        "potr",
-        "カバン",
-        "吉田"
-      ],
-      "articles": [
-        {
-          "title": "吉田カバン POTR x Pokémon ポケモン30周年記念コラボコレクションが国内12月23日より発売。WEB抽選は12月9日から",
-          "url": "https://uptodate.tokyo/yoshida-co-x-pokemon/",
-          "source": "UP TO DATE",
-          "publishedAt": "2026-12-10T09:19:46.000Z",
-          "isPR": false
-        },
-        {
-          "title": "吉田カバンの〈POTR〉が『ポケモン』30周年を記念したコラボレーションを発表",
-          "url": "https://qetic.jp/life-fashion/potr-pokemon/480953/",
-          "source": "Qetic",
-          "publishedAt": "2026-12-10T03:46:00.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ポケモン30周年×吉田カバンの「Pokémon × POTR」本日抽選販売スタート ピカチュウのしっぽチャームなど展開",
-          "url": "https://news.yahoo.co.jp/articles/dc486595264a3527b94e33999ae586b1e3a7491b",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-09T03:03:28.000Z",
-          "isPR": false
-        },
-        {
-          "title": "“みみぱたぱた”するピカチュウ（うすいろ）のポーチも！『ぽこ あ ポケモン』メッセンジャーバッグ含むブランドムック3商品が発売",
-          "url": "https://www.inside-games.jp/article/2026/12/09/192318.html",
-          "source": "インサイド",
-          "publishedAt": "2026-12-08T21:00:03.000Z",
-          "isPR": false
-        },
-        {
-          "title": "セブンで本日発売！ うすいろピカチュウのポーチ＆メタモンバッグ付録、「ぽこ あ ポケモン」初ブランドムック",
-          "url": "https://travel.watch.impress.co.jp/docs/news/2163003.html",
-          "source": "トラベル Watch",
-          "publishedAt": "2026-12-08T21:00:00.000Z",
           "isPR": false
         }
       ]
@@ -634,6 +543,85 @@
       ]
     },
     {
+      "id": "69f58ddea377",
+      "title": "「ポケモン×ユーハイム」2027年のバレンタインはカイリューやルカリオが登場！21日から予約開始（ラジトピ ラジオ関西トピックス）",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/da364a1e8bf0b627fc74220d4ef035fe9325f698",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00712744-raditopi-000-1-view.jpg?exp=10800",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-12-10T08:00:53.000Z",
+      "sourceCount": 3,
+      "articleCount": 4,
+      "categories": [
+        "new",
+        "other"
+      ],
+      "keywords": [
+        "ピカチュウ",
+        "発売",
+        "ユーハイム"
+      ],
+      "articles": [
+        {
+          "title": "ユーハイム「ポケモン」バレンタイン2027、全9品を発売 ピカチュウやカイリュー、ルカリオなどの限定パッケージ",
+          "url": "https://news.yahoo.co.jp/articles/7bcfb1154121e474550b1f00922747aa285dcdca",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-08T22:38:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "“みみぱたぱた”するピカチュウ（うすいろ）のポーチも！『ぽこ あ ポケモン』メッセンジャーバッグ含むブランドムック3商品が発売",
+          "url": "https://www.inside-games.jp/article/2026/12/09/192318.html",
+          "source": "インサイド",
+          "publishedAt": "2026-12-08T21:00:03.000Z",
+          "isPR": false
+        },
+        {
+          "title": "セブンで本日発売！ うすいろピカチュウのポーチ＆メタモンバッグ付録、「ぽこ あ ポケモン」初ブランドムック",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2163003.html",
+          "source": "トラベル Watch",
+          "publishedAt": "2026-12-08T21:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "9636d0923cae",
+      "title": "吉田カバンの「POTR」と「ポケモン」30周年記念のコラボアイテム「Pokémon × POTR」が12月23日発売。全10種のアイテムが登場",
+      "summary": "",
+      "url": "https://www.ndw.jp/pokemon-goods-261210-02/",
+      "image": "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/261210-pokemongoods-2-00.jpg",
+      "leadSource": "Nintendo DREAM WEB",
+      "publishedAt": "2026-12-10T11:29:38.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "goodscat",
+        "new"
+      ],
+      "keywords": [
+        "potr",
+        "カバン",
+        "吉田"
+      ],
+      "articles": [
+        {
+          "title": "吉田カバンの〈POTR〉が『ポケモン』30周年を記念したコラボレーションを発表",
+          "url": "https://qetic.jp/life-fashion/potr-pokemon/480953/",
+          "source": "Qetic",
+          "publishedAt": "2026-12-10T03:46:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ポケモン30周年×吉田カバンの「Pokémon × POTR」本日抽選販売スタート ピカチュウのしっぽチャームなど展開",
+          "url": "https://news.yahoo.co.jp/articles/dc486595264a3527b94e33999ae586b1e3a7491b",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-09T03:03:28.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "bab79f739550",
       "title": "「ぽこ あ ポケモン エキスパンションパス」第2弾「どきどきデコレーション」，本日配信開始",
       "summary": "ポケモンは本日（2026年12月9日），「ぽこあポケモン」の有料追加コンテンツ「ぽこあポケモンエキスパンションパス」第2弾「どきどきデコレーション」の配信を開始した。「どきどきデコレーション」は，アクセサリーや新しい家具でオシャレを楽しんだり，「映え写真」を撮影したりできるDLCだ。",
@@ -665,42 +653,6 @@
           "url": "https://www.nintendo.com/jp/topics/article/1f40ad3d-ad47-4405-8b73-3f5a4a2efedf",
           "source": "Nintendo",
           "publishedAt": "2026-12-09T01:32:30.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "69f58ddea377",
-      "title": "「ポケモン×ユーハイム」2027年のバレンタインはカイリューやルカリオが登場！21日から予約開始",
-      "summary": "",
-      "url": "https://jocr.jp/raditopi/2026/12/10/712744/",
-      "image": "https://jocr.jp/raditopi/wp-content/uploads/2026/12/main-13.jpg",
-      "leadSource": "jocr.jp",
-      "publishedAt": "2026-12-10T08:09:15.000Z",
-      "sourceCount": 3,
-      "articleCount": 3,
-      "categories": [
-        "new",
-        "other"
-      ],
-      "keywords": [
-        "ユーハイム",
-        "バレンタイン",
-        "カイリュー"
-      ],
-      "articles": [
-        {
-          "title": "ユーハイムのバレンタインに「ポケモン」デザインのお菓子全9種類が登場！12月21日からオンラインショップで先行予約開始",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NXUmVwTVpGNlpkVGc0TjVmR18tTVVsd1hWUlI1VnRYcDBFME4tb3VSNzVpTTVWNXlDZFVSZ0RTemtBdzdGdUpSU3dnWGtjeF9ybi1Bc0xIbEJrVEJYTFphNGQ4OFRUX2lSQmtNSmVuRTFNalg2Z3FXV0xxcDVLUFJtONIBiAFBVV95cUxOd3hLT1pNdF9ZZTJLMElMUGpPRmdfSGFOUnNhTm5qejM4TjN1MmFJdFVKWnMtdzZTRlB4VWJMLXFlajVPRUdOWnBLSFllRURFTlNXZExiaW5oQ0hwcWhydmhtV0JXeUdUbExvT04xX2hPUnA4WkxFZGZPWmlMc3k0NUYxWGV3RzFB?oc=5",
-          "source": "Saiga NAK",
-          "publishedAt": "2026-12-09T03:33:29.000Z",
-          "isPR": false
-        },
-        {
-          "title": "ユーハイム「ポケモン」バレンタイン2027、全9品を発売 ピカチュウやカイリュー、ルカリオなどの限定パッケージ",
-          "url": "https://news.yahoo.co.jp/articles/7bcfb1154121e474550b1f00922747aa285dcdca",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-08T22:38:00.000Z",
           "isPR": false
         }
       ]
@@ -744,6 +696,34 @@
           "url": "https://www.sanyonews.jp/article/2034264?kw",
           "source": "山陽新聞",
           "publishedAt": "2026-12-08T03:25:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "4b30d146ec75",
+      "title": "ユーハイムのバレンタインに「ポケモン」デザインのお菓子全9種類が登場！12月21日からオンラインショップで先行予約開始",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NXUmVwTVpGNlpkVGc0TjVmR18tTVVsd1hWUlI1VnRYcDBFME4tb3VSNzVpTTVWNXlDZFVSZ0RTemtBdzdGdUpSU3dnWGtjeF9ybi1Bc0xIbEJrVEJYTFphNGQ4OFRUX2lSQmtNSmVuRTFNalg2Z3FXV0xxcDVLUFJtONIBiAFBVV95cUxOd3hLT1pNdF9ZZTJLMElMUGpPRmdfSGFOUnNhTm5qejM4TjN1MmFJdFVKWnMtdzZTRlB4VWJMLXFlajVPRUdOWnBLSFllRURFTlNXZExiaW5oQ0hwcWhydmhtV0JXeUdUbExvT04xX2hPUnA4WkxFZGZPWmlMc3k0NUYxWGV3RzFB?oc=5",
+      "image": "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/261208-pokemongoods-00.jpg",
+      "leadSource": "Saiga NAK",
+      "publishedAt": "2026-12-09T03:33:29.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "new"
+      ],
+      "keywords": [
+        "ユーハイム",
+        "バレンタイン",
+        "先行予約開始"
+      ],
+      "articles": [
+        {
+          "title": "ユーハイムより、ポケモンの2027年バレンタイン向け商品9アイテムが登場！26年12月21日先行予約開始",
+          "url": "https://www.ndw.jp/pokemon-goods-261208/",
+          "source": "Nintendo DREAM WEB",
+          "publishedAt": "2026-12-08T05:05:35.000Z",
           "isPR": false
         }
       ]
@@ -808,12 +788,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-10T12:30:17.902Z",
-    "previousCount": 173,
+    "previousAt": "2026-12-10T13:00:17.629Z",
+    "previousCount": 172,
     "newCount": 9
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-10T13:30:17.629Z",
+  "nextUpdateAt": "2026-12-10T14:00:18.814Z",
   "items": [
     {
       "id": "3d3fed2e4f99",
@@ -914,7 +894,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "65be41bf30e3",
@@ -939,20 +919,19 @@
       "isNew": false
     },
     {
-      "id": "79e869036122",
-      "title": "吉田カバン POTR x Pokémon ポケモン30周年記念コラボコレクションが国内12月23日より発売。WEB抽選は12月9日から",
-      "url": "https://uptodate.tokyo/yoshida-co-x-pokemon/",
-      "host": "uptodate.tokyo",
-      "source": "UP TO DATE",
+      "id": "514359af9fbb",
+      "title": "【ポケポケ】メガエアームドexデッキのレシピと評価【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/586072",
+      "host": "gamewith.jp",
+      "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-10T09:19:46.000Z",
-      "image": "https://uptodate.tokyo/wp-content/uploads/2026/12/IMG_1840_F2424E86-1024x768.jpeg",
+      "publishedAt": "2026-12-10T09:19:11.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586072.png?date=1793272814",
       "categories": [
-        "tcgcat",
-        "goodscat"
+        "tcgcat"
       ],
       "series": [
-        "goods"
+        "tcg"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1042,27 +1021,6 @@
       "isNew": false
     },
     {
-      "id": "69f58ddea377",
-      "title": "「ポケモン×ユーハイム」2027年のバレンタインはカイリューやルカリオが登場！21日から予約開始",
-      "url": "https://jocr.jp/raditopi/2026/12/10/712744/",
-      "host": "jocr.jp",
-      "source": "jocr.jp",
-      "summary": "",
-      "publishedAt": "2026-12-10T08:09:15.000Z",
-      "image": "https://jocr.jp/raditopi/wp-content/uploads/2026/12/main-13.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "b6216a5e1483",
       "title": "通信交換で進化するポケモン一覧：持たせる道具と進化方法【2026年】 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/jeux-video/trade-evolution-pokemon-complete-list-held-items-how-to-2026/",
@@ -1075,6 +1033,27 @@
         "other"
       ],
       "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "69f58ddea377",
+      "title": "「ポケモン×ユーハイム」2027年のバレンタインはカイリューやルカリオが登場！21日から予約開始（ラジトピ ラジオ関西トピックス）",
+      "url": "https://news.yahoo.co.jp/articles/da364a1e8bf0b627fc74220d4ef035fe9325f698",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:53.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00712744-raditopi-000-1-view.jpg?exp=10800",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "goods"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1253,27 +1232,6 @@
       "isNew": false
     },
     {
-      "id": "8353103bff63",
-      "title": "【ポケポケ】デュアルフュージョンの収録カードと当たりカード一覧【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/583349",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T06:30:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583349.png?date=1792503111",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "01e6f654bf7f",
       "title": "【ポケポケ】デデンネexデッキのレシピと評価【ポケモンカードアプリ】",
       "url": "https://gamewith.jp/pokemon-tcg-pocket/565897",
@@ -1333,6 +1291,28 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4e36acf398d9",
+      "title": "【ポケポケ】2周年記念キャンペーンまとめ【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/586175",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T05:12:42.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/586175.jpg?date=1793344472",
+      "categories": [
+        "event",
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "41d3ba27e5de",
@@ -1484,7 +1464,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dc6d1605bf3a",
@@ -1594,28 +1574,6 @@
       "isNew": false
     },
     {
-      "id": "7e3531d54288",
-      "title": "【ポケカ】メガブレイブの収録カードリスト一覧/最新情報【2025年8月1日発売】",
-      "url": "https://snkrdunk.com/articles/28956/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-10T02:26:10.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20250624052107-0.jpeg",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "384fe418d5e7",
       "title": "ポケモンと宇宙の不思議を学ぶ『ポケモン天文台』が長崎で開催 はやぶさ2のリュウグウ試料も展示（リアルサウンド）",
       "url": "https://news.yahoo.co.jp/articles/37ca4e8244514619663f238a0f1fe3e8535dbde4",
@@ -1675,18 +1633,20 @@
       "isNew": false
     },
     {
-      "id": "13c69b9ad938",
-      "title": "【写真】中国製のポケモン、ハローキティなどの模造キャラクターグッズ",
-      "url": "https://japanese.joins.com/jarticle/346882?sectcode",
-      "host": "japanese.joins.com",
-      "source": "中央日報",
+      "id": "30e7dda15cdf",
+      "title": "【ポケカ】ホワイトフレアの当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
+      "url": "https://snkrdunk.com/articles/28052/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
       "summary": "",
-      "publishedAt": "2026-12-10T01:21:00.000Z",
-      "image": "",
+      "publishedAt": "2026-12-10T01:24:23.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/f04f6f3f-111e-49ff-bcef-40a4a3a1db7c.jpeg",
       "categories": [
-        "goodscat"
+        "tcgcat",
+        "new"
       ],
       "series": [
+        "tcg",
         "goods"
       ],
       "isOfficial": false,
@@ -1803,6 +1763,28 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "59fc265a960e",
+      "title": "『ポケモンセンター』デデンネとバチュルの日常を描いたグッズ新登場 大量に発表",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPMk8yRC1RenFVRk9jUzZWUFpjX3ZHYVFWRUVUa2IwZFFaS0pTSkpSZEhsaENGNWRoNklQZDYxeU9wRWpVVkJiUExtU0pFOTFvVHJ5RG9pOFcteXY0OElSR0ZXTHNTTThtcDFtMnExaV9DaDhfdkp0Y0Z4S2wxNjU4MlliTnlweTM2TFhDODYwMHFCbl9zb3J2QlV2TmV1Y294MTl5Ul9zMG5ZbU5kOTdyakRnUi1zRzZCNEJxOEZXYVQzYjdBNlJRV1ZLazNMM1RlalFqb1lSOUhaNjdXaGRzZXZjYUMxLUZ1VkttQU11TDNIRHVxQ3RKZGZRZlVzak1QcW5UX19jOUVUUk5XajlnUFFHU2tFbTJoZ2xkRXNXbXdzUUtFWEw4cDZiNjYtX0NIY0JFaG1SbDM0d0FVSW9OdU5naUZZUVl2VUoxbmwyTkEydlBOQWQ2VA?oc=5",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-09T21:45:01.000Z",
+      "image": "",
+      "categories": [
+        "goodscat",
+        "new"
+      ],
+      "series": [
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "e41eb70d22fe",
@@ -2033,6 +2015,27 @@
       "isNew": false
     },
     {
+      "id": "8353103bff63",
+      "title": "【ポケポケ】デュアルフュージョンの収録カードと当たりカード一覧【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/583349",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T16:06:35.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/583349.png?date=1792503111",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "7931afa4bf4a",
       "title": "【ポケカ】白熱のアルカナの当たりランキング/買取相場情報/封入率/予約再販抽選/値段まとめ",
       "url": "https://snkrdunk.com/articles/13722/",
@@ -2074,6 +2077,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "9a03c8812b3e",
+      "title": "“ポケモン”を御殿場プレミアム・アウトレットでゲット",
+      "url": "https://www.walkerplus.com/trend/matome/article/61280/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-09T12:26:52.000Z",
+      "image": "https://news.walkerplus.com/article/61280/341314_615.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "0a5ded9e44e1",
@@ -2161,6 +2183,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "150881062b1a",
+      "title": "【ポケポケ】コダック(ミラクルデイズ)の入手方法と収録パック【ポケモンカードアプリ】",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/565863",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-09T09:57:47.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565863.png?date=1782812100",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "5c2a9f4546a3",
@@ -2725,30 +2768,6 @@
       "isNew": false
     },
     {
-      "id": "2521bbb09f9e",
-      "title": "ポケモン映画7年ぶりの最新作は「ポケモンカードゲーム」が題材 2027年夏に公開決定",
-      "url": "https://encount.press/archives/1112508/",
-      "host": "encount.press",
-      "source": "ENCOUNT",
-      "summary": "",
-      "publishedAt": "2026-12-08T22:32:56.000Z",
-      "image": "https://encount.press/wp-content/uploads/2026/12/08204620/e08f992ebfacf0c6e5a0a29408e3c6c3.jpg",
-      "categories": [
-        "new",
-        "tcgcat"
-      ],
-      "series": [
-        "main",
-        "tcg",
-        "anime"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "fb6741c56207",
       "title": "【ポケモンSV】ふしぎなおくりもの・あいことば一覧｜シリアルコード【スカーレットバイオレット】",
       "url": "https://gamewith.jp/pokemon-sv/article/show/372239",
@@ -2968,28 +2987,6 @@
       "isNew": false
     },
     {
-      "id": "116193a7541f",
-      "title": "【ポケポケ】デュアルフュージョン限定バトルの攻略とおすすめデッキ【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/588256",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T17:40:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/588256.png?date=1794984918",
-      "categories": [
-        "guide",
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "035f9fab837b",
       "title": "『Pokémon GO』お正月2027：交換で確定キラポケモンが55匹に、12月29日～1月4日開催 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/news/pokemon-go-new-years-2027-55-guaranteed-lucky-pokemon-trades/",
@@ -3053,29 +3050,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "e253a80f891c",
-      "title": "7年ぶり『ポケモン』劇場版、初めて「ポケカ」「現実世界」題材 舞台は福岡・博多と判明、27年夏公開",
-      "url": "https://0115765.com/archives/217062",
-      "host": "0115765.com",
-      "source": "オタク総研",
-      "summary": "",
-      "publishedAt": "2026-12-08T12:20:05.000Z",
-      "image": "https://0115765.com/wp-content/uploads/2026/12/20261208-2znw04jx-725x1024.jpg",
-      "categories": [
-        "new",
-        "tcgcat"
-      ],
-      "series": [
-        "tcg",
-        "anime"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "a4aaeb25514e",
@@ -3384,6 +3358,25 @@
       "isNew": false
     },
     {
+      "id": "aef75cffe783",
+      "title": "ポケモン×ユーハイム、バレンタイン限定菓子登場 モンスターボール型バウムなど9種（オリコン）",
+      "url": "https://news.yahoo.co.jp/articles/ac5b49f1b38e0ee4379135dba058db0cf53a4904",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-08T04:49:05.000Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000462-oric-000-1-view.jpg?exp=10800",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "609397748b91",
       "title": "『Pokémon GO』お正月イベント「お正月2027」が12月29日開始！ 色違いケーシィ・エイパム・アシマリに出会いやすく",
       "url": "https://www.appbank.net/2026/12/08/game/3194671.php",
@@ -3397,27 +3390,6 @@
       ],
       "series": [
         "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "09ed384b934d",
-      "title": "【ポケモンSV】ガラナツブレスの入手方法と進化ポケモン【スカーレットバイオレット】",
-      "url": "https://gamewith.jp/pokemon-sv/article/show/430280",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T03:29:54.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "main"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -3844,7 +3816,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4643028c0a89",
@@ -3928,7 +3900,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "58886c2237e4",
@@ -4033,7 +4005,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f47e65fd03f7",
@@ -4201,7 +4173,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "18df6fa0dbad",
@@ -4246,13 +4218,13 @@
       "isNew": false
     },
     {
-      "id": "31b480834651",
-      "title": "【ポケモンSV】いんせきの入手方法と進化ポケモン【スカーレットバイオレット】",
-      "url": "https://gamewith.jp/pokemon-sv/article/show/430319",
+      "id": "83aa1ddc0795",
+      "title": "【ポケモンSV】だいちのプレートの入手方法と効果【スカーレットバイオレット】",
+      "url": "https://gamewith.jp/pokemon-sv/article/show/401843",
       "host": "gamewith.jp",
       "source": "GameWith",
       "summary": "",
-      "publishedAt": "2026-12-08T03:05:29.000Z",
+      "publishedAt": "2026-12-08T03:07:57.000Z",
       "image": "",
       "categories": [
         "other"
@@ -4264,7 +4236,28 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
+    },
+    {
+      "id": "c9cbf47a0dee",
+      "title": "【ポケモンSV】こころのしずくの入手方法と効果【スカーレットバイオレット】",
+      "url": "https://gamewith.jp/pokemon-sv/article/show/430297",
+      "host": "gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-08T03:05:31.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "main"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "9b8639918bdb",
@@ -4333,19 +4326,19 @@
     {
       "id": "139b0d772fd2",
       "title": "サン・ムーン イベントと配布：マギアナ、マーシャドー、Z（プレミアム） - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/sun-and-moon/events-and-distributions/",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcHViX0JOMEtsNVhtZGNOaGNsSFJQdzlNVnRGT21pbi1GcUxSdEtaLU5UaWtfYnN2emw2djBzNnAwTXhMenZTWmlZZnYtVDlCaXVvMC13dTNOdDljaTk4Q1RtZ0ZqWm94QkhWdlliY01JU3Z4VWVSX3h2X1Y5cmlxU2Z5bVBqdw?oc=5",
       "host": "pokemon-france.com",
       "source": "Pokemon-France.com",
       "summary": "",
       "publishedAt": "2026-12-07T18:42:50.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
+      "image": "",
       "categories": [
         "event"
       ],
       "series": [],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": false,
+      "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
     },
