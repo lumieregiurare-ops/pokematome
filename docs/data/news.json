@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-11T04:30:25.699Z",
+  "updatedAt": "2026-12-11T05:00:17.007Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 163,
-  "todayCount": 28,
+  "total": 128,
+  "todayCount": 24,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 43
+      "count": 44
     },
     {
       "id": "update",
       "label": "アップデート",
-      "count": 5
+      "count": 3
     },
     {
       "id": "event",
       "label": "イベント",
-      "count": 14
+      "count": 5
     },
     {
       "id": "tcgcat",
       "label": "カード",
-      "count": 29
+      "count": 28
     },
     {
       "id": "goodscat",
       "label": "グッズ・コラボ",
-      "count": 13
+      "count": 12
     },
     {
       "id": "media",
       "label": "アニメ・映画・音楽",
-      "count": 20
+      "count": 21
     },
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 22
+      "count": 7
     },
     {
       "id": "community",
@@ -57,24 +57,24 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 52
+      "count": 38
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 39
+      "count": 40
     },
     {
       "id": "go",
       "label": "ポケモンGO",
-      "count": 36
+      "count": 4
     },
     {
       "id": "tcg",
       "label": "ポケカ",
-      "count": 30
+      "count": 29
     },
     {
       "id": "anime",
@@ -94,45 +94,41 @@
     {
       "id": "goods",
       "label": "グッズ・コラボ",
-      "count": 31
+      "count": 29
     }
   ],
   "weapons": [],
   "sources": [
     {
-      "name": "GameWith",
-      "count": 42
+      "name": "Yahoo!ニュース",
+      "count": 14
     },
     {
-      "name": "Yahoo!ニュース",
-      "count": 15
+      "name": "SNKRDUNK",
+      "count": 11
     },
     {
       "name": "Pokemon-France.com",
       "count": 11
     },
     {
-      "name": "SNKRDUNK",
-      "count": 9
+      "name": "GameWith",
+      "count": 10
     },
     {
       "name": "山陽新聞",
-      "count": 9
+      "count": 7
+    },
+    {
+      "name": "オリコンニュース",
+      "count": 6
     },
     {
       "name": "Nintendo DREAM WEB",
       "count": 5
     },
     {
-      "name": "ウォーカープラス",
-      "count": 5
-    },
-    {
       "name": "ファミ通",
-      "count": 5
-    },
-    {
-      "name": "オリコンニュース",
       "count": 5
     },
     {
@@ -145,10 +141,14 @@
     },
     {
       "name": "電ファミニコゲーマー",
-      "count": 4
+      "count": 3
     },
     {
       "name": "ナタリー",
+      "count": 3
+    },
+    {
+      "name": "ウォーカープラス",
       "count": 3
     },
     {
@@ -164,10 +164,6 @@
       "count": 2
     },
     {
-      "name": "中日新聞Web",
-      "count": 2
-    },
-    {
       "name": "AUTOMATON",
       "count": 2
     },
@@ -180,11 +176,19 @@
       "count": 2
     },
     {
-      "name": "Infoseek",
+      "name": "Mantan Web",
+      "count": 2
+    },
+    {
+      "name": "Gamer",
       "count": 1
     },
     {
-      "name": "Otakugame.fr",
+      "name": "リアルサウンド",
+      "count": 1
+    },
+    {
+      "name": "Infoseek",
       "count": 1
     },
     {
@@ -208,11 +212,19 @@
       "count": 1
     },
     {
+      "name": "中日新聞Web",
+      "count": 1
+    },
+    {
       "name": "ニコニコニュース",
       "count": 1
     },
     {
       "name": "jocr.jp",
+      "count": 1
+    },
+    {
+      "name": "cisanewsafrica.com",
       "count": 1
     },
     {
@@ -260,10 +272,6 @@
       "count": 1
     },
     {
-      "name": "MITテクノロジーレビュー",
-      "count": 1
-    },
-    {
       "name": "トラベル Watch",
       "count": 1
     },
@@ -272,19 +280,11 @@
       "count": 1
     },
     {
-      "name": "オタク総研",
-      "count": 1
-    },
-    {
       "name": "玩具人 TOY PEOPLE",
       "count": 1
     },
     {
       "name": "CoRRiENTE",
-      "count": 1
-    },
-    {
-      "name": "Mantan Web",
       "count": 1
     },
     {
@@ -301,8 +301,8 @@
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-01466008-mvwalk-000-1-view.jpg?exp=10800",
       "leadSource": "Yahoo!ニュース",
       "publishedAt": "2026-12-09T11:00:00.000Z",
-      "sourceCount": 12,
-      "articleCount": 18,
+      "sourceCount": 11,
+      "articleCount": 17,
       "categories": [
         "new",
         "media"
@@ -356,17 +356,17 @@
           "isPR": false
         },
         {
-          "title": "7年ぶり『ポケモン』劇場版、初めて「ポケカ」「現実世界」題材 舞台は福岡・博多と判明、27年夏公開",
-          "url": "https://0115765.com/archives/217062",
-          "source": "オタク総研",
-          "publishedAt": "2026-12-08T12:20:05.000Z",
-          "isPR": false
-        },
-        {
           "title": "ポケモンカード初のアニメ映画『ポケモン：ワイルドカード』2027年夏公開 舞台はまさかの現実世界！",
           "url": "https://www.toy-people.com/jp/?p",
           "source": "玩具人 TOY PEOPLE",
           "publishedAt": "2026-12-08T11:13:17.000Z",
+          "isPR": false
+        },
+        {
+          "title": "「ポケモン：ワイルドカード」の舞台は現実世界、福岡でバトルする最新映像公開（動画あり）",
+          "url": "https://natalie.mu/comic/news/701830",
+          "source": "ナタリー",
+          "publishedAt": "2026-12-08T10:55:00.000Z",
           "isPR": false
         }
       ]
@@ -378,24 +378,31 @@
       "url": "https://www.4gamer.net/games/897/G089789/20261211001/",
       "image": "https://www.4gamer.net/games/897/G089789/20261211001/SS/002.jpg",
       "leadSource": "4Gamer",
-      "publishedAt": "2026-12-11T02:12:38.000Z",
+      "publishedAt": "2026-12-11T04:45:00.000Z",
       "sourceCount": 10,
-      "articleCount": 13,
+      "articleCount": 12,
       "categories": [
-        "other",
-        "new"
+        "new",
+        "other"
       ],
       "keywords": [
         "色違",
         "イベルタル",
-        "z-a"
+        "pok"
       ],
       "articles": [
         {
-          "title": "ポケモンLEGENDS Z-A ニンテンドースイッチ2版 ＋ M次元ラッシュCM",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNVFYN1pJcVJMUlkyXy1SczhVbEdrNGZtNjUtdmFMZHdmVFRmN2ptVjF0aDIwRVV0ZDlUSDdKNzJicHl6MkExOFU2YjQzZXRLQnY0aFNCUFFfYlpOd180ZVQ0UjQwWlZZbXdnRFRnRWV5MGpKYWw5S08zb3YybWNhN0MxbHk2ZmR4cGg2ODZpRjNNMGd1eE4wLXRoeEJoTkozaU5NMDJ5cER3ckdreW45bmFqUWtpTk5NTURvbTZPVWJCa0had0YtcFJlSVNDOER6TmpvR1FDbHZ6c01wVTdFemVFb3pHclg1NERMNThCSmEzclV1T0NoUDlPOFZIeEhSN0VtMUdCd2NoSnRkcUo5RTVEbW9lYTBGaHJSa0JQeHVQTDlERlhVRnZab0szMnYwSTlXTkdFYXA0amFsemdpWXJuUdIBywJBVV95cUxORS1qXzlNQ0ozQjZ0UTBSRVlqd3dzSTlXQ2xuNTJwQzBIRVc1TDdjbW9DMnpWMXJlbzNkU2R3RWkzX28zdjFuWFR6N2N6RVJ5UDFMcU1rSVVtdW16c0lrTlhLaTF1LTljYlNhMmdTWHNsZjMyeUlIUldXcFlvV3JEV1Y5SWswR2duTE12SVY1TXItNHVvZWg0aDRCY25RcWZNeGFYMk1aZlY5ZzJkOW5EbDUxZWhMVHIxRE85eDYwcjNFYnJsNFA5OGlWQ3JaVGtvWE41bEp6NWxrQjNzSFotUmF2bkRHaXFxQWh5S2MxeURHU2VQaktjclYydWFPazZMaWJIdzZ6Rmt1ZWlETnVuVmpYTXFCRFl6WHRreE5LcEdoZkNqMmRFOHF4UDNKdEV2RjRvcGpyTmY2SmFWR0tiYmV0bTJMelBhUUhR?oc=5",
-          "source": "Otakugame.fr",
-          "publishedAt": "2026-12-11T02:12:38.000Z",
+          "title": "「Pokémon LEGENDS Z-A」色違いのイベルタルを受け取れるあいことばが公開！「再生と破壊の一斉調査」の結果も発表に",
+          "url": "https://www.gamer.ne.jp/news/202612110035/",
+          "source": "Gamer",
+          "publishedAt": "2026-12-11T04:45:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "『ポケモンZA』色違いのイベルタルがもらえるあいことば公開 『ぽこ あ ポケモン』でもおくりものがもらえる",
+          "url": "https://realsound.jp/tech/2026/12/post-2610554.html",
+          "source": "リアルサウンド",
+          "publishedAt": "2026-12-11T04:40:36.000Z",
           "isPR": false
         },
         {
@@ -403,13 +410,6 @@
           "url": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
           "source": "Nintendo",
           "publishedAt": "2026-12-11T01:12:31.000Z",
-          "isPR": false
-        },
-        {
-          "title": "『ポケモンレジェンズ Z-A M次元ラッシュ』楽曲が「Nintendo Music」に追加。「戦闘！継承者コルニ」など全26曲がラインナップ",
-          "url": "https://news.denfaminicogamer.jp/news/261211a",
-          "source": "電ファミニコゲーマー",
-          "publishedAt": "2026-12-10T15:47:00.000Z",
           "isPR": false
         },
         {
@@ -586,54 +586,11 @@
       ]
     },
     {
-      "id": "f5484f96662e",
-      "title": "恋人をゲット！？「ポケモンGO」の合コンイベント開催",
-      "summary": "",
-      "url": "https://www.walkerplus.com/article/84328/",
-      "image": "https://news.walkerplus.com/article/84328/476287_615.jpg",
-      "leadSource": "ウォーカープラス",
-      "publishedAt": "2026-12-10T14:40:05.000Z",
-      "sourceCount": 3,
-      "articleCount": 4,
-      "categories": [
-        "event",
-        "other"
-      ],
-      "keywords": [
-        "ポケモンGO",
-        "色違",
-        "開催"
-      ],
-      "articles": [
-        {
-          "title": "ポケモンGOで「お正月2027」開催 選択式タイムチャレンジ、色違いが出やすいポケモンも（ITmedia Mobile）",
-          "url": "https://news.yahoo.co.jp/articles/1740c39d1ffee604943ec3f450ccae1734196db7",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-10T06:31:39.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケモンGO】ミュウツーの色違いと進化先・個体値早見表",
-          "url": "https://pokemongo.gamewith.jp/article/show/25486",
-          "source": "GameWith",
-          "publishedAt": "2026-12-09T13:08:16.000Z",
-          "isPR": false
-        },
-        {
-          "title": "【ポケモンGO】ラティアスの色違いと進化先・個体値早見表",
-          "url": "https://pokemongo.gamewith.jp/article/show/36531",
-          "source": "GameWith",
-          "publishedAt": "2026-12-09T02:35:56.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "e5e1fa42265a",
       "title": "ポケカ映画「ポケモン：ワイルドカード」、2027年夏公開決定 特報第二弾映像が解禁。ミミッキュに加えエンテイの姿も",
       "summary": "",
       "url": "https://game.watch.impress.co.jp/docs/news/2163112.html",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/112/0.jpg",
+      "image": "https://eigajoho.com/wp-content/uploads/2026/12/「ポケモン：ワイルドカード」特報カット-11.jpg",
       "leadSource": "GAME Watch",
       "publishedAt": "2026-12-09T02:19:46.000Z",
       "sourceCount": 3,
@@ -780,13 +737,53 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-11T04:00:17.331Z",
-    "previousCount": 146,
-    "newCount": 31
+    "previousAt": "2026-12-11T04:30:25.699Z",
+    "previousCount": 163,
+    "newCount": 6
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-11T05:00:25.699Z",
+  "nextUpdateAt": "2026-12-11T05:30:17.007Z",
   "items": [
+    {
+      "id": "8c05ecc1ac32",
+      "title": "「Pokémon LEGENDS Z-A」色違いのイベルタルを受け取れるあいことばが公開！「再生と破壊の一斉調査」の結果も発表に",
+      "url": "https://www.gamer.ne.jp/news/202612110035/",
+      "host": "gamer.ne.jp",
+      "source": "Gamer",
+      "summary": "",
+      "publishedAt": "2026-12-11T04:45:00.000Z",
+      "image": "",
+      "categories": [
+        "new"
+      ],
+      "series": [
+        "main"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "19306b3d16a2",
+      "title": "『ポケモンZA』色違いのイベルタルがもらえるあいことば公開 『ぽこ あ ポケモン』でもおくりものがもらえる",
+      "url": "https://realsound.jp/tech/2026/12/post-2610554.html",
+      "host": "realsound.jp",
+      "source": "リアルサウンド",
+      "summary": "",
+      "publishedAt": "2026-12-11T04:40:36.000Z",
+      "image": "https://realsound.jp/wp-content/uploads/2026/12/20261211-pokemon_password-99.jpeg",
+      "categories": [
+        "new"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "4e03c54a5cc3",
       "title": "ゲームアワード「The Game Awards 2026」受賞作品ひとまとめ―GOTYは『GTA6』、8部門を制覇",
@@ -800,6 +797,27 @@
         "other"
       ],
       "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "de8c0de4846b",
+      "title": "【ポケカ】ストームエメラルダの再販はいつ？再販入荷情報まとめ【12/111更新】",
+      "url": "https://snkrdunk.com/articles/32892/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:09:02.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/10e1ca9a-9e21-4991-95ad-50ebdfedf621.jpeg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -888,7 +906,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0528f7b9bb26",
@@ -899,6 +917,28 @@
       "summary": "",
       "publishedAt": "2026-12-11T02:33:22.000Z",
       "image": "https://cdn.snkrdunk.com/uploads/media/5c4ca69d-2aa2-4196-a8e1-7d58f488a9a8.jpeg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "dffa414ee5a2",
+      "title": "【ポケカ】2026年の新弾発売スケジュールまとめ",
+      "url": "https://snkrdunk.com/articles/15950/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-11T02:28:37.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/20251222061410-0.jpeg",
       "categories": [
         "tcgcat"
       ],
@@ -931,7 +971,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "eb05c6fbba49",
@@ -955,27 +995,6 @@
       "isNew": false
     },
     {
-      "id": "4542e33e56e1",
-      "title": "ポケモンLEGENDS Z-A ニンテンドースイッチ2版 ＋ M次元ラッシュCM",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNVFYN1pJcVJMUlkyXy1SczhVbEdrNGZtNjUtdmFMZHdmVFRmN2ptVjF0aDIwRVV0ZDlUSDdKNzJicHl6MkExOFU2YjQzZXRLQnY0aFNCUFFfYlpOd180ZVQ0UjQwWlZZbXdnRFRnRWV5MGpKYWw5S08zb3YybWNhN0MxbHk2ZmR4cGg2ODZpRjNNMGd1eE4wLXRoeEJoTkozaU5NMDJ5cER3ckdreW45bmFqUWtpTk5NTURvbTZPVWJCa0had0YtcFJlSVNDOER6TmpvR1FDbHZ6c01wVTdFemVFb3pHclg1NERMNThCSmEzclV1T0NoUDlPOFZIeEhSN0VtMUdCd2NoSnRkcUo5RTVEbW9lYTBGaHJSa0JQeHVQTDlERlhVRnZab0szMnYwSTlXTkdFYXA0amFsemdpWXJuUdIBywJBVV95cUxORS1qXzlNQ0ozQjZ0UTBSRVlqd3dzSTlXQ2xuNTJwQzBIRVc1TDdjbW9DMnpWMXJlbzNkU2R3RWkzX28zdjFuWFR6N2N6RVJ5UDFMcU1rSVVtdW16c0lrTlhLaTF1LTljYlNhMmdTWHNsZjMyeUlIUldXcFlvV3JEV1Y5SWswR2duTE12SVY1TXItNHVvZWg0aDRCY25RcWZNeGFYMk1aZlY5ZzJkOW5EbDUxZWhMVHIxRE85eDYwcjNFYnJsNFA5OGlWQ3JaVGtvWE41bEp6NWxrQjNzSFotUmF2bkRHaXFxQWh5S2MxeURHU2VQaktjclYydWFPazZMaWJIdzZ6Rmt1ZWlETnVuVmpYTXFCRFl6WHRreE5LcEdoZkNqMmRFOHF4UDNKdEV2RjRvcGpyTmY2SmFWR0tiYmV0bTJMelBhUUhR?oc=5",
-      "host": "otakugame.fr",
-      "source": "Otakugame.fr",
-      "summary": "",
-      "publishedAt": "2026-12-11T02:12:38.000Z",
-      "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "main"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "2baf0fc57219",
       "title": "「ふくい応援ポケモン」カイリューがテーマ！コートヤード・バイ・マリオット福井、絶景と地元食材を味わう限定アフタヌーンティー開催",
       "url": "https://straightpress.jp/20261211/1787682",
@@ -988,50 +1007,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "53b3066f4609",
-      "title": "【ポケモンGO】ポケモン化石博物館コラボイベント(韓国・光州)の開催期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/595258",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T01:52:53.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595258.png?date=1796953974",
-      "categories": [
-        "event",
-        "goodscat"
-      ],
-      "series": [
-        "go",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "79781458d57f",
-      "title": "【ポケモンGO】ゆふいんさんのGOバトルリーグレポート2026年12月第2週",
-      "url": "https://pokemongo.gamewith.jp/article/show/595257",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T01:51:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595257.png?date=1796953874",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1100,68 +1075,26 @@
       "isNew": false
     },
     {
-      "id": "dffa414ee5a2",
-      "title": "【ポケカ】2026年の新弾発売スケジュールまとめ",
-      "url": "https://snkrdunk.com/articles/15950/",
+      "id": "0c3a9a08a731",
+      "title": "ニンフィア: プロモ [SV-P 070](「YU NAGABA×ポケモンカードゲーム」プロモーションカード「SV-P」)",
+      "url": "https://snkrdunk.com/apparels/122062/used/54504911",
       "host": "snkrdunk.com",
       "source": "SNKRDUNK",
       "summary": "",
-      "publishedAt": "2026-12-11T00:30:51.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20251222061410-0.jpeg",
+      "publishedAt": "2026-12-10T23:44:52.000Z",
+      "image": "https://snkrdunk.com/apparels/122062/used/54504911/opengraph-image?c19ad04227fce4cf",
       "categories": [
         "tcgcat"
       ],
       "series": [
-        "tcg",
-        "goods"
+        "main",
+        "tcg"
       ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4e3b8b8e66dd",
-      "title": "【ポケモンGO】メテノシャワーの開催期間と内容",
-      "url": "https://pokemongo.gamewith.jp/article/show/579397",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:30:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/579397.png?date=1790878986",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "68d26ac36563",
-      "title": "【ポケモンGO】キョダイマックスインテレオンのマックスバトルデイの期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/590252",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T00:17:01.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590252.png?date=1795659515",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "c26055276cba",
@@ -1209,27 +1142,6 @@
       "isNew": false
     },
     {
-      "id": "c580b0ee84f9",
-      "title": "【ポケモンGO】2026年12月のコミュニティデイの開催期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/589528",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T19:41:09.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589528.png?date=1795226590",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "3080bd4c440b",
       "title": "【ポケモンZA】DLCの配信日と価格・内容まとめ – M次元ラッシュ【レジェンズZA】",
       "url": "https://appmedia.jp/pokemon_legends_za/79320017",
@@ -1259,25 +1171,6 @@
       "summary": "",
       "publishedAt": "2026-12-10T18:40:27.000Z",
       "image": "https://www.tv-tokyo.co.jp/txcms/media/pg/L/609700629b339a9b26df0252f5eddcef.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7b64456f31dc",
-      "title": "『ポケモン』スター団が登場！災厄のパルデア…復活 第153話あらすじ＆場面カット解禁",
-      "url": "https://www.sanyonews.jp/article/2002539?kw",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-10T17:18:12.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/a/6/0/6a60792cac67de0d1621fc5be90b6335_1.jpg",
       "categories": [
         "other"
       ],
@@ -1330,27 +1223,6 @@
       "isNew": false
     },
     {
-      "id": "1a3b22de737f",
-      "title": "『ポケモンレジェンズ Z-A M次元ラッシュ』楽曲が「Nintendo Music」に追加。「戦闘！継承者コルニ」など全26曲がラインナップ",
-      "url": "https://news.denfaminicogamer.jp/news/261211a",
-      "host": "news.denfaminicogamer.jp",
-      "source": "電ファミニコゲーマー",
-      "summary": "",
-      "publishedAt": "2026-12-10T15:47:00.000Z",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/75f83fef-3bbc-464a-b850-c0a8801f6bd7.webp",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "main"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "9636d0923cae",
       "title": "吉田カバンの「POTR」と「ポケモン」30周年記念のコラボアイテム「Pokémon × POTR」が12月23日発売。全10種のアイテムが登場",
       "url": "https://www.ndw.jp/pokemon-goods-261210-02/",
@@ -1393,27 +1265,6 @@
       "isNew": false
     },
     {
-      "id": "f5484f96662e",
-      "title": "恋人をゲット！？「ポケモンGO」の合コンイベント開催",
-      "url": "https://www.walkerplus.com/article/84328/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-10T14:40:05.000Z",
-      "image": "https://news.walkerplus.com/article/84328/476287_615.jpg",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "aaa34d677d4c",
       "title": "ポケモンレジェンズZA、色違いイベルタルが合言葉で入手可能。約11年ぶりの配信 - ポケモンメモ -",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONnpCMWZNUFZjVW1KaDdMZk9PdHhwNVpGdV9MelBJYmVyS2RXUFlENElhSW1jaW8xWWY1SVdZeTd2RUVGdXc3aDhmYVJtM0VvbHFVR3I3V2lJb2dVS25NSkhXdThPSkZNa3pkMWZjUE1zcFJ6eTZvOUZUTkFRcE1DUDN2TdIBiwFBVV95cUxPTWVSYjJfelVNODIxTjNOT18wNTkxcWcyS1YzRlBqUDdUdG95ZEJBaHE5VFZxOElSc0phQWV2V2xsbkEzZTVkZHpwTFJqSnpSTnk5eEx1Sy14SG9xYmR1WVU3OXpOS2h5WTZoSno1RFRTbjBVTnhKOXFyQ2J1azRuTFdadGtMdWY1WnlB?oc=5",
@@ -1438,25 +1289,6 @@
       "id": "a66407d03526",
       "title": "石川・輪島の「ポケモン空港」来場者4倍に 飛行機以外で訪れる人多く振興期待",
       "url": "https://www.chunichi.co.jp/article/1351872",
-      "host": "chunichi.co.jp",
-      "source": "中日新聞Web",
-      "summary": "",
-      "publishedAt": "2026-12-10T14:32:47.000Z",
-      "image": "https://static.chunichi.co.jp/image/article/size1/3/2/6/d/326dac1099b3af2ebf6162e21481b0d7_1.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "ed620e772781",
-      "title": "石川・輪島市の「ポケモン空港」来場者4倍に 飛行機以外で訪れる人多く振興期待",
-      "url": "https://www.chunichi.co.jp/article/1351872?rct",
       "host": "chunichi.co.jp",
       "source": "中日新聞Web",
       "summary": "",
@@ -1533,29 +1365,6 @@
       "isNew": false
     },
     {
-      "id": "2788a0366d38",
-      "title": "【ポケモンGO】ポケモンチャンピオンズ(Pokémon Champions)コラボイベントの開催期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/590237",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T10:15:19.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590237.png?date=1795654391",
-      "categories": [
-        "event",
-        "goodscat"
-      ],
-      "series": [
-        "go",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "65be41bf30e3",
       "title": "あるピカチュウの「ポケモンカード」、「6億円超え」の価格で落札される。ニンテンドー3DSでファンが描いた、“100枚限り”の非売品",
       "url": "https://automaton-media.com/articles/newsjp/20261210-483918/",
@@ -1590,27 +1399,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "a94b2aaf4fd4",
-      "title": "【ポケモンGO】お正月2027の開催期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/594645",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T08:20:04.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/594645.png?date=1796684587",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1721,27 +1509,6 @@
       "isNew": false
     },
     {
-      "id": "ef4261ad063e",
-      "title": "【ポケモンGO】2026年12月のイベントスケジュールまとめ",
-      "url": "https://pokemongo.gamewith.jp/article/show/590093",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T05:53:20.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590093.png?date=1795568077",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "22ec3d6222ee",
       "title": "ふざけるんじゃないよ【ポケモンユナイト】",
       "url": "https://t.co/TMCBEfgKGS",
@@ -1763,50 +1530,6 @@
       "isNew": false
     },
     {
-      "id": "92363bad680d",
-      "title": "【ポケモンGO】メガエアームドレイド対策おすすめポケモン",
-      "url": "https://pokemongo.gamewith.jp/article/show/563880",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T04:29:31.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/563880.png?date=1781503171",
-      "categories": [
-        "event",
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "ff8ca18da036",
-      "title": "【ポケモンGO】メガタイレーツレイド対策おすすめポケモン",
-      "url": "https://pokemongo.gamewith.jp/article/show/560242",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T03:21:07.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560242.png?date=1778134719",
-      "categories": [
-        "event",
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "d420b9908d0a",
       "title": "レインボーがポケモン情報番組でなにわ男子とMC、池田「夢が叶った」うれしすぎて鳥肌",
       "url": "https://natalie.mu/owarai/news/699687",
@@ -1826,19 +1549,21 @@
       "isNew": false
     },
     {
-      "id": "16b030f51fdb",
-      "title": "【ポケモンGO】スーパーリーグメガVer.のおすすめポケモンとパーティ",
-      "url": "https://pokemongo.gamewith.jp/article/show/574149",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
+      "id": "489966058dd9",
+      "title": "ぬいぐるみ ろ こん ポケモン公式 on 1月17日 土 ふわふわでやわらかい抱き心地が特徴の ふわふわ抱きぬいぐるみ シリーズの新作が ポケモンセンターに登場 今回は ロコン アローラのすがた ・ウリムー・ゴンベ・ニャスパーの4匹が 新…",
+      "url": "https://cisanewsafrica.com/dp/f70fa36633601",
+      "host": "cisanewsafrica.com",
+      "source": "cisanewsafrica.com",
       "summary": "",
-      "publishedAt": "2026-12-10T02:54:29.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574149.png?date=1788413532",
+      "publishedAt": "2026-12-10T01:39:20.000Z",
+      "image": "",
       "categories": [
-        "guide"
+        "goodscat",
+        "new"
       ],
       "series": [
-        "go"
+        "main",
+        "goods"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1860,69 +1585,6 @@
       ],
       "series": [
         "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "a9fcf664ec3c",
-      "title": "【ポケモンGO】GOバトルリーグうたた寝の途スケジュールと調整内容",
-      "url": "https://pokemongo.gamewith.jp/article/show/589656",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:03:40.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/589656.png?date=1795540825",
-      "categories": [
-        "update"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "29cf83a33a47",
-      "title": "【ポケモンGO】GOバトルリーグ黄昏の旅路シーズンのスケジュールと調整内容",
-      "url": "https://pokemongo.gamewith.jp/article/show/574389",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:03:29.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574389.png?date=1788169180",
-      "categories": [
-        "update"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "4618d9968e96",
-      "title": "【ポケモンGO】選べるタイムチャレンジの最新情報と開催期間",
-      "url": "https://pokemongo.gamewith.jp/article/show/560061",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-10T00:03:27.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560061.png?date=1781135871",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -2038,25 +1700,6 @@
       "isNew": false
     },
     {
-      "id": "b1b68016de50",
-      "title": "『アニポケ』伝説のポケモン「カイオーガ」に遭遇！ 第161話あらすじ＆場面カット公開",
-      "url": "https://www.sanyonews.jp/article/2032794",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-09T17:24:08.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/9/3/f/8/93f89918967b33ba649fef72d3eaec95_1.jpg",
-      "categories": [
-        "new"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "4db777157443",
       "title": "『たまらんどFESTIVAL in 丸子橋』ポケモンカード体験会を実施",
       "url": "https://www.sanyonews.jp/article/1942382?rct",
@@ -2117,7 +1760,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9f671a8362f5",
@@ -2140,27 +1783,6 @@
       "isNew": false
     },
     {
-      "id": "7e410edebc25",
-      "title": "【ポケモンGO】ミュウツーの色違いと進化先・個体値早見表",
-      "url": "https://pokemongo.gamewith.jp/article/show/25486",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T13:08:16.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/25486.png?date=1568987590",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "9a03c8812b3e",
       "title": "“ポケモン”を御殿場プレミアム・アウトレットでゲット",
       "url": "https://www.walkerplus.com/trend/matome/article/61280/",
@@ -2177,7 +1799,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "55e5467c096b",
@@ -2297,48 +1919,6 @@
       "series": [
         "main",
         "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "40a9cb86b8ac",
-      "title": "【ポケポケ】ズルッグ(ミラクルデイズ)の入手方法と収録パック【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/565839",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T09:57:34.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/565839.png?date=1782812770",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "efdf5bb78621",
-      "title": "【ポケポケ】スリープ(天空の支配者)の入手方法と収録パック【ポケモンカードアプリ】",
-      "url": "https://gamewith.jp/pokemon-tcg-pocket/570541",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T09:56:39.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/570541.png?date=1785411403",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -2638,153 +2218,6 @@
       "isNew": false
     },
     {
-      "id": "04fd70a2558d",
-      "title": "【ポケモンGO】メガ4色カップSLver.のルールと参加可能ポケモン",
-      "url": "https://pokemongo.gamewith.jp/article/show/577498",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:30:14.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/577498.png?date=1789633237",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "a8a842c16c27",
-      "title": "【ポケモンGO】マスターリーグメガver.のおすすめポケモンとパーティ",
-      "url": "https://pokemongo.gamewith.jp/article/show/518827",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:30:11.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/518827.png?date=1781742924",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "520732a08b8d",
-      "title": "【ポケモンGO】レトロカップのおすすめポケモンと最強パーティ",
-      "url": "https://pokemongo.gamewith.jp/article/show/275571",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:30:08.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/275571.png?date=1747216632",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "c378bec763fb",
-      "title": "【ポケモンGO】ハイパーリーグメガVer.の開催期間とルール",
-      "url": "https://pokemongo.gamewith.jp/article/show/574150",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:30:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574150.png?date=1788419082",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "d6d671c976ba",
-      "title": "【ポケモンGO】マスタープレミアのおすすめパーティの技構成",
-      "url": "https://pokemongo.gamewith.jp/article/show/208827",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:30:03.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/208827.png?date=1780640095",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "0006c8071ace",
-      "title": "【ポケモンGO】ドラゴンタイプのおすすめポケモン一覧と相性&弱点",
-      "url": "https://pokemongo.gamewith.jp/article/show/23924",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:29:47.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/23924.png?date=1562571103",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "e53353c09c3c",
-      "title": "【ポケモンGO】くさタイプのおすすめポケモン一覧と弱点",
-      "url": "https://pokemongo.gamewith.jp/article/show/23913",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T03:29:35.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/23913.png?date=1562570458",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "81d4fe2c6b4d",
       "title": "『ぽこ あ ポケモン』無料アプデVer.3.0.0で「ドローンカメラ」や写真の「デコレーション」機能追加",
       "url": "https://news.denfaminicogamer.jp/news/261209u",
@@ -2885,70 +2318,6 @@
       "isNew": false
     },
     {
-      "id": "ce1a9b5132eb",
-      "title": "【ポケモンGO】ラティアスの色違いと進化先・個体値早見表",
-      "url": "https://pokemongo.gamewith.jp/article/show/36531",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:35:56.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/36531.png?date=1562134357",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "edcbb498a4d7",
-      "title": "【ポケモンGO】レジドラゴの色違いとおすすめ技・弱点",
-      "url": "https://pokemongo.gamewith.jp/article/show/289617",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:35:53.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/289617.png?date=1678500825",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "143ec9f69387",
-      "title": "【ポケモンGO】ラティオスレイド対策おすすめポケモン",
-      "url": "https://pokemongo.gamewith.jp/article/show/84585",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:31:26.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/84585.png?date=1613548128",
-      "categories": [
-        "event",
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "49fb8fc6ec4b",
       "title": "【ポケモン映画史上初】最新作『ポケモン：ワイルドカード』は現実世界を舞台にポケカプレイヤーの旅を描く - 2027年夏公開",
       "url": "https://news.mynavi.jp/article/20261209-5518994/",
@@ -2980,7 +2349,7 @@
       "source": "GAME Watch",
       "summary": "",
       "publishedAt": "2026-12-09T02:19:46.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/112/0.jpg",
+      "image": "",
       "categories": [
         "new",
         "tcgcat"
@@ -2994,27 +2363,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "d7e9929fd8c2",
-      "title": "【ポケモンGO】交換機能のシステムと必要なほしのすなと仲良し度",
-      "url": "https://pokemongo.gamewith.jp/article/show/23743",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T02:15:06.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/23743.png?date=1770789536",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "65fd23eb4357",
@@ -3206,27 +2554,6 @@
       "isNew": false
     },
     {
-      "id": "2b60d09ab756",
-      "title": "【ポケモンGO】ハイパーリーグのおすすめパーティの技構成や使い方",
-      "url": "https://pokemongo.gamewith.jp/article/show/187196",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T23:25:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/187196.png?date=1600158928",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "7344d8e4f230",
       "title": "『ポケモン』センス抜群な新グッズにネット衝撃「うわぁぁぁあ」",
       "url": "https://www.oricon.co.jp/news/2497831/comment/",
@@ -3305,27 +2632,6 @@
         "new"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c5aadb9e2d92",
-      "title": "幻覚ではなく「現実」を、ポケモンGO発企業の3D地図AIモデル",
-      "url": "https://www.technologyreview.jp/s/395935/the-creator-of-pokemon-go-has-built-an-ai-model-that-mirrors-the-real-world/",
-      "host": "technologyreview.jp",
-      "source": "MITテクノロジーレビュー",
-      "summary": "",
-      "publishedAt": "2026-12-08T21:54:22.000Z",
-      "image": "https://www.technologyreview.jp/wp-content/uploads/sites/2/2026/12/vega_neural-map-1400x787.png",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -3552,7 +2858,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fa06a82a82e0",
@@ -3662,27 +2968,6 @@
       "isNew": false
     },
     {
-      "id": "c3d9b927ef59",
-      "title": "【ポケモンGO】GBLタイムチャレンジの内容と報酬 | うたた寝の途シーズン",
-      "url": "https://pokemongo.gamewith.jp/article/show/591532",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T14:35:04.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/591532.png?date=1796164441",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "0bd94c0b5e0c",
       "title": "７年ぶりとなるポケモンの長編「ポケモン：ワイルドカード」特報②解禁",
       "url": "https://eigajoho.com/archives/319161",
@@ -3700,29 +2985,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "e253a80f891c",
-      "title": "7年ぶり『ポケモン』劇場版、初めて「ポケカ」「現実世界」題材 舞台は福岡・博多と判明、27年夏公開",
-      "url": "https://0115765.com/archives/217062",
-      "host": "0115765.com",
-      "source": "オタク総研",
-      "summary": "",
-      "publishedAt": "2026-12-08T12:20:05.000Z",
-      "image": "https://0115765.com/wp-content/uploads/2026/12/20261208-2znw04jx-725x1024.jpg",
-      "categories": [
-        "new",
-        "tcgcat"
-      ],
-      "series": [
-        "tcg",
-        "anime"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "a4aaeb25514e",
@@ -3873,6 +3135,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "cc907baecbde",
+      "title": "【写真・画像 1/4枚】劇場版アニメ「ポケモン：ワイルドカード」の予告映像の一場面（C）Pokemon／Nintendo／Creatures／GAME FREAK （C）Pokemon：Wild Card Project",
+      "url": "https://mantan-web.jp/article/20261208dog00m200067000a/photopage/001.html",
+      "host": "mantan-web.jp",
+      "source": "Mantan Web",
+      "summary": "",
+      "publishedAt": "2026-12-08T10:26:00.000Z",
+      "image": "https://storage.mantan-web.jp/w=1280,h=720,f=webp:auto/images/2026/12/08/20261208dog00m200067000a/001.jpg",
+      "categories": [
+        "media"
+      ],
+      "series": [
+        "anime"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c385a11f10fd",
@@ -4096,35 +3379,14 @@
       "isNew": false
     },
     {
-      "id": "302331aa1a39",
-      "title": "歴代ミスタードーナツに登場したポケモンが大集合！「みんなで集合！冬のポケモンキャンペーン」が数量・期間限定で発売",
-      "url": "https://www.walkerplus.com/article/1450376/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "image": "https://news.walkerplus.com/article/1450376/18871196_615.jpg",
-      "categories": [
-        "event"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "eca0fb8ad01a",
       "title": "【発売中】「ポケモンキッズ」30周年スペシャルの最終弾 “ピカチュウのバトル”をテーマに旅立ちの3匹、黒いメガレックウザなども",
-      "url": "https://news.yahoo.co.jp/articles/b220d9c5a541a572e320ecbb5d75164e45172acd",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "url": "https://www.oricon.co.jp/news/2498158/photo/3/",
+      "host": "oricon.co.jp",
+      "source": "オリコンニュース",
       "summary": "",
       "publishedAt": "2026-12-08T07:45:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-00000481-oric-000-1-view.jpg?exp=10800",
+      "image": "",
       "categories": [
         "other"
       ],
@@ -4176,48 +3438,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "bfa006ae81cb",
-      "title": "【ポケモンGO】ピカチュウの色違いとおすすめ技・弱点",
-      "url": "https://pokemongo.gamewith.jp/article/show/24224",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T04:35:01.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/24224.png?date=1571106925",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "9676f5c9b6e6",
-      "title": "【ポケモンGO】キュワワーのおすすめ技と最大CP・弱点",
-      "url": "https://pokemongo.gamewith.jp/article/show/170998",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-08T04:34:56.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/170998.png?date=1647397464",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     }
   ]
 }
