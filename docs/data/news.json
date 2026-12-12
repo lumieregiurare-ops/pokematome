@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-12T07:30:15.928Z",
+  "updatedAt": "2026-12-12T07:57:19.635Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 142,
+  "total": 146,
   "todayCount": 61,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 23
+      "count": 24
     },
     {
       "id": "update",
       "label": "アップデート",
-      "count": 1
+      "count": 0
     },
     {
       "id": "event",
       "label": "イベント",
-      "count": 10
+      "count": 12
     },
     {
       "id": "tcgcat",
       "label": "カード",
-      "count": 22
+      "count": 21
     },
     {
       "id": "goodscat",
       "label": "グッズ・コラボ",
-      "count": 17
+      "count": 15
     },
     {
       "id": "media",
@@ -42,12 +42,12 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 10
+      "count": 12
     },
     {
       "id": "community",
       "label": "大会・コミュニティ",
-      "count": 3
+      "count": 2
     },
     {
       "id": "biz",
@@ -57,24 +57,24 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 64
+      "count": 67
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 23
+      "count": 22
     },
     {
       "id": "go",
       "label": "ポケモンGO",
-      "count": 23
+      "count": 25
     },
     {
       "id": "tcg",
       "label": "ポケカ",
-      "count": 24
+      "count": 23
     },
     {
       "id": "anime",
@@ -94,26 +94,30 @@
     {
       "id": "goods",
       "label": "グッズ・コラボ",
-      "count": 22
+      "count": 21
     }
   ],
   "weapons": [],
   "sources": [
     {
-      "name": "GameWith",
-      "count": 21
+      "name": "Pokemon-France.com",
+      "count": 22
     },
     {
-      "name": "Pokemon-France.com",
-      "count": 19
+      "name": "GameWith",
+      "count": 16
     },
     {
       "name": "Yahoo!ニュース",
-      "count": 13
+      "count": 12
     },
     {
       "name": "山陽新聞",
-      "count": 8
+      "count": 10
+    },
+    {
+      "name": "ガジェット通信",
+      "count": 9
     },
     {
       "name": "SNKRDUNK",
@@ -128,15 +132,11 @@
       "count": 5
     },
     {
-      "name": "Howl.Link",
-      "count": 5
-    },
-    {
-      "name": "ガジェット通信",
+      "name": "インサイド",
       "count": 4
     },
     {
-      "name": "インサイド",
+      "name": "Howl.Link",
       "count": 4
     },
     {
@@ -172,12 +172,16 @@
       "count": 2
     },
     {
-      "name": "MEDIAMIXI",
+      "name": "ニコニコニュース",
       "count": 2
     },
     {
       "name": "コラボカフェ",
       "count": 2
+    },
+    {
+      "name": "AIRLINE web",
+      "count": 1
     },
     {
       "name": "西日本新聞me",
@@ -192,7 +196,7 @@
       "count": 1
     },
     {
-      "name": "産経ニュース",
+      "name": "サンスポ",
       "count": 1
     },
     {
@@ -240,7 +244,7 @@
       "count": 1
     },
     {
-      "name": "Game*Spark",
+      "name": "TVer",
       "count": 1
     },
     {
@@ -260,6 +264,10 @@
       "count": 1
     },
     {
+      "name": "MEDIAMIXI",
+      "count": 1
+    },
+    {
       "name": "ITmedia",
       "count": 1
     },
@@ -273,10 +281,6 @@
     },
     {
       "name": "中央日報",
-      "count": 1
-    },
-    {
-      "name": "ニコニコニュース",
       "count": 1
     },
     {
@@ -305,8 +309,8 @@
       "image": "https://www.nishinippon.co.jp/uploads/image/1969475/sns_PN2026121201001474.-.-.CI0003.jpg",
       "leadSource": "西日本新聞me",
       "publishedAt": "2026-12-12T05:22:32.000Z",
-      "sourceCount": 7,
-      "articleCount": 7,
+      "sourceCount": 8,
+      "articleCount": 8,
       "categories": [
         "other"
       ],
@@ -345,6 +349,13 @@
           "isPR": false
         },
         {
+          "title": "能登にポケモンジェット 地震と豪雨の復興後押し",
+          "url": "https://www.sanspo.com/article/20261212-MVLI2ECS3VL3PBIZC5DZZA27PQ/",
+          "source": "サンスポ",
+          "publishedAt": "2026-12-12T03:12:38.000Z",
+          "isPR": false
+        },
+        {
           "title": "“ポケモン特別機”が国内初就航 ポケモンジェット青が能登空港へ ポケモン31匹が出迎え",
           "url": "https://newsdig.tbs.co.jp/articles/mro/3152968",
           "source": "TBS NEWS DIG",
@@ -356,6 +367,41 @@
           "url": "https://www.hokkoku.co.jp/articles/tym/2319250",
           "source": "北國新聞",
           "publishedAt": "2026-12-12T02:00:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "fd030cc31545",
+      "title": "ANA「ポケモンジェット 青」就航。「のと里山ポケモン・ウィズ・ユー空港」へ出発。ランプでは、ANA社員らが横断幕でお見送り",
+      "summary": "",
+      "url": "https://airline.ikaros.jp/news/64989/",
+      "image": "https://airline.ikaros.jp/wp-content/uploads/2026/12/20261212_poke-blue_001.jpg",
+      "leadSource": "AIRLINE web",
+      "publishedAt": "2026-12-12T07:30:00.000Z",
+      "sourceCount": 3,
+      "articleCount": 3,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "ウィズ",
+        "里山",
+        "空港"
+      ],
+      "articles": [
+        {
+          "title": "石川・のと里山ポケモン・ウィズ・ユー空港に「ポケットモンスター」特別塗装機初就航（2026年12月11日掲載）",
+          "url": "https://news.ntv.co.jp/n/ktk/category/life/kt2e661747a56e4fbda335854964b5dc19",
+          "source": "日テレNEWS NNN",
+          "publishedAt": "2026-12-12T03:27:00.000Z",
+          "isPR": false
+        },
+        {
+          "title": "ANA、特別塗装機「ポケモンジェット 青」の初便が出発 ポケモンの名を冠する「のと里山ポケモン・ウィズ・ユー空港」へ出発 - sky-budget スカイバジェット",
+          "url": "https://sky-budget.com/2026/12/12/anas-pokemon-jet-blue-special-liveried-aircraft-departs-on-its-maiden-flight/",
+          "source": "sky-budget スカイバジェット",
+          "publishedAt": "2026-12-12T01:37:05.000Z",
           "isPR": false
         }
       ]
@@ -540,91 +586,37 @@
       ]
     },
     {
-      "id": "226f32ce314e",
-      "title": "ポケモンジェット、羽田-能登間に就航 キャラ31匹が式典に集結 動画",
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
       "summary": "",
-      "url": "https://www.asahi.com/video/articles/ASVDB3280VDBPTIL00PM.html",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4zTwORhrz1Brlx8GPZFhc8w3LaOHQPIWjU0fidtXdBtgwfIWDXgTwME1vnPVWVes4hnjKNs413JqEIIjOanqVk4vAo74NiUX0oW0x-3ftqlh",
-      "leadSource": "朝日新聞",
-      "publishedAt": "2026-12-12T02:38:33.000Z",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
+      "leadSource": "SNKRDUNK",
+      "publishedAt": "2026-12-12T05:30:57.000Z",
       "sourceCount": 2,
       "articleCount": 3,
       "categories": [
-        "other"
+        "tcgcat",
+        "new"
       ],
       "keywords": [
-        "ポケモンジェット",
-        "キャラ",
-        "羽田"
+        "更新",
+        "ポケカ",
+        "予約"
       ],
       "articles": [
         {
-          "title": "ポケモンジェット、羽田-能登間に就航 キャラ31匹が式典に集結 [石川県] [能登半島地震]",
-          "url": "https://www.asahi.com/articles/ASVDB3280VDBPTIL00PM.html",
-          "source": "朝日新聞",
-          "publishedAt": "2026-12-12T02:00:00.000Z",
+          "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/11更新】",
+          "url": "https://snkrdunk.com/articles/33824/",
+          "source": "SNKRDUNK",
+          "publishedAt": "2026-12-11T21:21:22.000Z",
           "isPR": false
         },
         {
-          "title": "ポケモンジェット、羽田-能登間に就航 キャラ31匹が式典に集結 (朝日新聞)",
-          "url": "https://news.yahoo.co.jp/articles/6b4934bc326d34091057c167da4899f6e03b446c/images/000",
-          "source": "Yahoo!ニュース",
-          "publishedAt": "2026-12-12T02:00:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "fd438dcbb4b9",
-      "title": "全日本空輸の「ポケモンジェット 青」運航開始、初便がポケモン空港に到着…ピカチュウなど祝う",
-      "summary": "",
-      "url": "https://www.yomiuri.co.jp/economy/20261212-GYT1T00141/",
-      "image": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00142-1.jpg?type=ogp",
-      "leadSource": "読売新聞",
-      "publishedAt": "2026-12-12T05:56:28.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "ポケモンジェット",
-        "到着"
-      ],
-      "articles": [
-        {
-          "title": "能登にポケモンジェット到着 地震被災地の復興後押し",
-          "url": "https://www.sankei.com/article/20261212-A2YFCV2U6VPDDCGSGNQ7OBOCTA/",
-          "source": "産経ニュース",
-          "publishedAt": "2026-12-12T03:18:55.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
-      "id": "0f5e52f3592b",
-      "title": "石川・のと里山ポケモン・ウィズ・ユー空港に「ポケットモンスター」特別塗装機初就航（2026年12月11日掲載）",
-      "summary": "",
-      "url": "https://news.ntv.co.jp/n/ktk/category/life/kt2e661747a56e4fbda335854964b5dc19",
-      "image": "https://image.gallery.play.jp/ktk-news/articles/adb5cc69db104001886722b312769e32/68635f3a-494a-475f-aa06-6926bd7653bf.jpg?w=1200",
-      "leadSource": "日テレNEWS NNN",
-      "publishedAt": "2026-12-12T03:27:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "ウィズ",
-        "里山",
-        "空港"
-      ],
-      "articles": [
-        {
-          "title": "ANA、特別塗装機「ポケモンジェット 青」の初便が出発 ポケモンの名を冠する「のと里山ポケモン・ウィズ・ユー空港」へ出発 - sky-budget スカイバジェット",
-          "url": "https://sky-budget.com/2026/12/12/anas-pokemon-jet-blue-special-liveried-aircraft-departs-on-its-maiden-flight/",
-          "source": "sky-budget スカイバジェット",
-          "publishedAt": "2026-12-12T01:37:05.000Z",
+          "title": "【12月9日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
+          "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/pokemon-card-lottery-information-2026/blt9aa2212834fd35bf",
+          "source": "Goal.com",
+          "publishedAt": "2026-12-11T09:09:11.000Z",
           "isPR": false
         }
       ]
@@ -658,33 +650,6 @@
       ]
     },
     {
-      "id": "efc2da2e488a",
-      "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/11更新】",
-      "summary": "",
-      "url": "https://snkrdunk.com/articles/33824/",
-      "image": "https://cdn.snkrdunk.com/uploads/media/9e4f17a0-fe48-4f82-a73f-9de8890f61ee.png",
-      "leadSource": "SNKRDUNK",
-      "publishedAt": "2026-12-11T21:21:22.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "tcgcat"
-      ],
-      "keywords": [
-        "ポケカ",
-        "ハドウシーカー"
-      ],
-      "articles": [
-        {
-          "title": "【ポケカ】楽天で抽選販売。30周年パックやスペシャルデッキセットMEGA、ハドウシーカーなど。応募期間は12月14日まで",
-          "url": "https://www.famitsu.com/article/202612/97100",
-          "source": "ファミ通",
-          "publishedAt": "2026-12-11T10:03:00.000Z",
-          "isPR": false
-        }
-      ]
-    },
-    {
       "id": "f7a60137c134",
       "title": "『ポケモン』7年ぶり新作アニメ映画制作決定 ポケカ題材で『ポケモン：ワイルドカード』2027年公開！制作はCloverWorks",
       "summary": "",
@@ -712,16 +677,91 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "5ce1953d7b7e",
+      "title": "ミミッキュが乗っている橋はどこ？ 福岡博多の聖地【映画 ポケモン：ワイルドカード】",
+      "summary": "",
+      "url": "https://skypenguin.net/2026/12/11/post-180456/",
+      "image": "https://skypenguin.net/wp/wp-content/uploads/2026/12/ポケモンワイルドカード特報第二弾-1.jpg",
+      "leadSource": "人鳥日記",
+      "publishedAt": "2026-12-11T09:04:50.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "media",
+        "event"
+      ],
+      "keywords": [
+        "ワイルドカード",
+        "映画"
+      ],
+      "articles": [
+        {
+          "title": "ポケモン映画『ワイルドカード』、入場者特典にポケカ配布を心配する声 マクドナルドの騒動や転売の前例、特典は未発表",
+          "url": "https://mediadogs.jp/2026/12/11/pokemon-wildcard-movie-bonus-pokeca/",
+          "source": "https://mediadogs.jp/",
+          "publishedAt": "2026-12-11T03:45:26.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
+      "id": "2fbee44ecca1",
+      "title": "プラコロバトルがもっと熱くなる！ポケモンホビー情報＆アニポケルーム",
+      "summary": "",
+      "url": "https://tver.jp/episodes/ep7kkg2au1",
+      "image": "https://www.tv-tokyo.co.jp/txcms/media/pg/L/609700629b339a9b26df0252f5eddcef.jpg",
+      "leadSource": "TVer",
+      "publishedAt": "2026-12-11T08:15:01.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "プラコロバトル",
+        "ポケモンホビー",
+        "アニポケルーム"
+      ],
+      "articles": [
+        {
+          "title": "おはスタ【プラコロバトルがもっと熱くなる！ポケモンホビー情報＆アニポケルーム】 - www.tv-tokyo.co.jp",
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14189_202612110705.html",
+          "source": "www.tv-tokyo.co.jp",
+          "publishedAt": "2026-12-10T18:40:27.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-12T07:00:17.736Z",
-    "previousCount": 145,
-    "newCount": 9
+    "previousAt": "2026-12-12T07:30:15.928Z",
+    "previousCount": 142,
+    "newCount": 17
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-12T08:00:15.928Z",
+  "nextUpdateAt": "2026-12-12T08:27:19.635Z",
   "items": [
+    {
+      "id": "fd030cc31545",
+      "title": "ANA「ポケモンジェット 青」就航。「のと里山ポケモン・ウィズ・ユー空港」へ出発。ランプでは、ANA社員らが横断幕でお見送り",
+      "url": "https://airline.ikaros.jp/news/64989/",
+      "host": "airline.ikaros.jp",
+      "source": "AIRLINE web",
+      "summary": "",
+      "publishedAt": "2026-12-12T07:30:00.000Z",
+      "image": "https://airline.ikaros.jp/wp-content/uploads/2026/12/20261212_poke-blue_001.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "bcb5024781bc",
       "title": "「ふしぎなアメ」を無課金で大量ゲットするチャンス / 限定タスクの「ポケモンを3匹進化させる」が美味しすぎ【ポケモンGO】",
@@ -744,23 +784,27 @@
       "isNew": false
     },
     {
-      "id": "fd438dcbb4b9",
-      "title": "全日本空輸の「ポケモンジェット 青」運航開始、初便がポケモン空港に到着…ピカチュウなど祝う",
-      "url": "https://www.yomiuri.co.jp/economy/20261212-GYT1T00141/",
-      "host": "yomiuri.co.jp",
-      "source": "読売新聞",
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
       "summary": "",
-      "publishedAt": "2026-12-12T05:56:28.000Z",
-      "image": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00142-1.jpg?type=ogp",
+      "publishedAt": "2026-12-12T05:30:57.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
       "categories": [
-        "other"
+        "tcgcat",
+        "new"
       ],
-      "series": [],
+      "series": [
+        "tcg",
+        "goods"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "0cf3c3285362",
@@ -802,7 +846,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d8d1dd6ae4ac",
@@ -838,6 +882,25 @@
       "series": [
         "go"
       ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "fd438dcbb4b9",
+      "title": "全日本空輸の「ポケモンジェット 青」運航開始、初便がポケモン空港に到着…ピカチュウなど祝う",
+      "url": "https://www.yomiuri.co.jp/economy/20261212-GYT1T00141/",
+      "host": "yomiuri.co.jp",
+      "source": "読売新聞",
+      "summary": "",
+      "publishedAt": "2026-12-12T04:40:00.000Z",
+      "image": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00142-1.jpg?type=ogp",
+      "categories": [
+        "other"
+      ],
+      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -921,7 +984,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "12c4b61d3788",
@@ -983,14 +1046,14 @@
       "isNew": false
     },
     {
-      "id": "9f20b1c56d66",
-      "title": "能登にポケモンジェット到着 地震被災地の復興後押し",
-      "url": "https://www.sankei.com/article/20261212-A2YFCV2U6VPDDCGSGNQ7OBOCTA/",
-      "host": "sankei.com",
-      "source": "産経ニュース",
+      "id": "5265c5d96f83",
+      "title": "能登にポケモンジェット 地震と豪雨の復興後押し",
+      "url": "https://www.sanspo.com/article/20261212-MVLI2ECS3VL3PBIZC5DZZA27PQ/",
+      "host": "sanspo.com",
+      "source": "サンスポ",
       "summary": "",
-      "publishedAt": "2026-12-12T03:18:55.000Z",
-      "image": "https://www.sankei.com/resizer/v2/OPQ5PUOXBBMV3IDY3ZCOLHW5KQ.jpg?auth=e386ca5270f3ec41202330f854958206b67a5a4bf4baca88af1b23a0fcf24fd6&quality=50&focal=1829%2C1138&width=1200&height=675",
+      "publishedAt": "2026-12-12T03:12:38.000Z",
+      "image": "https://www.sanspo.com/resizer/v2/MF4RCJLORRPEDNBUEAV32WM4EE.jpg?auth=c0ae644230cc43dce4f03c3bd653692df82a5d489e745577eca157bf630fc3aa&quality=50&smart=true&width=1200&height=675",
       "categories": [
         "other"
       ],
@@ -999,7 +1062,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "2a2a416b3b4a",
@@ -1098,7 +1161,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "036d46d9c18e",
@@ -1151,27 +1214,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "4e3b8b8e66dd",
-      "title": "【ポケモンGO】メテノシャワーの開催期間と内容",
-      "url": "https://pokemongo.gamewith.jp/article/show/579397",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-12T02:07:13.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/579397.png?date=1790878986",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1236,25 +1278,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "70802bc0c3a0",
-      "title": "ポケモンジェット、羽田-能登間に就航 キャラ31匹が式典に集結 (朝日新聞)",
-      "url": "https://news.yahoo.co.jp/articles/6b4934bc326d34091057c167da4899f6e03b446c/images/000",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-12T02:00:00.000Z",
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4zTwORhrz1Brlx8GPZFhc8w3LaOHQPIWjU0fidtXdBtgwfIWDXgTwME1vnPVWVes4hnjKNs413JqEIIjOanqVk4vAo74NiUX0oW0x-3ftqlh",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "235dd414cd45",
@@ -1326,27 +1349,6 @@
         "community"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "29cf83a33a47",
-      "title": "【ポケモンGO】GOバトルリーグ黄昏の旅路シーズンのスケジュールと調整内容",
-      "url": "https://pokemongo.gamewith.jp/article/show/574389",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-12T01:17:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574389.png?date=1788169180",
-      "categories": [
-        "update"
-      ],
-      "series": [
-        "go"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1512,27 +1514,6 @@
       "isNew": false
     },
     {
-      "id": "4db777157443",
-      "title": "『たまらんどFESTIVAL in 丸子橋』ポケモンカード体験会を実施",
-      "url": "https://www.sanyonews.jp/article/1942382?rct",
-      "host": "sanyonews.jp",
-      "source": "山陽新聞",
-      "summary": "",
-      "publishedAt": "2026-12-11T22:55:02.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/177148/13/resize/d177148-13-3ad713ce5bf0c050936f-2.jpg",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "82a93873fdee",
       "title": "「ふくい応援ポケモン」カイリューがホテルラウンジとコラボ！ カイリュー尽くしの夢空間に感動「いくぜ福井」（ふたまん＋）",
       "url": "https://news.yahoo.co.jp/articles/8f1c3369991eae24396d8e8f98c9530b1fb4e313",
@@ -1547,25 +1528,6 @@
       "series": [
         "goods"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "9b7d03f2a818",
-      "title": "【ポケモンチャンピオンズ】ふしぎなおくりもの一覧と受け取り方｜シリアルコード",
-      "url": "https://gamewith.jp/pokemon-champions/546434",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T21:22:21.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/546434.png?date=1775445656",
-      "categories": [
-        "community"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1651,6 +1613,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "901d4d5820bb",
+      "title": "ダイヤモンド・パール・プラチナのバージョン別の違いを徹底比較 - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/diamond-pearl-platinum/differences-diamond-pearl-platinum/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T20:38:41.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "659e92047eef",
@@ -1767,6 +1748,27 @@
       "isNew": false
     },
     {
+      "id": "b9765f7fd6d3",
+      "title": "SixTONESジェシー、大野智の連絡先をゲット “嵐全員コンプリート”に千鳥ノブ「ポケモンカードみたい」",
+      "url": "https://www.sanyonews.jp/article/1961190?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-11T18:33:53.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/7/9/2/1/7921ec60c2cede9e8001c6a97aefd4db_1.jpg",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "387b99e01068",
       "title": "Pokémon Café ReMix：ガイド、障害物、レシピ - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/cafe-mix/",
@@ -1786,27 +1788,23 @@
       "isNew": false
     },
     {
-      "id": "2788a0366d38",
-      "title": "【ポケモンGO】ポケモンチャンピオンズ(Pokémon Champions)コラボイベントの開催期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/590237",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
+      "id": "3fc399bf7c94",
+      "title": "ブラック・ホワイト攻略：ライモンシティ、大観覧車とＮ - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/black-and-white/walkthrough-12/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
       "summary": "",
-      "publishedAt": "2026-12-11T18:10:00.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/590237.png?date=1795654391",
+      "publishedAt": "2026-12-11T17:24:14.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
       "categories": [
-        "event",
-        "goodscat"
+        "guide"
       ],
-      "series": [
-        "go",
-        "goods"
-      ],
+      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "f7a60137c134",
@@ -1830,7 +1828,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "59fc265a960e",
@@ -1851,6 +1849,25 @@
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": true,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "2a5d6d7ae3ad",
+      "title": "“ポケモン好き”藤田ニコル、「泊まれるモンスターボール」を体験 パジャマはピカチュウデザイン",
+      "url": "https://www.sanyonews.jp/article/1996443?rct",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-11T16:59:40.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/6/e/a/2/6ea2d95c2728c9cbdc62d8a7a854aee5_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -1981,6 +1998,25 @@
       "isNew": false
     },
     {
+      "id": "e695c4dc565b",
+      "title": "ブラック・ホワイトのWi-Fi・GTS・交換：今も使える機能 - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/black-and-white/wifi-gts-trades/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T13:46:33.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "68e4dfa4992b",
       "title": "ポケモン ブラック・ホワイト：完全攻略とイッシュ図鑑 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/black-and-white/",
@@ -1993,50 +2029,6 @@
         "guide"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "1ae391affadb",
-      "title": "【ポケモンGO】ポケモンジェットコラボイベントの開催期間と場所",
-      "url": "https://pokemongo.gamewith.jp/article/show/567180",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:39:27.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/567180.png?date=1783412695",
-      "categories": [
-        "event",
-        "goodscat"
-      ],
-      "series": [
-        "go",
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "45fba8da1154",
-      "title": "水の都のラティオス [eVS 012/018](ポケモンカードe「劇場限定VSパック」)",
-      "url": "https://t.co/WaUWSvjCGf",
-      "host": "t.co",
-      "source": "Howl.Link",
-      "summary": "",
-      "publishedAt": "2026-12-11T11:38:33.000Z",
-      "image": "",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -2125,7 +2117,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0aa6c72ac6c5",
@@ -2183,27 +2175,6 @@
       ],
       "series": [
         "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c378bec763fb",
-      "title": "【ポケモンGO】ハイパーリーグメガVer.の開催期間とルール",
-      "url": "https://pokemongo.gamewith.jp/article/show/574150",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T09:10:05.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574150.png?date=1788419082",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -2295,6 +2266,25 @@
       "isNew": false
     },
     {
+      "id": "2fbee44ecca1",
+      "title": "プラコロバトルがもっと熱くなる！ポケモンホビー情報＆アニポケルーム",
+      "url": "https://tver.jp/episodes/ep7kkg2au1",
+      "host": "tver.jp",
+      "source": "TVer",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:15:01.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "dfc20d5d5cd7",
       "title": "『ファイアレッド・リーフグリーン』のラプラス：シルフカンパニーでの入手方法と、ひでんマシン「なみのり」の場所 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/jeux-video/lapras-firered-leafgreen-silph-co-hm-surf-guide/",
@@ -2356,25 +2346,6 @@
       "isNew": false
     },
     {
-      "id": "4e03c54a5cc3",
-      "title": "ゲームアワード「The Game Awards 2026」受賞作品ひとまとめ―GOTYは『GTA6』、8部門を制覇",
-      "url": "http://www.gamespark.jp/article/2026/12/11/176010.html",
-      "host": "gamespark.jp",
-      "source": "Game*Spark",
-      "summary": "『ぽこ あ ポケモン』が2冠、『ゼルダの伝説 時のオカリナ』も「Best Art Direction」を受賞！",
-      "publishedAt": "2026-12-11T04:29:19.000Z",
-      "image": "http://www.gamespark.jp/imgs/rss/1229063.jpg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "b8ef4e3e4eef",
       "title": "ポケモン映画『ワイルドカード』、入場者特典にポケカ配布を心配する声 マクドナルドの騒動や転売の前例、特典は未発表",
       "url": "https://mediadogs.jp/2026/12/11/pokemon-wildcard-movie-bonus-pokeca/",
@@ -2396,6 +2367,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "09ed068c5e3e",
+      "title": "【ガチ案件】12月コミュデイで絶対に作るべきレイドアタッカー6選【ポケモンGO】",
+      "url": "https://getnews.jp/archives/3761071",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:30:43.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/collage.png",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "555cca9aad0f",
@@ -2438,6 +2430,27 @@
       "isNew": false
     },
     {
+      "id": "79781458d57f",
+      "title": "【ポケモンGO】ゆふいんさんのGOバトルリーグレポート2026年12月第2週",
+      "url": "https://pokemongo.gamewith.jp/article/show/595257",
+      "host": "pokemongo.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:51:13.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/595257.png?date=1796953874",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "526371cab4a3",
       "title": "『Pokémon LEGENDS Z-A』で、色違いのゼルネアスとイベルタルをプレゼント。ランクバトル「Z-A Battle Club」や『Nintendo Music』などの最新情報もご紹介。",
       "url": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
@@ -2457,6 +2470,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "ff4587455194",
+      "title": "キョダイマックスインテレオンの補填内容が確定 / 来年1月17日に”おかわり”イベント開催【ポケモンGO】",
+      "url": "https://getnews.jp/archives/3761050",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:00:54.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/IMG_8165.jpeg",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "0c3a9a08a731",
@@ -2567,7 +2601,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7b25539cca61",
@@ -2587,6 +2621,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "7b64456f31dc",
+      "title": "『ポケモン』スター団が登場！災厄のパルデア…復活 第153話あらすじ＆場面カット解禁",
+      "url": "https://www.sanyonews.jp/article/2002539?kw",
+      "host": "sanyonews.jp",
+      "source": "山陽新聞",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:18:12.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1/6/a/6/0/6a60792cac67de0d1621fc5be90b6335_1.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "7344d8e4f230",
@@ -2711,6 +2764,67 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "d87160507a49",
+      "title": "【大悲報】大容量のモバイルバッテリーが2027年1月から飛行機持ち込み不可に / リアルイベント遠征勢は買い替えも視野に【ポケモンGO】",
+      "url": "https://getnews.jp/archives/3760882",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-10T09:00:25.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/05/IMG_3034.jpeg",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "e1882e8ebf3a",
+      "title": "『ポケモン』田尻智氏の絶版書籍『新ゲームデザイン",
+      "url": "https://news.nicovideo.jp/watch/nw20111078?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T09:00:15.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "a94b2aaf4fd4",
+      "title": "【ポケモンGO】お正月2027の開催期間とボーナス",
+      "url": "https://pokemongo.gamewith.jp/article/show/594645",
+      "host": "pokemongo.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:20:04.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/594645.png?date=1796684587",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "b6216a5e1483",
@@ -2941,6 +3055,27 @@
       "isNew": false
     },
     {
+      "id": "cc6af50738c3",
+      "title": "野生のヒトカゲ・アブソル・フカマルはガチ案件 →ただしがっつり厳選できるのは実質平日のみ【ポケモンGO】",
+      "url": "https://getnews.jp/archives/3760676",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-09T23:30:10.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/1209_pokemon1-1.png",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "d35495417a6c",
       "title": "7年ぶりのポケモン映画はなぜ「現実の日本×ポケカ」なのか？初の興収100億円狙いか、東宝の仕掛けとは #エキスパートトピ",
       "url": "https://news.yahoo.co.jp/expert/articles/65babd36b28c3c3bbd3ea73c95ec2de300e01843",
@@ -2962,6 +3097,28 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "d2d7b7278340",
+      "title": "今回一番ガチるべきレイドはセビエ / メガセグレイブのために個体値厳選を完了させておこう【ポケモンGO】",
+      "url": "https://getnews.jp/archives/3760672",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-09T23:00:03.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/1209_pokemon-4.png",
+      "categories": [
+        "guide",
+        "event"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "58e069eb28fd",
@@ -2986,18 +3143,20 @@
       "isNew": false
     },
     {
-      "id": "2a5d6d7ae3ad",
-      "title": "“ポケモン好き”藤田ニコル、「泊まれるモンスターボール」を体験 パジャマはピカチュウデザイン",
-      "url": "https://www.sanyonews.jp/article/1996443?kw",
+      "id": "4db777157443",
+      "title": "『たまらんどFESTIVAL in 丸子橋』ポケモンカード体験会を実施",
+      "url": "https://www.sanyonews.jp/article/1942382?rct",
       "host": "sanyonews.jp",
       "source": "山陽新聞",
       "summary": "",
-      "publishedAt": "2026-12-09T18:20:53.000Z",
-      "image": "https://static.sanyonews.jp/image/article/size1/6/e/a/2/6ea2d95c2728c9cbdc62d8a7a854aee5_1.jpg",
+      "publishedAt": "2026-12-09T17:20:57.000Z",
+      "image": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/177148/13/resize/d177148-13-3ad713ce5bf0c050936f-2.jpg",
       "categories": [
-        "other"
+        "tcgcat"
       ],
-      "series": [],
+      "series": [
+        "tcg"
+      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -3023,7 +3182,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "baa826caa05d",
@@ -3567,70 +3726,6 @@
       ],
       "series": [
         "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
-      "id": "eb559f3f4173",
-      "title": "博多の橋でポケカバトル 『ポケモン：ワイルドカード』が描く「現実世界」は何が違うのか | ニュース | IT×エンタメの最前線を届ける",
-      "url": "https://mediamixi.jp/news/20972/",
-      "host": "mediamixi.jp",
-      "source": "MEDIAMIXI",
-      "summary": "",
-      "publishedAt": "2026-12-09T07:53:08.000Z",
-      "image": "https://mediamixi.jp/app/uploads/2026/12/1209_002.jpg",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "c49fb1f13edc",
-      "title": "【藍の円盤】伝説ポケモンの入手方法と出現場所｜おやつおやじ【ポケモンSV DLC】",
-      "url": "https://gamewith.jp/pokemon-sv/article/show/429970",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-09T07:46:09.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/429970.png?date=1702540936",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "main"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "8ac8eeb4595b",
-      "title": "【ポケカ】クリスマスプレゼントにおすすめ！厳選PSA10品&シングルカードを予算別に紹介！",
-      "url": "https://snkrdunk.com/articles/33871/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-09T07:44:29.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/7ecba864-ca19-4b23-862b-f5f7c3a2d90f.jpeg",
-      "categories": [
-        "tcgcat",
-        "guide"
-      ],
-      "series": [
-        "tcg"
       ],
       "isOfficial": false,
       "isPR": false,
