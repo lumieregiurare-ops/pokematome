@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T05:30:16.493Z",
+  "updatedAt": "2026-12-13T06:00:19.703Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 162,
-  "todayCount": 31,
+  "total": 161,
+  "todayCount": 27,
   "categories": [
     {
       "id": "new",
@@ -22,12 +22,12 @@
     {
       "id": "event",
       "label": "イベント",
-      "count": 13
+      "count": 14
     },
     {
       "id": "tcgcat",
       "label": "カード",
-      "count": 15
+      "count": 16
     },
     {
       "id": "goodscat",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 12
+      "count": 11
     },
     {
       "id": "community",
@@ -57,7 +57,7 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 94
+      "count": 93
     }
   ],
   "series": [
@@ -69,12 +69,12 @@
     {
       "id": "go",
       "label": "ポケモンGO",
-      "count": 24
+      "count": 25
     },
     {
       "id": "tcg",
       "label": "ポケカ",
-      "count": 13
+      "count": 14
     },
     {
       "id": "anime",
@@ -101,7 +101,7 @@
   "sources": [
     {
       "name": "Pokemon-France.com",
-      "count": 69
+      "count": 66
     },
     {
       "name": "山陽新聞",
@@ -116,16 +116,16 @@
       "count": 7
     },
     {
-      "name": "ウォーカープラス",
-      "count": 7
-    },
-    {
       "name": "Yahoo!ニュース",
       "count": 7
     },
     {
       "name": "GameWith",
-      "count": 5
+      "count": 6
+    },
+    {
+      "name": "ウォーカープラス",
+      "count": 6
     },
     {
       "name": "SNKRDUNK",
@@ -228,6 +228,10 @@
       "count": 1
     },
     {
+      "name": "河北新報オンライン",
+      "count": 1
+    },
+    {
       "name": "クランクイン！",
       "count": 1
     },
@@ -273,6 +277,10 @@
     },
     {
       "name": "ポケモンメモ -",
+      "count": 1
+    },
+    {
+      "name": "ニコニコニュース",
       "count": 1
     }
   ],
@@ -622,13 +630,34 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-13T05:00:17.232Z",
-    "previousCount": 159,
-    "newCount": 7
+    "previousAt": "2026-12-13T05:30:16.493Z",
+    "previousCount": 162,
+    "newCount": 9
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-13T06:00:16.493Z",
+  "nextUpdateAt": "2026-12-13T06:30:19.703Z",
   "items": [
+    {
+      "id": "dcb302fd380f",
+      "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/13更新】",
+      "url": "https://snkrdunk.com/articles/33824/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-13T04:57:43.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/9e4f17a0-fe48-4f82-a73f-9de8890f61ee.png",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
     {
       "id": "59422c47bcd6",
       "title": "【ポケモン】ドット絵が可愛い！神デザインの「限定チョコ缶」バレンタイン限定で販売決定",
@@ -642,27 +671,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "19c936f4259f",
-      "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/12更新】",
-      "url": "https://snkrdunk.com/articles/33824/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-13T01:43:47.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/9e4f17a0-fe48-4f82-a73f-9de8890f61ee.png",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -1023,27 +1031,6 @@
       "isNew": false
     },
     {
-      "id": "51ab187df685",
-      "title": "今年はポケモンタピオカも！大人気「ミスド×ポケモン」の期間限定コラボメニューを試食レポ",
-      "url": "https://www.walkerplus.com/article/211504/",
-      "host": "walkerplus.com",
-      "source": "ウォーカープラス",
-      "summary": "",
-      "publishedAt": "2026-12-12T17:10:32.000Z",
-      "image": "https://news.walkerplus.com/article/211504/1300064_615.jpg",
-      "categories": [
-        "goodscat"
-      ],
-      "series": [
-        "goods"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "baa826caa05d",
       "title": "ミスタードーナツ『ポケモン』コラボ、“歴代”大集合 「ヤドン ドーナツ」ほか、東日本＆西日本で予約受付",
       "url": "https://www.sanyonews.jp/article/2007460?kw",
@@ -1085,25 +1072,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "596666106fe6",
-      "title": "New ポケモンスナップ：伝説・幻のポケモンの見つけかた - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/new-pokemon-snap/legendary-and-mythical-pokemon/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T16:34:45.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/new-pokemon-snap-parc-jour.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "e2f3901bb85e",
@@ -1189,25 +1157,6 @@
       "isNew": false
     },
     {
-      "id": "88ea845e38d1",
-      "title": "ポケモン＋ノブナガの野望：はじめかたと基本 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pna/getting-started/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T15:38:30.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pna-heros.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "2a5d6d7ae3ad",
       "title": "“ポケモン好き”藤田ニコル、「泊まれるモンスターボール」を体験 パジャマはピカチュウデザイン",
       "url": "https://www.sanyonews.jp/article/1996443?kw",
@@ -1225,25 +1174,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "ac0fb3d95f68",
-      "title": "ポケモンレンジャー バトナージの攻略：目次 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-ranger-2/walkthrough-summary/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T15:23:58.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-ranger-2-fond-heros.png",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "74d7e5c779b3",
@@ -1289,6 +1219,25 @@
       "isNew": false
     },
     {
+      "id": "1dfbfbded989",
+      "title": "ポケモン＋ノブナガの野望のスペック - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/pna/fact-sheet/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T14:48:33.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pna-logo-jp.png",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "14ec404df982",
       "title": "能登半島地震３年＝ポケモンジェット第１便 能登空港到着｜四国新聞WEB朝刊",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15TU9EV0NaM1BlZnQzWHZKcGlRSmVmeEZubVBZcHNUWEZxR1pfMUVrNElaM1E5bkUzaFdjSjFWNDdfcTNteTBTQXFlRFA2YmRPdTVsVmdtRlZnQzBlRWNCSHJ0MmRlc3pXWS0yWEpmRGFKc1NGQ1VlcUZkN1TSAXxBVV95cUxNeU1PRFdDWjNQZWZ0M1h2SnBpUUplZnhGbm1QWXBzVFhGcUdaXzFFazRJWjNROW5FM2hXY0oxVjQ3X3EzbXkwU0FxZURQNmJkT3U1bFZnbUZWZ0MwZUVjQkhydDJkZXN6V1ktMlhKZkRhSnNTRkNVZXFGZDdU?oc=5",
@@ -1306,6 +1255,29 @@
       "viaGoogle": true,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "1ae391affadb",
+      "title": "【ポケモンGO】ポケモンジェットコラボイベントの開催期間と場所",
+      "url": "https://pokemongo.gamewith.jp/article/show/567180",
+      "host": "pokemongo.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-12T14:38:24.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/567180.png?date=1783412695",
+      "categories": [
+        "event",
+        "goodscat"
+      ],
+      "series": [
+        "go",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "19a25e3ae8aa",
@@ -1415,25 +1387,6 @@
       "summary": "",
       "publishedAt": "2026-12-12T11:59:57.000Z",
       "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/reisen-pokemon-scramble-jaquette-scaled.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6bd0afb61234",
-      "title": "救助隊DX：リメイクの新要素 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-mystery-dungeon-dx/new-features/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:59:48.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-donjon-mystere-dx-mine-magma.png",
       "categories": [
         "other"
       ],
@@ -1694,6 +1647,25 @@
       "isNew": false
     },
     {
+      "id": "bf67f21b1fd5",
+      "title": "はねろ！コイキング 全もようと実績一覧 - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/magikarp-jump/patterns-and-achievements/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T11:53:50.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/magicarpe-jump-ev-cousin.png",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "df5681fbd2b3",
       "title": "はねろ！コイキング なかよしアイテムとサポートポケモン - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/magikarp-jump/friendship-items/",
@@ -1945,25 +1917,6 @@
       "isNew": false
     },
     {
-      "id": "b8cdea29dba7",
-      "title": "ポケモン不思議のダンジョン マグナゲートと∞迷宮 攻略：まとめ - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pdm-5g/walkthrough-summary/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:49:38.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pdm-5g-carte.png",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "f76ec6d8bc13",
       "title": "ポケモンバトルトローゼのギャラリー - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/pokemon-link-battle-video-games/gallery/",
@@ -1974,6 +1927,25 @@
       "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-link-battle-jeux-video-carte.png",
       "categories": [
         "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "b8cdea29dba7",
+      "title": "ポケモン不思議のダンジョン マグナゲートと∞迷宮 攻略：まとめ - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/pdm-5g/walkthrough-summary/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T11:49:38.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pdm-5g-carte.png",
+      "categories": [
+        "guide"
       ],
       "series": [],
       "isOfficial": false,
@@ -2215,25 +2187,6 @@
       "isNew": false
     },
     {
-      "id": "e7deb099bc22",
-      "title": "光の軌跡：オブリビア地方と登場人物 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-ranger-guardian-signs/oblivia-and-characters/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:41:53.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemonrangerlespistesdelumiere-oblivia.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "4976ca9b9113",
       "title": "ポケモンスクランブルUのスペック - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/pokemon-rumble-u/spec-sheet/",
@@ -2261,44 +2214,6 @@
       "summary": "",
       "publishedAt": "2026-12-12T11:39:44.000Z",
       "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/rumble-world-yveltal-xerneas.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "d0933d4e0db1",
-      "title": "ポケモントローゼのギャラリー - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-link/pokemon-link-gallery/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:39:38.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-link-boite.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "3ad19838f702",
-      "title": "ポッ拳 DX レビュー：Switch版の評価と感想 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokken-tournament-dx/review/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:38:11.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokken-tournament-dx-jaquette.png",
       "categories": [
         "other"
       ],
@@ -2348,8 +2263,8 @@
       "isNew": false
     },
     {
-      "id": "a83ba888d71b",
-      "title": "Pokémon Night Out：シオンタウンのテーマなどリミックス公式MV公開 - Pokemon-France.com",
+      "id": "59249a795a68",
+      "title": "Pokémon Night Out：「Gotta Catch 'Em All!」とシオンタウンのテーマのリミックス公式MVが公開 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/news/pokemon-night-out-gotta-catch-em-all-lavender-town-theme-remix-music-videos/",
       "host": "pokemon-france.com",
       "source": "Pokemon-France.com",
@@ -2364,7 +2279,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "bd28b0831f32",
@@ -2611,6 +2526,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "4366fb1fcbcb",
+      "title": "ファイアレッド・リーフグリーン：タケシ戦までに捕まえたいポケモン（1ばんどうろ〜トキワのもり） - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/jeux-video/firered-leafgreen-pokemon-to-catch-before-brock-route-1-to-viridian-forest/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T08:17:51.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/12/roucool-rattata-chenipan-premieres-captures-kanto.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "fd030cc31545",
@@ -2918,6 +2852,25 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "f3e13ce0751e",
+      "title": "イッシュ、ポケモン世界のニューヨーク：ブラック・ホワイトの実在の場所（プレミアム） - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/black-and-white/unova-new-york-real-places/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T21:46:55.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
       "isNew": true
     },
     {
@@ -3188,6 +3141,27 @@
       "isNew": false
     },
     {
+      "id": "d246da79b70d",
+      "title": "山形信金30代職員が約3000万円着服して1000万円でポケモンカード購入",
+      "url": "https://kahoku.news/articles/JY776M1KCWKHN.html",
+      "host": "kahoku.news",
+      "source": "河北新報オンライン",
+      "summary": "",
+      "publishedAt": "2026-12-11T11:15:00.000Z",
+      "image": "https://kahoku.news/images/2026/12/11/JY776M1KCWKHN/001_size7.jpg?timestamp=20261213150040",
+      "categories": [
+        "tcgcat"
+      ],
+      "series": [
+        "tcg"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "34829e39aa35",
       "title": "【ポケモンGO】狙った場所をジムにする方法！ポケストップ申請と「いいね」の仕組みを初心者向けに徹底解説",
       "url": "https://t.co/2rWMj7n1q7",
@@ -3255,7 +3229,7 @@
     {
       "id": "434a4400c6b5",
       "title": "『ポケモン』×「ユーハイム」バレンタイン商品が発売決定！ 初登場の“カイリュー”デザインなど展開",
-      "url": "https://www.crank-in.net/trend/sweets/195742",
+      "url": "https://www.crank-in.net/trend/gallery/sweets/195742",
       "host": "crank-in.net",
       "source": "クランクイン！",
       "summary": "",
@@ -3371,7 +3345,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c02335472602",
@@ -3579,7 +3553,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0c3a9a08a731",
@@ -3604,6 +3578,29 @@
       "isNew": false
     },
     {
+      "id": "adc7bc23936e",
+      "title": "映画『ポケモン』新作発表も「絶対に荒れるぞ」早くも炎上予告、、続出する“特典ありき”のアニメ映画 (週刊女性PRIME)",
+      "url": "https://news.yahoo.co.jp/articles/57c82a88a65c89278e242d904bafe52ec1a13a43/images/000",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T23:35:56.000Z",
+      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_yMF3QEyGXTeaZLTJ2DKGN-6Cu_xB0meGs1dnEFOLi13AxL9fZ7RRNvGWPvm7TO1FRzrucJxT6ljof33CHpy5BUejUJZuZs5TFYt6z0aNo-",
+      "categories": [
+        "new",
+        "media"
+      ],
+      "series": [
+        "main",
+        "anime"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
       "id": "b682c3802b8e",
       "title": "ポケモン擬人化でネットざわつく「結婚してくれ」 『アニポケ』最新話の場面カット公開",
       "url": "https://www.sanyonews.jp/article/2034264?kw",
@@ -3616,29 +3613,6 @@
         "new"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "adc7bc23936e",
-      "title": "映画『ポケモン』新作発表も「絶対に荒れるぞ」早くも炎上予告、、続出する“特典ありき”のアニメ映画（週刊女性PRIME）",
-      "url": "https://news.yahoo.co.jp/articles/57c82a88a65c89278e242d904bafe52ec1a13a43?page",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
-      "summary": "",
-      "publishedAt": "2026-12-10T23:00:33.000Z",
-      "image": "",
-      "categories": [
-        "new",
-        "media"
-      ],
-      "series": [
-        "main",
-        "anime"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -3794,6 +3768,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "e1882e8ebf3a",
+      "title": "『ポケモン』田尻智氏の絶版書籍『新ゲームデザイン",
+      "url": "https://news.nicovideo.jp/watch/nw20111078?news_ref",
+      "host": "news.nicovideo.jp",
+      "source": "ニコニコニュース",
+      "summary": "",
+      "publishedAt": "2026-12-10T09:00:15.000Z",
+      "image": "",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "b6216a5e1483",
