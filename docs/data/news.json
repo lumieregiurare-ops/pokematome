@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T05:00:17.232Z",
+  "updatedAt": "2026-12-13T05:30:16.493Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 159,
-  "todayCount": 27,
+  "total": 162,
+  "todayCount": 31,
   "categories": [
     {
       "id": "new",
@@ -22,7 +22,7 @@
     {
       "id": "event",
       "label": "イベント",
-      "count": 12
+      "count": 13
     },
     {
       "id": "tcgcat",
@@ -32,7 +32,7 @@
     {
       "id": "goodscat",
       "label": "グッズ・コラボ",
-      "count": 15
+      "count": 16
     },
     {
       "id": "media",
@@ -42,7 +42,7 @@
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 11
+      "count": 12
     },
     {
       "id": "community",
@@ -94,25 +94,29 @@
     {
       "id": "goods",
       "label": "グッズ・コラボ",
-      "count": 21
+      "count": 22
     }
   ],
   "weapons": [],
   "sources": [
     {
       "name": "Pokemon-France.com",
-      "count": 68
+      "count": 69
     },
     {
       "name": "山陽新聞",
       "count": 9
     },
     {
+      "name": "ガジェット通信",
+      "count": 8
+    },
+    {
       "name": "Howl.Link",
       "count": 7
     },
     {
-      "name": "ガジェット通信",
+      "name": "ウォーカープラス",
       "count": 7
     },
     {
@@ -121,11 +125,7 @@
     },
     {
       "name": "GameWith",
-      "count": 6
-    },
-    {
-      "name": "ウォーカープラス",
-      "count": 6
+      "count": 5
     },
     {
       "name": "SNKRDUNK",
@@ -245,6 +245,10 @@
     },
     {
       "name": "4Gamer",
+      "count": 1
+    },
+    {
+      "name": "Aviation Wire",
       "count": 1
     },
     {
@@ -533,6 +537,34 @@
       ]
     },
     {
+      "id": "dd3090ac18b6",
+      "title": "ANA、ポケモンジェット青が国内線就航 初便は能登行き（Aviation Wire）",
+      "summary": "",
+      "url": "https://news.yahoo.co.jp/articles/2fcb6f9f4a398eac5942621cd466839971c85e95",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00015000-awire-000-2-view.jpg?exp=10800",
+      "leadSource": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12T02:07:51.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "other"
+      ],
+      "keywords": [
+        "ana",
+        "ポケモンジェット",
+        "国内線就航"
+      ],
+      "articles": [
+        {
+          "title": "ANA、ポケモンジェット青お披露目 12/12に国内線就航",
+          "url": "https://www.aviationwire.jp/archives/356179",
+          "source": "Aviation Wire",
+          "publishedAt": "2026-12-11T08:25:00.000Z",
+          "isPR": false
+        }
+      ]
+    },
+    {
       "id": "a992c7bffc68",
       "title": "『ポケモンGO』特に日曜日が激アツ！今年を締めくくる「コミュデイ2026」重要ポイントまとめ (インサイド)",
       "summary": "",
@@ -587,43 +619,15 @@
           "isPR": false
         }
       ]
-    },
-    {
-      "id": "526371cab4a3",
-      "title": "『Pokémon LEGENDS Z-A』で、色違いのゼルネアスとイベルタルをプレゼント。ランクバトル「Z-A Battle Club」や『Nintendo Music』などの最新情報もご紹介。",
-      "summary": "",
-      "url": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
-      "image": "https://assets.topics.apps-jp.nintendo.com/image/2026/12/10064240038042/1280/4397f1c9c850474786cb95f6e105c9df.jpg",
-      "leadSource": "Nintendo",
-      "publishedAt": "2026-12-11T01:12:31.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "categories": [
-        "other"
-      ],
-      "keywords": [
-        "pok",
-        "mon",
-        "legends"
-      ],
-      "articles": [
-        {
-          "title": "『Pokémon LEGENDS Z-A』色違いのイベルタルがシリアルコード「ENJ0YH0L1DAYS」でもらえる！ 2027年2月4日まで - Pokemon-France.com",
-          "url": "https://www.pokemon-france.com/ja/news/pokemon-legends-z-a-shiny-yveltal-code-mystery-gift/",
-          "source": "Pokemon-France.com",
-          "publishedAt": "2026-12-10T13:54:44.000Z",
-          "isPR": false
-        }
-      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-13T04:30:18.013Z",
-    "previousCount": 160,
-    "newCount": 8
+    "previousAt": "2026-12-13T05:00:17.232Z",
+    "previousCount": 159,
+    "newCount": 7
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-13T05:30:17.232Z",
+  "nextUpdateAt": "2026-12-13T06:00:16.493Z",
   "items": [
     {
       "id": "59422c47bcd6",
@@ -993,7 +997,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b5b01d4b49eb",
@@ -1011,6 +1015,27 @@
       "series": [
         "main",
         "anime"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": false
+    },
+    {
+      "id": "51ab187df685",
+      "title": "今年はポケモンタピオカも！大人気「ミスド×ポケモン」の期間限定コラボメニューを試食レポ",
+      "url": "https://www.walkerplus.com/article/211504/",
+      "host": "walkerplus.com",
+      "source": "ウォーカープラス",
+      "summary": "",
+      "publishedAt": "2026-12-12T17:10:32.000Z",
+      "image": "https://news.walkerplus.com/article/211504/1300064_615.jpg",
+      "categories": [
+        "goodscat"
+      ],
+      "series": [
+        "goods"
       ],
       "isOfficial": false,
       "isPR": false,
@@ -1060,6 +1085,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "596666106fe6",
+      "title": "New ポケモンスナップ：伝説・幻のポケモンの見つけかた - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/new-pokemon-snap/legendary-and-mythical-pokemon/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T16:34:45.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/new-pokemon-snap-parc-jour.png",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "e2f3901bb85e",
@@ -1145,6 +1189,25 @@
       "isNew": false
     },
     {
+      "id": "88ea845e38d1",
+      "title": "ポケモン＋ノブナガの野望：はじめかたと基本 - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/pna/getting-started/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T15:38:30.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pna-heros.png",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "2a5d6d7ae3ad",
       "title": "“ポケモン好き”藤田ニコル、「泊まれるモンスターボール」を体験 パジャマはピカチュウデザイン",
       "url": "https://www.sanyonews.jp/article/1996443?kw",
@@ -1162,6 +1225,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "ac0fb3d95f68",
+      "title": "ポケモンレンジャー バトナージの攻略：目次 - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/pokemon-ranger-2/walkthrough-summary/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T15:23:58.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-ranger-2-fond-heros.png",
+      "categories": [
+        "guide"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "74d7e5c779b3",
@@ -1204,7 +1286,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "14ec404df982",
@@ -1360,7 +1442,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "98df183f635d",
@@ -1610,25 +1692,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "bf67f21b1fd5",
-      "title": "はねろ！コイキング 全もようと実績一覧 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/magikarp-jump/patterns-and-achievements/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:53:50.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/magicarpe-jump-ev-cousin.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "df5681fbd2b3",
@@ -2190,25 +2253,6 @@
       "isNew": false
     },
     {
-      "id": "4e9f5b28d79a",
-      "title": "ポケモンスクランブルワールド：特別バトルと目標 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/rumble-world/special-battles/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:39:45.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/rumble-world-roi.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "84e8c29ba1ee",
       "title": "ポケモンスクランブルワールド：全パスワード - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/rumble-world/passwords/",
@@ -2219,25 +2263,6 @@
       "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/rumble-world-yveltal-xerneas.png",
       "categories": [
         "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "6a72f75adf07",
-      "title": "不思議のダンジョン 救助隊：クリア後の攻略 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/dungeon/after-the-end/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:39:41.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-donjon-mystere-jaquette-bleue.png",
-      "categories": [
-        "guide"
       ],
       "series": [],
       "isOfficial": false,
@@ -2282,7 +2307,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3f9dae191d62",
@@ -2545,7 +2570,7 @@
       "isPR": false,
       "viaGoogle": true,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "521956dc204f",
@@ -2575,27 +2600,6 @@
       "summary": "",
       "publishedAt": "2026-12-12T08:35:41.000Z",
       "image": "",
-      "categories": [
-        "other"
-      ],
-      "series": [
-        "go"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "240cef3c49bf",
-      "title": "【ポケモンGO】ワイルドエリア2026グローバルの開催期間とボーナス",
-      "url": "https://pokemongo.gamewith.jp/article/show/575992",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-12T08:19:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/575992.png?date=1789015513",
       "categories": [
         "other"
       ],
@@ -2773,7 +2777,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "dd3090ac18b6",
@@ -2896,6 +2900,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "0af1489e0dbf",
+      "title": "ポケモンDPPtのバージョン別おすすめポケモンと入手場所（プレミアム） - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/diamond-pearl-platinum/best-pokemon-by-version/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T21:48:46.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
+      "categories": [
+        "guide"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "3a3e1dbc34b8",
@@ -3232,7 +3255,7 @@
     {
       "id": "434a4400c6b5",
       "title": "『ポケモン』×「ユーハイム」バレンタイン商品が発売決定！ 初登場の“カイリュー”デザインなど展開",
-      "url": "https://www.crank-in.net/trend/gallery/sweets/195742",
+      "url": "https://www.crank-in.net/trend/sweets/195742",
       "host": "crank-in.net",
       "source": "クランクイン！",
       "summary": "",
@@ -3330,6 +3353,25 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "8b66770a3221",
+      "title": "ANA、ポケモンジェット青お披露目 12/12に国内線就航",
+      "url": "https://www.aviationwire.jp/archives/356179",
+      "host": "aviationwire.jp",
+      "source": "Aviation Wire",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:25:00.000Z",
+      "image": "https://www.aviationwire.jp/wp-content/uploads/2026/12/261211_0426_737_ana-720.jpg",
+      "categories": [
+        "other"
+      ],
+      "series": [],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "c02335472602",
@@ -3517,6 +3559,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "ff4587455194",
+      "title": "キョダイマックスインテレオンの補填内容が確定 / 来年1月17日に”おかわり”イベント開催【ポケモンGO】",
+      "url": "https://getnews.jp/archives/3761050",
+      "host": "getnews.jp",
+      "source": "ガジェット通信",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:00:54.000Z",
+      "image": "https://rensai.jp/wp-content/uploads/2026/12/IMG_8165.jpeg",
+      "categories": [
+        "event"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "0c3a9a08a731",
