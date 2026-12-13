@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-13T18:00:21.063Z",
+  "updatedAt": "2026-12-13T18:30:19.963Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 157,
+  "total": 154,
   "todayCount": 2,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 21
+      "count": 20
     },
     {
       "id": "update",
@@ -57,14 +57,14 @@
     {
       "id": "other",
       "label": "その他",
-      "count": 89
+      "count": 87
     }
   ],
   "series": [
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 16
+      "count": 17
     },
     {
       "id": "go",
@@ -94,14 +94,14 @@
     {
       "id": "goods",
       "label": "グッズ・コラボ",
-      "count": 23
+      "count": 22
     }
   ],
   "weapons": [],
   "sources": [
     {
       "name": "Pokemon-France.com",
-      "count": 60
+      "count": 58
     },
     {
       "name": "GameWith",
@@ -162,10 +162,6 @@
     {
       "name": "インサイド",
       "count": 2
-    },
-    {
-      "name": "AppBank",
-      "count": 1
     },
     {
       "name": "日刊スポーツ",
@@ -358,7 +354,7 @@
       "title": "ポケモンランも開催 師走の日向路を駆け抜ける 第40回青島太平洋マラソン",
       "summary": "",
       "url": "https://tver.jp/episodes/epiqj5vxjo",
-      "image": "https://www.umk.co.jp/news/img/2026121335743.jpg?20261214030033",
+      "image": "https://www.umk.co.jp/news/img/2026121335743.jpg?20261214033031",
       "leadSource": "TVer",
       "publishedAt": "2026-12-13T10:32:56.000Z",
       "sourceCount": 2,
@@ -638,12 +634,12 @@
     }
   ],
   "churn": {
-    "previousAt": "2026-12-13T17:30:17.540Z",
-    "previousCount": 155,
-    "newCount": 4
+    "previousAt": "2026-12-13T18:00:21.063Z",
+    "previousCount": 157,
+    "newCount": 1
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-13T18:30:21.063Z",
+  "nextUpdateAt": "2026-12-13T19:00:19.963Z",
   "items": [
     {
       "id": "e63b495959b5",
@@ -662,7 +658,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "537835e525f4",
@@ -739,25 +735,6 @@
       "series": [
         "tcg"
       ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "45b0cad13423",
-      "title": "『ぽこ あ ポケモン』がThe Game Awards 2026で2部門受賞！ Best Family GameとBest Sim/Strategy",
-      "url": "https://www.appbank.net/2026/12/13/game/3200440.php",
-      "host": "appbank.net",
-      "source": "AppBank",
-      "summary": "",
-      "publishedAt": "2026-12-13T12:33:33.000Z",
-      "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261212_200431_964_01.webp",
-      "categories": [
-        "other"
-      ],
-      "series": [],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -974,7 +951,7 @@
       "source": "UMKテレビ宮崎",
       "summary": "",
       "publishedAt": "2026-12-13T09:10:00.000Z",
-      "image": "https://www.umk.co.jp/news/img/2026121335743.jpg?20261214030033",
+      "image": "https://www.umk.co.jp/news/img/2026121335743.jpg?20261214033031",
       "categories": [
         "other"
       ],
@@ -1108,6 +1085,27 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
+    },
+    {
+      "id": "fcd5ae351a65",
+      "title": "ガケのヌシ（ガケガニ）攻略：SV - Pokemon-France.com",
+      "url": "https://www.pokemon-france.com/ja/guides/pokemon-scarlet-and-violet/titan-klawf-stony-cliff/",
+      "host": "pokemon-france.com",
+      "source": "Pokemon-France.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T07:52:49.000Z",
+      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "main"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
     },
     {
       "id": "91257ae19289",
@@ -2239,25 +2237,6 @@
       "isNew": false
     },
     {
-      "id": "eb6f087f1814",
-      "title": "ポケモン不思議のダンジョン マグナゲートと∞迷宮：基本情報 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pdm-5g/fact-sheet/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:50:06.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pdm-5g-logo.png",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "f27086f489f4",
       "title": "ポケモンコロシアム攻略：アゲトビレッジとセレビィの祭壇 - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/colosseum/walkthrough-colosseum-4/",
@@ -2422,25 +2401,6 @@
       "summary": "",
       "publishedAt": "2026-12-12T11:47:45.000Z",
       "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-colosseum-snatcheur.png",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "938a06af504a",
-      "title": "ポケモン赤・青攻略：リーグ、カンナとシバ - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/blue-red/walkthrough-26/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T11:47:41.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-france-image-partage.jpg",
       "categories": [
         "guide"
       ],
@@ -2666,27 +2626,6 @@
         "other"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "095b1ddec07c",
-      "title": "ポケモンレンジャー：スペックと発売日 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/ranger/technical-sheet/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T09:22:52.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-ranger-jaquette.png",
-      "categories": [
-        "new"
-      ],
-      "series": [
-        "goods"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -3469,7 +3408,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "434a4400c6b5",
@@ -3676,7 +3615,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "09ed068c5e3e",
