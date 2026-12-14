@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T20:00:18.147Z",
+  "updatedAt": "2026-12-14T20:30:17.664Z",
   "site": {
     "title": "ポケモン速報",
     "tagline": "ポケモン関連のニュースを、あちこちから集めてまとめています。",
     "url": "https://pokematome.gamelab.website/",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform"
   },
-  "total": 173,
-  "todayCount": 7,
+  "total": 171,
+  "todayCount": 6,
   "categories": [
     {
       "id": "new",
       "label": "新作・発表",
-      "count": 29
+      "count": 31
     },
     {
       "id": "update",
@@ -37,17 +37,17 @@
     {
       "id": "media",
       "label": "アニメ・映画・音楽",
-      "count": 7
+      "count": 8
     },
     {
       "id": "guide",
       "label": "攻略・データ",
-      "count": 22
+      "count": 19
     },
     {
       "id": "community",
       "label": "大会・コミュニティ",
-      "count": 2
+      "count": 1
     },
     {
       "id": "biz",
@@ -64,12 +64,12 @@
     {
       "id": "main",
       "label": "本編ゲーム",
-      "count": 14
+      "count": 15
     },
     {
       "id": "go",
       "label": "ポケモンGO",
-      "count": 30
+      "count": 31
     },
     {
       "id": "tcg",
@@ -79,7 +79,7 @@
     {
       "id": "anime",
       "label": "アニメ・映画",
-      "count": 6
+      "count": 7
     },
     {
       "id": "unite",
@@ -101,11 +101,11 @@
   "sources": [
     {
       "name": "Pokemon-France.com",
-      "count": 55
+      "count": 53
     },
     {
       "name": "GameWith",
-      "count": 28
+      "count": 27
     },
     {
       "name": "SNKRDUNK",
@@ -256,6 +256,10 @@
       "count": 1
     },
     {
+      "name": "WEBザテレビジョン",
+      "count": 1
+    },
+    {
       "name": "4Gamer",
       "count": 1
     }
@@ -270,7 +274,7 @@
       "leadSource": "SNKRDUNK",
       "publishedAt": "2026-12-14T16:15:01.000Z",
       "sourceCount": 3,
-      "articleCount": 7,
+      "articleCount": 8,
       "categories": [
         "tcgcat",
         "new"
@@ -314,6 +318,13 @@
           "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/pokemon-card-lottery-information-2026/blt9aa2212834fd35bf",
           "source": "Goal.com",
           "publishedAt": "2026-12-14T09:27:11.000Z",
+          "isPR": false
+        },
+        {
+          "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+          "url": "https://snkrdunk.com/articles/29945/",
+          "source": "SNKRDUNK",
+          "publishedAt": "2026-12-14T05:24:01.000Z",
           "isPR": false
         },
         {
@@ -548,15 +559,44 @@
           "isPR": false
         }
       ]
+    },
+    {
+      "id": "b5b01d4b49eb",
+      "title": "ポケモン新作アニメ、2027年配信「ネギガナイトとピチューの冒険」 ディズニープラスでグローバル配信契約",
+      "summary": "",
+      "url": "https://www.sanyonews.jp/article/1980177?kw",
+      "image": "https://static.sanyonews.jp/image/article/size1/e/9/2/8/e928b9de77d42f7473f56c37bb60bf9d_1.jpg",
+      "leadSource": "山陽新聞",
+      "publishedAt": "2026-12-12T17:37:32.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "categories": [
+        "media",
+        "new"
+      ],
+      "keywords": [
+        "アニメ",
+        "ネギガナイト",
+        "ピチュー"
+      ],
+      "articles": [
+        {
+          "title": "ポケモンテイルズ＞新作アニメが2027年にディズニープラスで配信 ネギガナイトとピチューが壮大な冒険へと旅立つ",
+          "url": "https://thetv.jp/news/detail/1436832/landing/",
+          "source": "WEBザテレビジョン",
+          "publishedAt": "2026-12-12T00:32:29.000Z",
+          "isPR": false
+        }
+      ]
     }
   ],
   "churn": {
-    "previousAt": "2026-12-14T19:30:20.442Z",
-    "previousCount": 172,
-    "newCount": 7
+    "previousAt": "2026-12-14T20:00:18.147Z",
+    "previousCount": 173,
+    "newCount": 4
   },
   "updateGapMin": 30,
-  "nextUpdateAt": "2026-12-14T20:30:18.147Z",
+  "nextUpdateAt": "2026-12-14T21:00:17.664Z",
   "items": [
     {
       "id": "ca61effba035",
@@ -664,25 +704,6 @@
       "isNew": false
     },
     {
-      "id": "e65371c01a45",
-      "title": "【ぽこあポケモン】デリバードのギフトあつめの攻略と進め方【ぽこポケ】",
-      "url": "https://gamewith.jp/pocoapokemon/592095",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-14T15:27:12.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/592095.png?date=1796226971",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "8b0d61b64e3a",
       "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/14更新】",
       "url": "https://snkrdunk.com/articles/33824/",
@@ -724,7 +745,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f42f0aec37ba",
@@ -945,16 +966,16 @@
       "isNew": false
     },
     {
-      "id": "4b353742e943",
-      "title": "【バレンタイン2027】ポケモン×ユーハイム！かわいい化粧缶や個包装に全13種類のポケモンが大集合！（12/21予約開始）",
-      "url": "https://lp.p.pia.jp/article/news/529263/index.html",
-      "host": "lp.p.pia.jp",
-      "source": "ぴあエンタメ情報",
+      "id": "d6cf99675dfa",
+      "title": "【吉田カバン「POTR」とポケモンがコラボ】即完売必至の黒バッグは、内側にピカチュウとメタモンが【12月23日発売】（UOMO）",
+      "url": "https://news.yahoo.co.jp/articles/d7673ad57523261ceae65887821bb3bc4aa5e5c0",
+      "host": "news.yahoo.co.jp",
+      "source": "Yahoo!ニュース",
       "summary": "",
       "publishedAt": "2026-12-14T10:00:00.000Z",
-      "image": "https://lp.p.pia.jp/shared/materials/8e447369-88c2-411e-9c03-e21388b0bf1b/origin.jpg",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00015002-webuomo-000-1-view.jpg?exp=10800",
       "categories": [
-        "new"
+        "goodscat"
       ],
       "series": [
         "goods"
@@ -966,16 +987,16 @@
       "isNew": false
     },
     {
-      "id": "d6cf99675dfa",
-      "title": "【吉田カバン「POTR」とポケモンがコラボ】即完売必至の黒バッグは、内側にピカチュウとメタモンが【12月23日発売】（UOMO）",
-      "url": "https://news.yahoo.co.jp/articles/d7673ad57523261ceae65887821bb3bc4aa5e5c0",
-      "host": "news.yahoo.co.jp",
-      "source": "Yahoo!ニュース",
+      "id": "4b353742e943",
+      "title": "【バレンタイン2027】ポケモン×ユーハイム！かわいい化粧缶や個包装に全13種類のポケモンが大集合！（12/21予約開始）",
+      "url": "https://lp.p.pia.jp/article/news/529263/index.html",
+      "host": "lp.p.pia.jp",
+      "source": "ぴあエンタメ情報",
       "summary": "",
       "publishedAt": "2026-12-14T10:00:00.000Z",
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00015002-webuomo-000-1-view.jpg?exp=10800",
+      "image": "https://lp.p.pia.jp/shared/materials/8e447369-88c2-411e-9c03-e21388b0bf1b/origin.jpg",
       "categories": [
-        "goodscat"
+        "new"
       ],
       "series": [
         "goods"
@@ -1159,6 +1180,48 @@
       "isNew": false
     },
     {
+      "id": "c378bec763fb",
+      "title": "【ポケモンGO】ハイパーリーグメガVer.の開催期間とルール",
+      "url": "https://pokemongo.gamewith.jp/article/show/574150",
+      "host": "pokemongo.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:32:59.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574150.png?date=1788419082",
+      "categories": [
+        "other"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
+      "id": "16b030f51fdb",
+      "title": "【ポケモンGO】スーパーリーグメガVer.のおすすめポケモンとパーティ",
+      "url": "https://pokemongo.gamewith.jp/article/show/574149",
+      "host": "pokemongo.gamewith.jp",
+      "source": "GameWith",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:32:53.000Z",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/574149.png?date=1788413532",
+      "categories": [
+        "guide"
+      ],
+      "series": [
+        "go"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "7608f82fc553",
       "title": "ユーハイム×ポケモンの2027年バレンタイン！ピチュー・ピカチュウ・ライチュウが彩る全9種が登場 (ウォーカープラス)",
       "url": "https://news.yahoo.co.jp/articles/dbd57245b876531fd229bbfc74e06160797abb32/images/000",
@@ -1240,7 +1303,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b66f414d563a",
@@ -1453,6 +1516,29 @@
       "isNew": false
     },
     {
+      "id": "2290a9a42f8d",
+      "title": "【ポケカ】インフェルノXの予約・抽選情報まとめ【9/25更新】",
+      "url": "https://snkrdunk.com/articles/29945/",
+      "host": "snkrdunk.com",
+      "source": "SNKRDUNK",
+      "summary": "",
+      "publishedAt": "2026-12-14T05:24:01.000Z",
+      "image": "https://cdn.snkrdunk.com/uploads/media/949fe1fd-7a0a-40a5-8ca7-a702933cefaa.jpeg",
+      "categories": [
+        "tcgcat",
+        "new"
+      ],
+      "series": [
+        "tcg",
+        "goods"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "6776d9947ded",
       "title": "G-SHOCK × ポケモンのコラボウォッチが7/17より発売！ポケモン30周年を記念したスペシャルデザインに注目",
       "url": "https://snkrdunk.com/articles/32652/",
@@ -1493,26 +1579,6 @@
       "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
-    },
-    {
-      "id": "8a0df3af32aa",
-      "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-8構築記事)",
-      "url": "https://gamewith.jp/pokemon-champions/560474",
-      "host": "gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-14T04:40:14.000Z",
-      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/560474.png?date=1778642442",
-      "categories": [
-        "community",
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
     },
     {
       "id": "6c19f4536928",
@@ -1610,28 +1676,6 @@
         "event"
       ],
       "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "7e3531d54288",
-      "title": "【ポケカ】メガブレイブの収録カードリスト一覧/最新情報【2025年8月1日発売】",
-      "url": "https://snkrdunk.com/articles/28956/",
-      "host": "snkrdunk.com",
-      "source": "SNKRDUNK",
-      "summary": "",
-      "publishedAt": "2026-12-14T03:32:00.000Z",
-      "image": "https://cdn.snkrdunk.com/uploads/media/20250624052107-0.jpeg",
-      "categories": [
-        "tcgcat"
-      ],
-      "series": [
-        "tcg",
-        "goods"
-      ],
       "isOfficial": false,
       "isPR": false,
       "viaGoogle": false,
@@ -2037,25 +2081,6 @@
       "isNew": false
     },
     {
-      "id": "e11de2bb2ec5",
-      "title": "みんなのポケモン牧場のギャラリー - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-ranch/gallery/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-13T16:43:12.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-ranch-c05.jpeg",
-      "categories": [
-        "other"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
       "id": "6cda98b7c19c",
       "title": "大地のヌシ（イダイナキバ／テツノワダチ） - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/pokemon-scarlet-and-violet/titan-quaking-earth-great-tusk-iron-treads/",
@@ -2160,7 +2185,7 @@
       "source": "GAME Watch",
       "summary": "「ポケットモンスター」30周年を記念したコレクション「Pokémon 30th Anniversary 1025 T-shirt Collection presented by ZOZOTOWN」の受注販売がZOZOTOWNにて実施されている。受注期間は明日12月15日11時59分まで。",
       "publishedAt": "2026-12-13T15:00:00.000Z",
-      "image": "",
+      "image": "https://game.watch.impress.co.jp/img/gmw/list/2163/393/002.jpg",
       "categories": [
         "other"
       ],
@@ -2252,7 +2277,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b2e33792bc4",
@@ -2405,7 +2430,7 @@
       "source": "UMKテレビ宮崎",
       "summary": "",
       "publishedAt": "2026-12-13T09:10:00.000Z",
-      "image": "https://www.umk.co.jp/news/img/2026121435748.jpg?20261215050039",
+      "image": "https://www.umk.co.jp/news/img/2026121435748.jpg?20261215053042",
       "categories": [
         "other"
       ],
@@ -2938,25 +2963,6 @@
       "isNew": false
     },
     {
-      "id": "ac0fb3d95f68",
-      "title": "ポケモンレンジャー バトナージの攻略：目次 - Pokemon-France.com",
-      "url": "https://www.pokemon-france.com/ja/guides/pokemon-ranger-2/walkthrough-summary/",
-      "host": "pokemon-france.com",
-      "source": "Pokemon-France.com",
-      "summary": "",
-      "publishedAt": "2026-12-12T15:23:58.000Z",
-      "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/10/pokemon-ranger-2-fond-heros.png",
-      "categories": [
-        "guide"
-      ],
-      "series": [],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": false,
-      "sourceKind": "news",
-      "isNew": true
-    },
-    {
       "id": "2119d2e7ae44",
       "title": "テラレイドバトル完全ガイド — スカーレット・バイオレット - Pokemon-France.com",
       "url": "https://www.pokemon-france.com/ja/guides/pokemon-scarlet-and-violet/tera-raids/",
@@ -2986,7 +2992,7 @@
       "source": "GAME Watch",
       "summary": "BANDAI SPIRITSは、ハズレなしのキャラクターくじ「一番くじ Pokemon 30th ANNIVERSARY vol.1」の再販売を12月14日より順次開始する。価格は1回750円。書店、ホビーショップ、ドラッグストア、一番くじ公式ショップ、ポケモンセンターなどで販売される。",
       "publishedAt": "2026-12-12T15:00:00.000Z",
-      "image": "https://game.watch.impress.co.jp/img/gmw/list/2162/307/002.jpg",
+      "image": "",
       "categories": [
         "goodscat",
         "tcgcat"
@@ -3561,7 +3567,7 @@
       "isPR": false,
       "viaGoogle": false,
       "sourceKind": "news",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "043aac04a465",
@@ -3967,14 +3973,37 @@
       "isNew": false
     },
     {
+      "id": "bce5fcc0a6a3",
+      "title": "ポケモンテイルズ＞新作アニメが2027年にディズニープラスで配信 ネギガナイトとピチューが壮大な冒険へと旅立つ",
+      "url": "https://thetv.jp/news/detail/1436832/landing/",
+      "host": "thetv.jp",
+      "source": "WEBザテレビジョン",
+      "summary": "",
+      "publishedAt": "2026-12-12T00:32:29.000Z",
+      "image": "",
+      "categories": [
+        "media",
+        "new"
+      ],
+      "series": [
+        "main",
+        "anime"
+      ],
+      "isOfficial": false,
+      "isPR": false,
+      "viaGoogle": false,
+      "sourceKind": "news",
+      "isNew": true
+    },
+    {
       "id": "94c4cd6f8354",
       "title": "【ポケモンGO】ポリゴンZの色違いとおすすめ技・弱点",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weXZmcy1ZRW9idG1vbjFfeFVnclJHclQ0MkJXVXR6bHJyYzBqWmpna1J5X0phZE9LakpWTUFrRFIzUGVkSkp6OGExNE5UUzgxMzkxajFkRnVEcTZt?oc=5",
+      "url": "https://pokemongo.gamewith.jp/article/show/36435",
       "host": "pokemongo.gamewith.jp",
       "source": "GameWith",
       "summary": "",
       "publishedAt": "2026-12-12T00:12:16.000Z",
-      "image": "",
+      "image": "https://img.gamewith.jp/article/thumbnail/rectangle/36435.png?date=1599190982",
       "categories": [
         "guide"
       ],
@@ -3983,7 +4012,7 @@
       ],
       "isOfficial": false,
       "isPR": false,
-      "viaGoogle": true,
+      "viaGoogle": false,
       "sourceKind": "news",
       "isNew": false
     },
@@ -4062,27 +4091,6 @@
       ],
       "series": [
         "tcg"
-      ],
-      "isOfficial": false,
-      "isPR": false,
-      "viaGoogle": true,
-      "sourceKind": "news",
-      "isNew": false
-    },
-    {
-      "id": "544afd4c286e",
-      "title": "【ポケモンGO】ムクホークの色違いとおすすめ技・弱点",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VdUdEOEdLcFp0Q1FxVUswT3BxbC1GVHlFbzJMNVp0bm5sR2EydjRoeTR6cE5zZl9KQ2VXaGp2SzczdDBxaU0ySkFFajQ1eGJqN1RiWnpGX2lrQlJF?oc=5",
-      "host": "pokemongo.gamewith.jp",
-      "source": "GameWith",
-      "summary": "",
-      "publishedAt": "2026-12-11T20:28:15.000Z",
-      "image": "",
-      "categories": [
-        "guide"
-      ],
-      "series": [
-        "go"
       ],
       "isOfficial": false,
       "isPR": false,
